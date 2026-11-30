@@ -66,9 +66,8 @@
     background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:999px;
   }
   .langbar button.on{background:var(--point);color:#fff;border-color:var(--point)}
-  section[data-lang="en"]{display:none}
-  section[data-lang].on{display:block}
-  section[data-lang="ko"]:not(.on){display:none}
+  /* 자바스크립트가 꺼져 있으면 한국어(class="on")만 보인다 */
+  section[data-lang]:not(.on){display:none}
   @media (max-width:520px){
     .card{padding:22px 16px}
     table{font-size:14px}
@@ -82,6 +81,11 @@
   <div class="langbar">
     <button type="button" data-set="ko" class="on">한국어</button>
     <button type="button" data-set="en">English</button>
+    <button type="button" data-set="es" lang="es">Español</button>
+    <button type="button" data-set="ja" lang="ja">日本語</button>
+    <button type="button" data-set="zh" lang="zh-Hant">繁體中文</button>
+    <button type="button" data-set="th" lang="th">ไทย</button>
+    <button type="button" data-set="fr" lang="fr">Français</button>
   </div>
 
   <!-- ───────────────────────────── 한국어 ───────────────────────────── -->
@@ -267,22 +271,493 @@
   <footer>Last updated November 14, 2026 · © 2026 Ice in the Hole · C&amp;C F.</footer>
   </section>
 
+
+  <!-- ───────────────────────────── Español ───────────────────────────── -->
+  <section data-lang="es" lang="es">
+  <header>
+    <h1>Solicitud de eliminación de cuenta y datos</h1>
+    <p>Ice in the Hole · Desarrollador C&amp;C F.</p>
+  </header>
+
+  <nav class="links">
+    <a href="./index.html#es">Política de privacidad</a>
+  </nav>
+
+  <div class="card">
+    <h2>Eliminar en la aplicación (lo más rápido)</h2>
+    <p>Si puedes usar la aplicación, puedes eliminar tu cuenta <strong>de inmediato</strong> así:</p>
+    <div class="steps">
+      <ol>
+        <li>Abre Ice in the Hole y ve al vestíbulo.</li>
+        <li>Toca el <strong>perfil</strong> (tu apodo) en la parte superior izquierda del vestíbulo.</li>
+        <li>Toca <code>Eliminar cuenta</code>.</li>
+        <li>Toca <code>Eliminar</code> en la confirmación.</li>
+        <li>Tus registros en nuestro servidor y en este dispositivo se eliminan de inmediato y empiezas de nuevo como un invitado nuevo. <span class="sub">(Se necesita conexión a internet.)</span></li>
+      </ol>
+    </div>
+
+    <div class="note">
+      Si jugaste como <strong>invitado</strong>, no hay nada vinculado a la cuenta, así que no podemos verificar tu identidad.
+      <strong>Las cuentas de invitado solo pueden eliminarse dentro de la aplicación</strong>: elimínala como se indica arriba antes de desinstalar.
+      Si solo desinstalas la aplicación, la cuenta de invitado y sus registros permanecen en nuestro servidor.
+    </div>
+
+    <h2>Solicitar la eliminación por correo</h2>
+    <p>
+      Si tu cuenta está vinculada a Google Play Juegos pero no puedes usar la aplicación o ya la desinstalaste,
+      envía una solicitud a la dirección de abajo. Tras verificar tu identidad, la tramitaremos y te responderemos en un plazo de
+      <strong>7 días hábiles</strong>.
+    </p>
+    <p>
+      <a class="mailbtn" href="mailto:meansccf@gmail.com?subject=%5BIce%20in%20the%20Hole%5D%20Solicitud%20de%20eliminaci%C3%B3n%20de%20cuenta&body=Nombre%20visible%20de%20Play%20Juegos%20%28gamertag%29%3A%20%0AApodo%20en%20el%20juego%3A%20%0AMotivo%20%28opcional%29%3A%20%0A">
+        Enviar correo de solicitud de eliminación
+      </a>
+    </p>
+    <div class="tbl"><table>
+      <tr><th>Para</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+      <tr><th>Asunto</th><td>[Ice in the Hole] Solicitud de eliminación de cuenta</td></tr>
+      <tr><th>Incluye</th><td>Tu nombre visible de Google Play Juegos (gamertag) y tu apodo en el juego</td></tr>
+    </table></div>
+    <p class="sub">Adjuntar una captura de tu perfil de Play Juegos nos ayuda a verificar y tramitar la solicitud más rápido.</p>
+
+    <h2>Datos que se eliminan</h2>
+    <p>Al eliminar tu cuenta, lo siguiente se <strong>elimina de forma permanente</strong> y no se puede recuperar.</p>
+    <ul>
+      <li>Información de la cuenta: ID de jugador, datos de autenticación, vinculación con Google Play Juegos</li>
+      <li>Apodo</li>
+      <li>Registros de juego: progreso de fases (fases desbloqueadas y superadas, mejor tamaño por fase), historial multijugador (éxitos/fracasos en cooperativo, victorias/derrotas en versus)</li>
+      <li>Registros de juego guardados en este dispositivo (si se elimina en la aplicación)</li>
+    </ul>
+
+    <h2>Datos que se conservan</h2>
+    <p>
+      <strong>No</strong> conservamos ninguna información personal tras la eliminación.
+      Los registros de acceso y los datos relacionados con anuncios que tratan nuestros proveedores por seguridad y operación se conservan y eliminan
+      automáticamente según las políticas de cada empresa, y los datos solo se conservan cuando la ley lo exige, durante ese plazo.
+    </p>
+    <div class="tbl"><table>
+      <tr><th>Elemento</th><th>Conservación</th><th>Base</th></tr>
+      <tr><td>Elementos que conservamos</td><td>Ninguno</td><td>-</td></tr>
+      <tr><td>Registros de acceso y autenticación (Unity Gaming Services)</td><td>Según la política de Unity</td><td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Política de privacidad de Unity</a></td></tr>
+      <tr><td>Datos relacionados con anuncios (Google AdMob)</td><td>Según la política de Google</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a></td></tr>
+      <tr><td>Registros del lado de Google Play Juegos</td><td>Según los ajustes de tu cuenta de Google</td><td>Se gestionan en los ajustes de la aplicación Google Play Juegos</td></tr>
+    </table></div>
+
+    <h2>Plazo de tramitación</h2>
+    <ul>
+      <li><strong>Eliminación en la aplicación</strong>: se tramita de inmediato.</li>
+      <li><strong>Solicitud por correo</strong>: se tramita en un plazo de 7 días hábiles tras verificar tu identidad.</li>
+    </ul>
+    <div class="warn">
+      <strong>Atención</strong>: los registros de juego eliminados no se pueden restaurar. Empezar de nuevo con la misma cuenta de Play Juegos no recupera los registros anteriores.<br>
+      <strong>Cerrar sesión no es eliminar</strong>: solo desconecta este dispositivo; tus registros permanecen en el servidor.
+    </div>
+
+    <h2>Contacto</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Aplicación</th><td>Ice in the Hole (아이스 인 더 홀)</td></tr>
+      <tr><th>Paquete</th><td>com.ccfsoft.iceinthehole</td></tr>
+      <tr><th>Correo</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+  </div>
+
+  <footer>Última actualización: 1 de diciembre de 2026 · © 2026 Ice in the Hole · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── 日本語 ───────────────────────────── -->
+  <section data-lang="ja" lang="ja">
+  <header>
+    <h1>アカウントとデータの削除リクエスト</h1>
+    <p>アイス・イン・ザ・ホール · 開発者 C&amp;C F.</p>
+  </header>
+
+  <nav class="links">
+    <a href="./index.html#ja">プライバシーポリシー</a>
+  </nav>
+
+  <div class="card">
+    <h2>アプリ内で削除する（いちばん早い方法）</h2>
+    <p>アプリを使える場合は、次の手順でアカウントを<strong>すぐに</strong>削除できます。</p>
+    <div class="steps">
+      <ol>
+        <li>アイス・イン・ザ・ホールを開いてロビーに入ります。</li>
+        <li>ロビー左上の<strong>プロフィール</strong>（ニックネーム）をタップします。</li>
+        <li><code>アカウント削除</code> をタップします。</li>
+        <li>確認画面で <code>削除</code> をタップします。</li>
+        <li>当社サーバーとこの端末の記録がすぐに削除され、新しいゲストとして始まります。<span class="sub">（インターネット接続が必要です）</span></li>
+      </ol>
+    </div>
+
+    <div class="note">
+      <strong>ゲスト</strong>でプレイしていた場合、アカウントに何も連携されていないため本人確認ができません。
+      <strong>ゲストアカウントはアプリ内でのみ削除できます</strong>。アプリを削除する前に、上の手順で削除してください。
+      アプリを削除するだけでは、ゲストアカウントとその記録は当社サーバーに残ります。
+    </div>
+
+    <h2>メールで削除を依頼する</h2>
+    <p>
+      Google Play ゲームと連携したアカウントで、アプリを使えない場合やすでに削除した場合は、
+      下のアドレスに依頼をお送りください。本人確認のうえ処理し、<strong>7営業日以内</strong>にご返信します。
+    </p>
+    <p>
+      <a class="mailbtn" href="mailto:meansccf@gmail.com?subject=%5B%E3%82%A2%E3%82%A4%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB%5D%20%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E5%89%8A%E9%99%A4%E3%81%AE%E4%BE%9D%E9%A0%BC&body=Play%20%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E8%A1%A8%E7%A4%BA%E5%90%8D%EF%BC%88%E3%82%B2%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%BF%E3%82%B0%EF%BC%89%EF%BC%9A%20%0A%E3%82%B2%E3%83%BC%E3%83%A0%E5%86%85%E3%81%AE%E3%83%8B%E3%83%83%E3%82%AF%E3%83%8D%E3%83%BC%E3%83%A0%EF%BC%9A%20%0A%E7%90%86%E7%94%B1%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%20%0A">
+        削除依頼のメールを送る
+      </a>
+    </p>
+    <div class="tbl"><table>
+      <tr><th>宛先</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+      <tr><th>件名</th><td>[アイス・イン・ザ・ホール] アカウント削除の依頼</td></tr>
+      <tr><th>記載内容</th><td>Google Play ゲームの表示名（ゲーマータグ）とゲーム内のニックネーム</td></tr>
+    </table></div>
+    <p class="sub">Play ゲームのプロフィール画面のスクリーンショットを添付いただくと、確認と処理が早くなります。</p>
+
+    <h2>削除されるデータ</h2>
+    <p>アカウントを削除すると、次の情報が<strong>完全に削除</strong>され、復元できません。</p>
+    <ul>
+      <li>アカウント情報 — プレイヤーID、認証情報、Google Play ゲームとの連携</li>
+      <li>ニックネーム</li>
+      <li>ゲームの記録 — ステージの進行状況（解放・クリアしたステージ、ステージごとの最大サイズ）、マルチプレイの戦績（協力の成功・失敗、対戦の勝利・敗北）</li>
+      <li>この端末に保存されたゲームの記録（アプリ内で削除した場合）</li>
+    </ul>
+
+    <h2>保管されるデータ</h2>
+    <p>
+      削除後、当社が保管する個人情報は<strong>ありません</strong>。
+      委託先がセキュリティと運用のために処理するアクセスログや広告関連データは、各社のポリシーに従って自動で保管・削除され、
+      法令で保管が義務付けられている場合に限り、その期間だけ保管されます。
+    </p>
+    <div class="tbl"><table>
+      <tr><th>項目</th><th>保管期間</th><th>根拠</th></tr>
+      <tr><td>当社が保管する項目</td><td>なし</td><td>-</td></tr>
+      <tr><td>アクセス・認証ログ（Unity Gaming Services）</td><td>Unity のポリシーに従う</td><td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity プライバシーポリシー</a></td></tr>
+      <tr><td>広告関連データ（Google AdMob）</td><td>Google のポリシーに従う</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></td></tr>
+      <tr><td>Google Play ゲーム側の記録</td><td>Google アカウントの設定に従う</td><td>Google Play ゲーム アプリの設定で管理</td></tr>
+    </table></div>
+
+    <h2>処理にかかる時間</h2>
+    <ul>
+      <li><strong>アプリ内での削除</strong> — すぐに処理されます。</li>
+      <li><strong>メールでの依頼</strong> — 本人確認後、7営業日以内に処理します。</li>
+    </ul>
+    <div class="warn">
+      <strong>ご注意</strong> — 削除したゲームの記録は復元できません。同じ Play ゲームのアカウントで始め直しても、以前の記録は戻りません。<br>
+      <strong>ログアウトは削除ではありません</strong> — この端末のログインを解除するだけで、記録はサーバーに残ります。
+    </div>
+
+    <h2>お問い合わせ</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">アプリ</th><td>アイス・イン・ザ・ホール（Ice in the Hole）</td></tr>
+      <tr><th>パッケージ</th><td>com.ccfsoft.iceinthehole</td></tr>
+      <tr><th>メール</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+  </div>
+
+  <footer>最終更新 2026年12月1日 · © 2026 アイス・イン・ザ・ホール · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── 繁體中文 ───────────────────────────── -->
+  <section data-lang="zh" lang="zh-Hant">
+  <header>
+    <h1>申請刪除帳號與資料</h1>
+    <p>雪人吞吞洞 · 開發者 C&amp;C F.</p>
+  </header>
+
+  <nav class="links">
+    <a href="./index.html#zh">隱私權政策</a>
+  </nav>
+
+  <div class="card">
+    <h2>在應用程式中刪除（最快）</h2>
+    <p>如果您可以使用應用程式，可以依下列步驟<strong>立即</strong>刪除帳號。</p>
+    <div class="steps">
+      <ol>
+        <li>開啟雪人吞吞洞並進入大廳。</li>
+        <li>點選大廳左上角的<strong>個人檔案</strong>（您的暱稱）。</li>
+        <li>點選 <code>刪除帳號</code>。</li>
+        <li>在確認畫面點選 <code>刪除</code>。</li>
+        <li>本公司伺服器與這台裝置上的紀錄會立即刪除，並以新的訪客重新開始。<span class="sub">（需要網路連線）</span></li>
+      </ol>
+    </div>
+
+    <div class="note">
+      如果您以<strong>訪客</strong>身分遊玩，帳號沒有連結任何資料，因此我們無法確認您的身分。
+      <strong>訪客帳號只能在應用程式中刪除</strong>，請在解除安裝前依上述步驟刪除。
+      只解除安裝應用程式，訪客帳號與其紀錄仍會留在本公司伺服器上。
+    </div>
+
+    <h2>以電子郵件申請刪除</h2>
+    <p>
+      如果您的帳號已連結 Google Play 遊戲，但無法使用應用程式或已經解除安裝，
+      請寄送申請至下方地址。確認身分後，我們會在 <strong>7 個工作天內</strong>處理並回覆。
+    </p>
+    <p>
+      <a class="mailbtn" href="mailto:meansccf@gmail.com?subject=%5B%E9%9B%AA%E4%BA%BA%E5%90%9E%E5%90%9E%E6%B4%9E%5D%20%E7%94%B3%E8%AB%8B%E5%88%AA%E9%99%A4%E5%B8%B3%E8%99%9F&body=Play%20%E9%81%8A%E6%88%B2%E9%A1%AF%E7%A4%BA%E5%90%8D%E7%A8%B1%EF%BC%88%E7%8E%A9%E5%AE%B6%E4%BB%A3%E8%99%9F%EF%BC%89%EF%BC%9A%20%0A%E9%81%8A%E6%88%B2%E5%85%A7%E6%9A%B1%E7%A8%B1%EF%BC%9A%20%0A%E5%8E%9F%E5%9B%A0%EF%BC%88%E9%81%B8%E5%A1%AB%EF%BC%89%EF%BC%9A%20%0A">
+        寄送刪除申請郵件
+      </a>
+    </p>
+    <div class="tbl"><table>
+      <tr><th>收件人</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+      <tr><th>主旨</th><td>[雪人吞吞洞] 申請刪除帳號</td></tr>
+      <tr><th>請附上</th><td>您的 Google Play 遊戲顯示名稱（玩家代號）與遊戲內暱稱</td></tr>
+    </table></div>
+    <p class="sub">附上 Play 遊戲個人資料畫面的截圖，可以幫助我們更快確認並處理。</p>
+
+    <h2>會刪除的資料</h2>
+    <p>刪除帳號時，下列資料會<strong>永久刪除</strong>，無法復原。</p>
+    <ul>
+      <li>帳號資訊 — 玩家 ID、驗證資料、Google Play 遊戲連結</li>
+      <li>暱稱</li>
+      <li>遊戲紀錄 — 關卡進度（已解鎖與已通關的關卡、各關卡最大尺寸）、多人戰績（合作成功／失敗、對戰勝利／失敗）</li>
+      <li>儲存在這台裝置上的遊戲紀錄（在應用程式中刪除時）</li>
+    </ul>
+
+    <h2>會保留的資料</h2>
+    <p>
+      刪除後，我們<strong>不會</strong>保留任何個人資料。
+      受託廠商為安全與營運而處理的存取紀錄與廣告相關資料，會依各公司的政策自動保存與刪除；
+      只有在法令要求時，才會於規定期間內保存。
+    </p>
+    <div class="tbl"><table>
+      <tr><th>項目</th><th>保存期間</th><th>依據</th></tr>
+      <tr><td>本公司保留的項目</td><td>無</td><td>-</td></tr>
+      <tr><td>存取與驗證紀錄（Unity Gaming Services）</td><td>依 Unity 政策</td><td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity 隱私權政策</a></td></tr>
+      <tr><td>廣告相關資料（Google AdMob）</td><td>依 Google 政策</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a></td></tr>
+      <tr><td>Google Play 遊戲端的紀錄</td><td>依您的 Google 帳戶設定</td><td>在 Google Play 遊戲應用程式設定中管理</td></tr>
+    </table></div>
+
+    <h2>處理時間</h2>
+    <ul>
+      <li><strong>在應用程式中刪除</strong> — 立即處理。</li>
+      <li><strong>以電子郵件申請</strong> — 確認身分後 7 個工作天內處理。</li>
+    </ul>
+    <div class="warn">
+      <strong>注意</strong> — 已刪除的遊戲紀錄無法還原。以同一個 Play 遊戲帳戶重新開始，也不會找回先前的紀錄。<br>
+      <strong>登出不等於刪除</strong> — 只會讓這台裝置登出，紀錄仍保留在伺服器上。
+    </div>
+
+    <h2>聯絡我們</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">應用程式</th><td>雪人吞吞洞（Ice in the Hole）</td></tr>
+      <tr><th>套件名稱</th><td>com.ccfsoft.iceinthehole</td></tr>
+      <tr><th>電子郵件</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+  </div>
+
+  <footer>最後更新 2026 年 12 月 1 日 · © 2026 雪人吞吞洞 · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── ไทย ───────────────────────────── -->
+  <section data-lang="th" lang="th">
+  <header>
+    <h1>คำขอลบบัญชีและข้อมูล</h1>
+    <p>ไอซ์ อิน เดอะ โฮล · ผู้พัฒนา C&amp;C F.</p>
+  </header>
+
+  <nav class="links">
+    <a href="./index.html#th">นโยบายความเป็นส่วนตัว</a>
+  </nav>
+
+  <div class="card">
+    <h2>ลบในแอป (เร็วที่สุด)</h2>
+    <p>หากคุณใช้แอปได้ คุณลบบัญชีได้<strong>ทันที</strong>ตามขั้นตอนต่อไปนี้</p>
+    <div class="steps">
+      <ol>
+        <li>เปิดไอซ์ อิน เดอะ โฮล แล้วไปที่ล็อบบี้</li>
+        <li>แตะ<strong>โปรไฟล์</strong> (ชื่อเล่นของคุณ) ที่มุมซ้ายบนของล็อบบี้</li>
+        <li>แตะ <code>ลบบัญชี</code></li>
+        <li>แตะ <code>ลบ</code> ในหน้ายืนยัน</li>
+        <li>บันทึกของคุณบนเซิร์ฟเวอร์ของเราและในอุปกรณ์นี้จะถูกลบทันที และคุณจะเริ่มใหม่เป็นผู้เยี่ยมชมคนใหม่ <span class="sub">(ต้องเชื่อมต่ออินเทอร์เน็ต)</span></li>
+      </ol>
+    </div>
+
+    <div class="note">
+      หากคุณเล่นในฐานะ<strong>ผู้เยี่ยมชม</strong> บัญชีจะไม่มีข้อมูลที่เชื่อมโยงไว้ เราจึงยืนยันตัวตนของคุณไม่ได้
+      <strong>บัญชีผู้เยี่ยมชมลบได้ในแอปเท่านั้น</strong> โปรดลบตามขั้นตอนข้างต้นก่อนถอนการติดตั้ง
+      หากถอนการติดตั้งแอปอย่างเดียว บัญชีผู้เยี่ยมชมและบันทึกจะยังคงอยู่บนเซิร์ฟเวอร์ของเรา
+    </div>
+
+    <h2>ขอให้ลบทางอีเมล</h2>
+    <p>
+      หากบัญชีของคุณเชื่อมโยงกับ Google Play เกม แต่ใช้แอปไม่ได้หรือถอนการติดตั้งไปแล้ว
+      โปรดส่งคำขอไปยังที่อยู่ด้านล่าง หลังจากยืนยันตัวตนแล้ว เราจะดำเนินการและตอบกลับภายใน
+      <strong>7 วันทำการ</strong>
+    </p>
+    <p>
+      <a class="mailbtn" href="mailto:meansccf@gmail.com?subject=%5BIce%20in%20the%20Hole%5D%20%E0%B8%84%E0%B8%B3%E0%B8%82%E0%B8%AD%E0%B8%A5%E0%B8%9A%E0%B8%9A%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B5&body=%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%AA%E0%B8%94%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%20Play%20%E0%B9%80%E0%B8%81%E0%B8%A1%3A%20%0A%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%99%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%81%E0%B8%A1%3A%20%0A%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8%E0%B8%9C%E0%B8%A5%20%28%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%9A%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%B1%E0%B8%9A%29%3A%20%0A">
+        ส่งอีเมลขอให้ลบบัญชี
+      </a>
+    </p>
+    <div class="tbl"><table>
+      <tr><th>ถึง</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+      <tr><th>หัวเรื่อง</th><td>[Ice in the Hole] คำขอลบบัญชี</td></tr>
+      <tr><th>ข้อมูลที่ต้องระบุ</th><td>ชื่อที่แสดงของ Google Play เกม (เกมเมอร์แท็ก) และชื่อเล่นในเกม</td></tr>
+    </table></div>
+    <p class="sub">การแนบภาพหน้าจอโปรไฟล์ Play เกมช่วยให้เรายืนยันและดำเนินการได้เร็วขึ้น</p>
+
+    <h2>ข้อมูลที่ถูกลบ</h2>
+    <p>เมื่อลบบัญชี ข้อมูลต่อไปนี้จะถูก<strong>ลบอย่างถาวร</strong>และกู้คืนไม่ได้</p>
+    <ul>
+      <li>ข้อมูลบัญชี — รหัสผู้เล่น ข้อมูลการยืนยันตัวตน การเชื่อมโยง Google Play เกม</li>
+      <li>ชื่อเล่น</li>
+      <li>บันทึกเกม — ความคืบหน้าด่าน (ด่านที่ปลดล็อกและผ่าน ขนาดสูงสุดของแต่ละด่าน) สถิติผู้เล่นหลายคน (สำเร็จ/ล้มเหลวในโหมดร่วมมือ ชนะ/แพ้ในโหมดแข่งขัน)</li>
+      <li>บันทึกเกมที่เก็บไว้ในอุปกรณ์นี้ (เมื่อลบในแอป)</li>
+    </ul>
+
+    <h2>ข้อมูลที่เก็บรักษาไว้</h2>
+    <p>
+      หลังการลบ เรา<strong>ไม่</strong>เก็บข้อมูลส่วนบุคคลใด ๆ ไว้
+      บันทึกการเข้าถึงและข้อมูลที่เกี่ยวกับโฆษณาที่ผู้ให้บริการของเราประมวลผลเพื่อความปลอดภัยและการดำเนินงาน จะเก็บและลบ
+      โดยอัตโนมัติตามนโยบายของแต่ละบริษัท และข้อมูลจะถูกเก็บไว้เฉพาะเมื่อกฎหมายกำหนด ตามระยะเวลานั้น
+    </p>
+    <div class="tbl"><table>
+      <tr><th>รายการ</th><th>ระยะเวลาเก็บ</th><th>หลักเกณฑ์</th></tr>
+      <tr><td>รายการที่เราเก็บ</td><td>ไม่มี</td><td>-</td></tr>
+      <tr><td>บันทึกการเข้าถึงและการยืนยันตัวตน (Unity Gaming Services)</td><td>ตามนโยบายของ Unity</td><td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัวของ Unity</a></td></tr>
+      <tr><td>ข้อมูลที่เกี่ยวกับโฆษณา (Google AdMob)</td><td>ตามนโยบายของ Google</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัวของ Google</a></td></tr>
+      <tr><td>บันทึกฝั่ง Google Play เกม</td><td>ตามการตั้งค่าบัญชี Google ของคุณ</td><td>จัดการในการตั้งค่าแอป Google Play เกม</td></tr>
+    </table></div>
+
+    <h2>ระยะเวลาดำเนินการ</h2>
+    <ul>
+      <li><strong>ลบในแอป</strong> — ดำเนินการทันที</li>
+      <li><strong>ขอทางอีเมล</strong> — ดำเนินการภายใน 7 วันทำการหลังยืนยันตัวตน</li>
+    </ul>
+    <div class="warn">
+      <strong>โปรดทราบ</strong> — บันทึกเกมที่ลบแล้วกู้คืนไม่ได้ การเริ่มใหม่ด้วยบัญชี Play เกมเดิมจะไม่ได้บันทึกเดิมกลับมา<br>
+      <strong>การออกจากระบบไม่ใช่การลบ</strong> — เป็นเพียงการออกจากระบบบนอุปกรณ์นี้ บันทึกของคุณยังคงอยู่บนเซิร์ฟเวอร์
+    </div>
+
+    <h2>ติดต่อ</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">แอป</th><td>ไอซ์ อิน เดอะ โฮล (Ice in the Hole)</td></tr>
+      <tr><th>แพ็กเกจ</th><td>com.ccfsoft.iceinthehole</td></tr>
+      <tr><th>อีเมล</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+  </div>
+
+  <footer>อัปเดตล่าสุด 1 ธันวาคม 2026 · © 2026 ไอซ์ อิน เดอะ โฮล · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── Français ───────────────────────────── -->
+  <section data-lang="fr" lang="fr">
+  <header>
+    <h1>Demande de suppression du compte et des données</h1>
+    <p>Ice in the Hole · Développeur C&amp;C F.</p>
+  </header>
+
+  <nav class="links">
+    <a href="./index.html#fr">Politique de confidentialité</a>
+  </nav>
+
+  <div class="card">
+    <h2>Supprimer dans l'application (le plus rapide)</h2>
+    <p>Si vous pouvez utiliser l'application, vous pouvez supprimer votre compte <strong>immédiatement</strong> :</p>
+    <div class="steps">
+      <ol>
+        <li>Ouvrez Ice in the Hole et allez dans le hall.</li>
+        <li>Touchez le <strong>profil</strong> (votre pseudo) en haut à gauche du hall.</li>
+        <li>Touchez <code>Supprimer le compte</code>.</li>
+        <li>Touchez <code>Supprimer</code> dans la confirmation.</li>
+        <li>Vos données sur notre serveur et sur cet appareil sont supprimées immédiatement, et vous recommencez en tant que nouvel invité. <span class="sub">(Une connexion Internet est nécessaire.)</span></li>
+      </ol>
+    </div>
+
+    <div class="note">
+      Si vous avez joué en tant qu'<strong>invité</strong>, rien n'est associé au compte et nous ne pouvons donc pas vérifier votre identité.
+      <strong>Les comptes invités ne peuvent être supprimés que dans l'application</strong> : supprimez-le comme ci-dessus avant de désinstaller.
+      Désinstaller l'application seule laisse le compte invité et ses données sur notre serveur.
+    </div>
+
+    <h2>Demander la suppression par e-mail</h2>
+    <p>
+      Si votre compte est associé à Google Play Jeux mais que vous ne pouvez pas utiliser l'application ou l'avez déjà désinstallée,
+      envoyez une demande à l'adresse ci-dessous. Après vérification de votre identité, nous la traiterons et vous répondrons sous
+      <strong>7 jours ouvrés</strong>.
+    </p>
+    <p>
+      <a class="mailbtn" href="mailto:meansccf@gmail.com?subject=%5BIce%20in%20the%20Hole%5D%20Demande%20de%20suppression%20de%20compte&body=Nom%20affich%C3%A9%20Play%20Jeux%20%28gamertag%29%20%3A%20%0APseudo%20dans%20le%20jeu%20%3A%20%0AMotif%20%28facultatif%29%20%3A%20%0A">
+        Envoyer l'e-mail de demande de suppression
+      </a>
+    </p>
+    <div class="tbl"><table>
+      <tr><th>À</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+      <tr><th>Objet</th><td>[Ice in the Hole] Demande de suppression de compte</td></tr>
+      <tr><th>À inclure</th><td>Votre nom affiché Google Play Jeux (gamertag) et votre pseudo dans le jeu</td></tr>
+    </table></div>
+    <p class="sub">Joindre une capture d'écran de votre profil Play Jeux nous aide à vérifier et traiter la demande rapidement.</p>
+
+    <h2>Données supprimées</h2>
+    <p>Lorsque vous supprimez votre compte, les éléments suivants sont <strong>supprimés définitivement</strong> et ne peuvent pas être récupérés.</p>
+    <ul>
+      <li>Informations du compte : ID joueur, données d'authentification, association Google Play Jeux</li>
+      <li>Pseudo</li>
+      <li>Données de jeu : progression des niveaux (niveaux débloqués et terminés, meilleure taille par niveau), historique multijoueur (réussites/échecs en coopération, victoires/défaites en duel)</li>
+      <li>Données de jeu enregistrées sur cet appareil (en cas de suppression dans l'application)</li>
+    </ul>
+
+    <h2>Données conservées</h2>
+    <p>
+      Nous ne conservons <strong>aucune</strong> information personnelle après la suppression.
+      Les journaux d'accès et les données publicitaires traités par nos prestataires pour la sécurité et l'exploitation sont conservés et supprimés
+      automatiquement selon les règles de chaque société, et les données ne sont conservées que lorsque la loi l'exige, pendant la durée prévue.
+    </p>
+    <div class="tbl"><table>
+      <tr><th>Élément</th><th>Conservation</th><th>Fondement</th></tr>
+      <tr><td>Éléments conservés par nous</td><td>Aucun</td><td>-</td></tr>
+      <tr><td>Journaux d'accès et d'authentification (Unity Gaming Services)</td><td>Selon les règles de Unity</td><td><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Politique de confidentialité de Unity</a></td></tr>
+      <tr><td>Données publicitaires (Google AdMob)</td><td>Selon les règles de Google</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Règles de confidentialité de Google</a></td></tr>
+      <tr><td>Données côté Google Play Jeux</td><td>Selon les paramètres de votre compte Google</td><td>Gérées dans les paramètres de l'application Google Play Jeux</td></tr>
+    </table></div>
+
+    <h2>Délai de traitement</h2>
+    <ul>
+      <li><strong>Suppression dans l'application</strong> : traitée immédiatement.</li>
+      <li><strong>Demande par e-mail</strong> : traitée sous 7 jours ouvrés après vérification de l'identité.</li>
+    </ul>
+    <div class="warn">
+      <strong>Attention</strong> : les données de jeu supprimées ne peuvent pas être restaurées. Recommencer avec le même compte Play Jeux ne récupère pas les anciennes données.<br>
+      <strong>Se déconnecter n'est pas supprimer</strong> : cela ne déconnecte que cet appareil ; vos données restent sur le serveur.
+    </div>
+
+    <h2>Contact</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Application</th><td>Ice in the Hole (아이스 인 더 홀)</td></tr>
+      <tr><th>Package</th><td>com.ccfsoft.iceinthehole</td></tr>
+      <tr><th>E-mail</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+  </div>
+
+  <footer>Dernière mise à jour : 1er décembre 2026 · © 2026 Ice in the Hole · C&amp;C F.</footer>
+  </section>
+
 </div>
 <script>
-// 언어 고르기: 주소의 #en/#ko 가 있으면 그것을, 없으면 브라우저 언어를 따른다.
-// 자바스크립트가 꺼져 있으면 한국어가 그대로 보인다(CSS 기본값).
+// 언어 고르기: 주소의 #ko/#en/#es/#ja/#zh/#th/#fr 가 있으면 그것을, 없으면 브라우저 선호 언어 중 처음 지원하는 것(중국어는 번체), 없으면 영어.
+// 자바스크립트가 꺼져 있으면 한국어가 그대로 보인다(CSS 기본값). 2026-12-01 7개 언어로 확장.
 (function () {
-  var T = { ko: '계정 및 데이터 삭제 요청 · 아이스 인 더 홀', en: 'Account and Data Deletion · Ice in the Hole' };
+  var T = {
+    ko: '계정 및 데이터 삭제 요청 · 아이스 인 더 홀',
+    en: 'Account and Data Deletion · Ice in the Hole',
+    es: 'Eliminación de cuenta y datos · Ice in the Hole',
+    ja: 'アカウントとデータの削除・アイス・イン・ザ・ホール',
+    zh: '刪除帳號與資料・雪人吞吞洞',
+    th: 'การลบบัญชีและข้อมูล · ไอซ์ อิน เดอะ โฮล',
+    fr: 'Suppression du compte et des données · Ice in the Hole'
+  };
 
   function wanted() {
     var h = (location.hash || '').replace('#', '').toLowerCase();
-    if (h === 'en' || h === 'ko') return h;
-    var n = (navigator.language || 'ko').toLowerCase();
-    return n.indexOf('ko') === 0 ? 'ko' : 'en';
+    if (T[h]) return h;
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0; i < list.length; i++) {
+      var c = String(list[i]).toLowerCase().split('-')[0];
+      if (T[c]) return c;
+    }
+    return 'en';
   }
 
   function apply(lang) {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = (lang === 'zh') ? 'zh-Hant' : lang;
     document.title = T[lang];
     var i, s = document.querySelectorAll('section[data-lang]');
     for (i = 0; i < s.length; i++) {

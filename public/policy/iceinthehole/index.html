@@ -66,9 +66,8 @@
     background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:999px;
   }
   .langbar button.on{background:var(--point);color:#fff;border-color:var(--point)}
-  section[data-lang="en"]{display:none}
-  section[data-lang].on{display:block}
-  section[data-lang="ko"]:not(.on){display:none}
+  /* 자바스크립트가 꺼져 있으면 한국어(class="on")만 보인다 */
+  section[data-lang]:not(.on){display:none}
   @media (max-width:520px){
     .card{padding:22px 16px}
     table{font-size:14px}
@@ -82,6 +81,11 @@
   <div class="langbar">
     <button type="button" data-set="ko" class="on">한국어</button>
     <button type="button" data-set="en">English</button>
+    <button type="button" data-set="es" lang="es">Español</button>
+    <button type="button" data-set="ja" lang="ja">日本語</button>
+    <button type="button" data-set="zh" lang="zh-Hant">繁體中文</button>
+    <button type="button" data-set="th" lang="th">ไทย</button>
+    <button type="button" data-set="fr" lang="fr">Français</button>
   </div>
 
   <!-- ───────────────────────────── 한국어 ───────────────────────────── -->
@@ -468,22 +472,1000 @@
   <footer>© 2026 Ice in the Hole · C&amp;C F.</footer>
   </section>
 
+
+  <!-- ───────────────────────────── Español ───────────────────────────── -->
+  <section data-lang="es" lang="es">
+  <header>
+    <h1>Política de privacidad</h1>
+    <p>Ice in the Hole (아이스 인 더 홀)</p>
+  </header>
+
+  <nav class="links">
+    <a href="./delete-account.html#es">Solicitud de eliminación de cuenta</a>
+  </nav>
+
+  <div class="card">
+    <p>
+      <strong>Ice in the Hole</strong> (la «aplicación») trata tu información personal con cuidado y cumple la
+      Ley de Protección de Información Personal de Corea (PIPA) y demás leyes aplicables.
+      Esta política explica qué recopila la aplicación, para qué, quién la trata en nuestro nombre, cuánto tiempo se conserva
+      y cómo se destruye.
+    </p>
+
+    <h2>1. Información que recopilamos</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Tipo</th><th>Datos</th><th>Cómo se recopilan</th></tr>
+      <tr>
+        <td>Obligatorio<br><span class="sub">(invitado)</span></td>
+        <td>Identificador anónimo de cuenta (ID de jugador), token de autenticación</td>
+        <td>La primera vez que abres la aplicación se crea automáticamente una cuenta de invitado (Unity Authentication).
+          No se solicita correo electrónico, nombre, número de teléfono ni otros datos que te identifiquen.</td>
+      </tr>
+      <tr>
+        <td>Opcional<br><span class="sub">(Google Play Juegos)</span></td>
+        <td>ID de jugador de Google Play Juegos, nombre visible de Play Juegos (gamertag) y URL de la imagen de perfil,
+          código de autorización de servidor de un solo uso para iniciar sesión</td>
+        <td>Si Google Play Juegos está disponible en tu dispositivo Android, la aplicación intenta iniciar sesión automáticamente;
+          también puedes vincularla tú con <code>Vincular cuenta (Play Juegos)</code> en tu perfil.
+          La aplicación no solicita el correo de tu cuenta de Google ni tus contactos, y usa la cuenta de Play Juegos vinculada
+          solo para llevar tus registros de juego a otros dispositivos.</td>
+      </tr>
+      <tr>
+        <td>Obligatorio</td>
+        <td>Apodo (hasta 10 caracteres)</td>
+        <td>Al principio se asigna automáticamente un nombre como <code>Nuni1a2b</code>; puedes cambiarlo en tu perfil.</td>
+      </tr>
+      <tr>
+        <td>Registros de juego</td>
+        <td>Progreso de fases (fases desbloqueadas, fases superadas, mejor tamaño por fase),
+          historial multijugador (éxitos/fracasos en cooperativo, victorias/derrotas en versus), apodo, hora de guardado</td>
+        <td>Se guardan en tu dispositivo mientras juegas y, con la sesión iniciada, automáticamente en tu cuenta de nuestro servidor
+          (Unity Cloud Save). Las cuentas de invitado también se guardan.</td>
+      </tr>
+      <tr>
+        <td>Multijugador<br><span class="sub">(si se usa)</span></td>
+        <td>ID de jugador, apodo, información de sala y partida (modo, asiento, estado de listo),
+          estado de juego en tiempo real como la posición y el tamaño durante la partida, dirección IP para la conexión</td>
+        <td>Al empezar una partida cooperativa o versus, estos datos se intercambian con los demás jugadores de la misma partida
+          mediante Unity Lobby y Relay. No hay chat de voz ni de texto.</td>
+      </tr>
+      <tr>
+        <td>Automático<br><span class="sub">(uso del servicio)</span></td>
+        <td>Dirección IP, información del dispositivo y del sistema operativo, versión de la aplicación, hora de acceso</td>
+        <td>Unity Gaming Services los trata automáticamente para la autenticación, la seguridad y la prestación del servicio
+          al iniciar sesión, guardar en la nube y conectarse al multijugador</td>
+      </tr>
+      <tr>
+        <td>Automático<br><span class="sub">(anuncios)</span></td>
+        <td>ID de publicidad (AAID), ID del conjunto de aplicaciones, dirección IP (ubicación aproximada),
+          impresiones y clics de anuncios, información de diagnóstico como el rendimiento y los errores de la aplicación, temas y datos de atribución de los servicios de anuncios de Android (dispositivos compatibles)</td>
+        <td>Los recopila automáticamente el SDK de Google AdMob (anuncios intersticiales y bonificados)</td>
+      </tr>
+    </table></div>
+    <p>
+      Los únicos permisos del dispositivo que necesita la aplicación son el acceso a internet y el estado de la red, además de los que usa el SDK de anuncios
+      (Google Mobile Ads): el ID de publicidad, los servicios de anuncios de Android (ID de anuncios, atribución, temas), el bloqueo de activación y el servicio en primer plano
+      para tareas de anuncios. La aplicación no accede a tu ubicación, cámara, fotos, contactos, micrófono ni almacenamiento.
+      La aplicación no usa herramientas propias de analítica ni de informes de fallos.
+    </p>
+
+    <h2>2. Cómo usamos la información</h2>
+    <ul>
+      <li>Identificar tu cuenta y mantener la sesión iniciada (invitado o Google Play Juegos)</li>
+      <li>Restaurar tus registros de juego en otro dispositivo o tras reinstalar, mediante Google Play Juegos</li>
+      <li>Guardar y cargar en tu cuenta el progreso de fases, el historial multijugador y el apodo</li>
+      <li>Emparejamiento multijugador (los asientos vacíos se llenan con Nunis de IA), desarrollo de las partidas y mostrar tu apodo a otros jugadores</li>
+      <li>Prevenir abusos y mantener la estabilidad del servicio</li>
+      <li>Mostrar anuncios (Google AdMob)</li>
+    </ul>
+
+    <h2>3. Qué pueden ver otros jugadores</h2>
+    <p>
+      En el multijugador, los demás jugadores de la misma partida solo ven tu <strong>apodo</strong> y el movimiento
+      y tamaño de tu Nuni durante la partida. No se muestran los datos de tu cuenta de Google Play Juegos ni tu ID de jugador.
+      Puedes cambiar tu apodo cuando quieras tocando el perfil en la parte superior izquierda del vestíbulo.
+    </p>
+
+    <h2>4. Plazo de conservación</h2>
+    <ul>
+      <li>La información de la cuenta, los registros de juego y el apodo se <strong>destruyen sin demora cuando eliminas tu cuenta</strong>.</li>
+      <li>Desinstalar la aplicación no elimina una cuenta de invitado de nuestro servidor. Elimínala antes con <code>Perfil → Eliminar cuenta</code>.</li>
+      <li>La información de salas y partidas multijugador se elimina automáticamente tras la partida, según las políticas del servicio de Unity.</li>
+      <li>Cerrar sesión solo desconecta este dispositivo; tus registros permanecen en el servidor y se restauran al volver a iniciar sesión.</li>
+      <li>Los registros de acceso que tratan nuestros proveedores (Unity, Google) por seguridad y operación se conservan y eliminan según las políticas de cada empresa.</li>
+      <li>Cuando la ley exige conservarlos, los datos se guardan solo durante ese plazo y después se destruyen.</li>
+    </ul>
+
+    <h2>5. Encargados del tratamiento y cesión a terceros</h2>
+    <p>La aplicación no vende ni cede tu información personal a terceros. Encargamos a los siguientes servicios el tratamiento necesario para el funcionamiento de la aplicación.</p>
+    <div class="tbl"><table>
+      <tr><th>Encargado</th><th>Tarea</th><th>Información tratada</th></tr>
+      <tr>
+        <td>Unity Technologies<br><span class="sub">(Unity Gaming Services)</span></td>
+        <td>Autenticación de cuentas (Authentication), almacenamiento de registros de juego (Cloud Save), salas y retransmisión multijugador (Lobby, Relay)</td>
+        <td>ID de jugador, token de autenticación, información de vinculación con Play Juegos, apodo, registros de juego, información de partidas multijugador, dirección IP, información del dispositivo y del sistema operativo</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">(Servicios de juegos de Google Play)</span></td>
+        <td>Inicio de sesión con Google Play Juegos</td>
+        <td>ID de jugador de Play Juegos, nombre visible e imagen de perfil, código de autorización de servidor</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">(AdMob)</span></td>
+        <td>Anuncios en la aplicación (intersticiales y bonificados)</td>
+        <td>ID de publicidad, dirección IP, registros de uso de anuncios, información de diagnóstico</td>
+      </tr>
+    </table></div>
+
+    <h2>6. Transferencia internacional</h2>
+    <p>Como los servidores de los encargados están fuera de Corea, la información personal se transfiere al extranjero como se indica a continuación para prestar el servicio (artículo 28-8 de la PIPA).</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Destinatarios</th><td>
+        Unity Technologies (30 3rd Street, San Francisco, CA 94103, EE. UU.) — <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Política de privacidad de Unity</a><br>
+        Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, EE. UU.) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de privacidad de Google</a></td></tr>
+      <tr><th>Países</th><td>Estados Unidos y los centros de datos que cada empresa opera o utiliza en todo el mundo</td></tr>
+      <tr><th>Datos</th><td>ID de jugador, token de autenticación, información de la cuenta de Play Juegos, apodo, registros de juego, información de partidas multijugador, dirección IP, información del dispositivo y del sistema operativo, ID de publicidad, registros de uso de anuncios, información de diagnóstico</td></tr>
+      <tr><th>Cuándo y cómo</th><td>Se envían mediante conexiones cifradas (HTTPS/TLS) mientras usas la aplicación</td></tr>
+      <tr><th>Finalidad y conservación</th><td>Autenticación, almacenamiento de registros de juego, multijugador, anuncios / hasta que elimines tu cuenta (los registros de acceso y los datos relacionados con anuncios siguen las políticas de cada empresa)</td></tr>
+      <tr><th>Cómo negarte</th><td>Si no deseas la transferencia, puedes dejar de usar la aplicación y eliminar tu cuenta.
+        Sin la transferencia no están disponibles las funciones de servidor como el guardado en la nube, la vinculación con Play Juegos y el multijugador.
+        Puedes eliminar el ID de publicidad como se explica en el apartado 7.</td></tr>
+    </table></div>
+
+    <h2>7. Tus derechos</h2>
+    <p>Puedes ejercer los siguientes derechos en cualquier momento.</p>
+    <ul>
+      <li><strong>Acceso y rectificación</strong> — Toca el perfil en la parte superior izquierda del vestíbulo para ver tu apodo, método de inicio de sesión, progreso de fases e historial multijugador, y para cambiar tu apodo.</li>
+      <li><strong>Eliminación de la cuenta</strong> — Confírmalo en <code>Perfil → Eliminar cuenta</code> para eliminarla tú mismo.
+        Tus registros de juego y tu cuenta en el servidor y los registros de este dispositivo se eliminan de inmediato, y empiezas de nuevo como un invitado nuevo.
+        Si no puedes usar la aplicación, también puedes solicitarlo en la <a href="./delete-account.html#es">página de solicitud de eliminación de cuenta</a>.</li>
+      <li><strong>Desvincular Play Juegos</strong> — Al eliminar tu cuenta también se elimina la vinculación.
+        Los registros del lado de Google se gestionan en los ajustes de la aplicación Google Play Juegos o en tu <a href="https://myaccount.google.com/" target="_blank" rel="noopener">cuenta de Google</a>.</li>
+      <li><strong>Suspensión del tratamiento, retirada del consentimiento, etc.</strong> — Escríbenos a la dirección del apartado 12 y actuaremos sin demora.</li>
+      <li><strong>Desactivar la personalización de anuncios</strong> — En Android, ve a <code>Ajustes → Privacidad → Anuncios</code> para eliminar o restablecer tu ID de publicidad (los nombres de los menús pueden variar según el dispositivo).</li>
+    </ul>
+
+    <h2>8. Procedimiento y método de destrucción</h2>
+    <p>La información personal se destruye sin demora cuando termina el plazo de conservación o se cumple su finalidad. Los archivos electrónicos se eliminan de forma permanente e irrecuperable.</p>
+
+    <h2>9. Medidas de seguridad</h2>
+    <ul>
+      <li>Todas las comunicaciones se cifran con HTTPS/TLS.</li>
+      <li>Solo el titular de la cuenta autenticado por Unity puede leer y escribir sus registros de juego.</li>
+      <li>Nunca recibimos ni podemos ver la contraseña ni el correo de tu cuenta de Google.</li>
+      <li>En el multijugador, solo se envían a otros jugadores tu apodo y el estado de la partida.</li>
+    </ul>
+
+    <h2>10. Herramientas de recopilación automática</h2>
+    <p>La aplicación no usa cookies web. El SDK de Google AdMob usa el ID de publicidad para mostrar anuncios; puedes eliminarlo o restablecerlo como se explica en el apartado 7.</p>
+
+    <h2>11. Menores</h2>
+    <p>La aplicación no está dirigida a menores de 14 años y no recopila a sabiendas su información personal. Si descubrimos que se ha recopilado información de un menor de 14 años, la eliminaremos de inmediato.</p>
+
+    <h2>12. Responsable de privacidad y contacto</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Desarrollador</th><td>C&amp;C F.</td></tr>
+      <tr><th>Responsable de privacidad</th><td>C&amp;C F.</td></tr>
+      <tr><th>Correo</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>Para preguntas, quejas o reclamaciones sobre información personal, escríbenos y te responderemos con atención. También puedes contactar con los siguientes organismos coreanos.</p>
+    <ul>
+      <li>Comité de Mediación de Conflictos sobre Información Personal: +82-1833-6972 (www.kopico.go.kr)</li>
+      <li>Centro de Denuncias de Vulneración de Información Personal: 118 (privacy.kisa.or.kr)</li>
+    </ul>
+
+    <h2>13. Cambios en esta política</h2>
+    <p>Si esta política cambia, publicaremos los cambios en esta página junto con la fecha de entrada en vigor.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Publicación</th><td>14 de noviembre de 2026</td></tr>
+      <tr><th>Entrada en vigor</th><td>14 de noviembre de 2026</td></tr>
+      <tr><th>Traducción</th><td>1 de diciembre de 2026 (en caso de discrepancia, prevalece la versión en coreano)</td></tr>
+    </table></div>
+  </div>
+
+  <footer>© 2026 Ice in the Hole · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── 日本語 ───────────────────────────── -->
+  <section data-lang="ja" lang="ja">
+  <header>
+    <h1>プライバシーポリシー</h1>
+    <p>アイス・イン・ザ・ホール（Ice in the Hole）</p>
+  </header>
+
+  <nav class="links">
+    <a href="./delete-account.html#ja">アカウント削除のリクエスト</a>
+  </nav>
+
+  <div class="card">
+    <p>
+      <strong>アイス・イン・ザ・ホール</strong>（以下「本アプリ」）は、利用者の個人情報を大切に扱い、
+      韓国の個人情報保護法（PIPA）その他の関係法令を遵守します。
+      本ポリシーでは、本アプリが何を、何のために収集し、誰に処理を委託し、どのくらいの期間保管し、
+      どのように破棄するかを説明します。
+    </p>
+
+    <h2>1. 収集する情報</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">区分</th><th>項目</th><th>収集方法</th></tr>
+      <tr>
+        <td>必須<br><span class="sub">（ゲスト）</span></td>
+        <td>匿名のアカウント識別子（プレイヤーID）、認証トークン</td>
+        <td>本アプリを初めて開いたときにゲストアカウントが自動で作成されます（Unity Authentication）。
+          メールアドレス、氏名、電話番号など個人を特定できる情報は求めません。</td>
+      </tr>
+      <tr>
+        <td>任意<br><span class="sub">（Google Play ゲーム）</span></td>
+        <td>Google Play ゲームのプレイヤーID、Play ゲームの表示名（ゲーマータグ）とプロフィール画像のURL、
+          ログインに使う1回限りのサーバー認証コード</td>
+        <td>Android 端末で Google Play ゲームが使える場合、本アプリが自動でログインを試みます。
+          プロフィールの <code>アカウント連携（Play ゲーム）</code> から自分で連携することもできます。
+          本アプリは Google アカウントのメールアドレスや連絡先を求めず、連携した Play ゲームのアカウントは
+          ゲームの記録をほかの端末に引き継ぐためだけに使います。</td>
+      </tr>
+      <tr>
+        <td>必須</td>
+        <td>ニックネーム（10文字まで）</td>
+        <td>最初は <code>ヌニ1a2b</code> のような名前が自動で付きます。プロフィールで変更できます。</td>
+      </tr>
+      <tr>
+        <td>ゲームの記録</td>
+        <td>ステージの進行状況（解放したステージ、クリアしたステージ、ステージごとの最大サイズ）、
+          マルチプレイの戦績（協力の成功・失敗、対戦の勝利・敗北）、ニックネーム、保存日時</td>
+        <td>プレイ中に端末へ保存され、ログイン中は当社サーバーのアカウントにも自動で保存されます
+          （Unity Cloud Save）。ゲストアカウントも保存されます。</td>
+      </tr>
+      <tr>
+        <td>マルチプレイ<br><span class="sub">（利用時）</span></td>
+        <td>プレイヤーID、ニックネーム、ロビーと試合の情報（モード、席、準備状態）、
+          試合中の位置やサイズなどのリアルタイムなゲーム状態、接続のためのIPアドレス</td>
+        <td>協力・対戦の試合を始めると、Unity Lobby と Relay を通じて同じ試合のほかのプレイヤーとやり取りされます。
+          ボイスチャットやテキストチャットはありません。</td>
+      </tr>
+      <tr>
+        <td>自動<br><span class="sub">（サービス利用）</span></td>
+        <td>IPアドレス、端末とOSの情報、アプリのバージョン、アクセス日時</td>
+        <td>ログイン、クラウド保存、マルチプレイ接続の際に、認証・セキュリティ・サービス提供のため
+          Unity Gaming Services が自動で処理します</td>
+      </tr>
+      <tr>
+        <td>自動<br><span class="sub">（広告）</span></td>
+        <td>広告ID（AAID）、アプリセットID、IPアドレス（おおよその位置）、
+          広告の表示とクリック、アプリのパフォーマンスやエラーなどの診断情報、Android 広告サービスのトピックとアトリビューションのデータ（対応端末）</td>
+        <td>Google AdMob SDK が自動で収集します（インタースティシャル広告、リワード広告）</td>
+      </tr>
+    </table></div>
+    <p>
+      本アプリが必要とする端末の権限は、インターネット接続とネットワーク状態、そして広告SDK（Google Mobile Ads）が使う
+      広告ID、Android 広告サービス（広告ID・アトリビューション・トピック）、広告処理のためのスリープ防止とフォアグラウンドサービスだけです。
+      位置情報、カメラ、写真、連絡先、マイク、ストレージにはアクセスしません。
+      本アプリは独自の分析ツールやクラッシュ収集ツールを使っていません。
+    </p>
+
+    <h2>2. 利用目的</h2>
+    <ul>
+      <li>アカウントの識別とログイン状態の維持（ゲストまたは Google Play ゲーム）</li>
+      <li>Google Play ゲームによる、ほかの端末や再インストール後のゲーム記録の復元</li>
+      <li>ステージの進行状況、マルチプレイの戦績、ニックネームのアカウントへの保存と読み込み</li>
+      <li>マルチプレイのマッチング（空席は AI ヌニが埋めます）、試合の進行、ほかのプレイヤーへのニックネーム表示</li>
+      <li>不正利用の防止とサービスの安定運用</li>
+      <li>広告の表示（Google AdMob）</li>
+    </ul>
+
+    <h2>3. ほかのプレイヤーに見える情報</h2>
+    <p>
+      マルチプレイでは、同じ試合のほかのプレイヤーに見えるのは<strong>ニックネーム</strong>と、試合中のヌニの動きとサイズだけです。
+      Google Play ゲームのアカウント情報やプレイヤーIDは表示されません。
+      ニックネームは、ロビー左上のプロフィールをタップしていつでも変更できます。
+    </p>
+
+    <h2>4. 保管期間</h2>
+    <ul>
+      <li>アカウント情報、ゲームの記録、ニックネームは<strong>アカウントを削除すると遅滞なく破棄</strong>されます。</li>
+      <li>アプリを削除しても、ゲストアカウントは当社サーバーから削除されません。先に <code>プロフィール → アカウント削除</code> で削除してください。</li>
+      <li>マルチプレイのロビーと試合の情報は、Unity のサービスポリシーに従い試合後に自動で削除されます。</li>
+      <li>ログアウトはこの端末のログインを解除するだけで、記録はサーバーに残り、再ログインすると復元されます。</li>
+      <li>委託先（Unity、Google）がセキュリティと運用のために処理するアクセスログは、各社のポリシーに従って保管・削除されます。</li>
+      <li>法令で保管が義務付けられている場合は、その期間だけ保管したのち破棄します。</li>
+    </ul>
+
+    <h2>5. 処理の委託と第三者提供</h2>
+    <p>本アプリは個人情報を第三者に販売・提供しません。アプリの運営に必要な処理を次のサービスに委託しています。</p>
+    <div class="tbl"><table>
+      <tr><th>委託先</th><th>業務</th><th>処理する情報</th></tr>
+      <tr>
+        <td>Unity Technologies<br><span class="sub">（Unity Gaming Services）</span></td>
+        <td>アカウント認証（Authentication）、ゲーム記録の保存（Cloud Save）、マルチプレイのロビーとリレー（Lobby、Relay）</td>
+        <td>プレイヤーID、認証トークン、Play ゲームの連携情報、ニックネーム、ゲームの記録、マルチプレイの試合情報、IPアドレス、端末とOSの情報</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">（Google Play ゲームサービス）</span></td>
+        <td>Google Play ゲームでのログイン</td>
+        <td>Play ゲームのプレイヤーID、表示名とプロフィール画像、サーバー認証コード</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">（AdMob）</span></td>
+        <td>アプリ内広告（インタースティシャル、リワード）</td>
+        <td>広告ID、IPアドレス、広告の利用記録、診断情報</td>
+      </tr>
+    </table></div>
+
+    <h2>6. 国外への移転</h2>
+    <p>委託先のサーバーが韓国国外にあるため、サービス提供のために個人情報を次のとおり国外へ移転します（PIPA 第28条の8）。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">移転先</th><td>
+        Unity Technologies（30 3rd Street, San Francisco, CA 94103, USA）— <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity プライバシーポリシー</a><br>
+        Google LLC（1600 Amphitheatre Parkway, Mountain View, CA 94043, USA）— <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></td></tr>
+      <tr><th>国</th><td>米国および各社が世界で運営・利用するデータセンター</td></tr>
+      <tr><th>項目</th><td>プレイヤーID、認証トークン、Play ゲームのアカウント情報、ニックネーム、ゲームの記録、マルチプレイの試合情報、IPアドレス、端末とOSの情報、広告ID、広告の利用記録、診断情報</td></tr>
+      <tr><th>時期と方法</th><td>アプリの利用中に、暗号化された通信（HTTPS/TLS）で送信されます</td></tr>
+      <tr><th>目的と保管期間</th><td>認証、ゲーム記録の保存、マルチプレイ、広告／アカウントを削除するまで（アクセスログと広告関連データは各社のポリシーに従います）</td></tr>
+      <tr><th>拒否の方法</th><td>移転を望まない場合は、アプリの利用をやめてアカウントを削除できます。
+        移転を行わないと、クラウド保存、Play ゲーム連携、マルチプレイなどのサーバー機能は使えません。
+        広告IDは第7項の方法で削除できます。</td></tr>
+    </table></div>
+
+    <h2>7. 利用者の権利</h2>
+    <p>利用者はいつでも次の権利を行使できます。</p>
+    <ul>
+      <li><strong>閲覧と訂正</strong> — ロビー左上のプロフィールをタップすると、ニックネーム、ログイン方法、ステージの進行状況、マルチプレイの戦績を確認し、ニックネームを変更できます。</li>
+      <li><strong>アカウントの削除</strong> — <code>プロフィール → アカウント削除</code> で確認すると、自分で削除できます。
+        サーバー上のゲーム記録とアカウント、この端末の記録がすぐに削除され、新しいゲストとして始まります。
+        アプリを使えない場合は、<a href="./delete-account.html#ja">アカウント削除リクエストのページ</a>から依頼することもできます。</li>
+      <li><strong>Play ゲーム連携の解除</strong> — アカウントを削除すると連携も解除されます。
+        Google 側の記録は、Google Play ゲーム アプリの設定や <a href="https://myaccount.google.com/" target="_blank" rel="noopener">Google アカウント</a>で管理できます。</li>
+      <li><strong>処理の停止、同意の撤回など</strong> — 第12項のメールアドレスにご連絡いただければ、遅滞なく対応します。</li>
+      <li><strong>広告のカスタマイズをオフにする</strong> — Android の <code>設定 → プライバシー → 広告</code> で広告IDを削除またはリセットできます（メニュー名は端末によって異なる場合があります）。</li>
+    </ul>
+
+    <h2>8. 破棄の手順と方法</h2>
+    <p>個人情報は、保管期間が終了したとき、または目的を達成したときに遅滞なく破棄します。電子ファイルは復元できない方法で完全に削除します。</p>
+
+    <h2>9. 安全管理措置</h2>
+    <ul>
+      <li>すべての通信は HTTPS/TLS で暗号化されます。</li>
+      <li>ゲームの記録は、Unity で認証されたアカウントの本人だけが読み書きできます。</li>
+      <li>Google アカウントのパスワードやメールアドレスを当社が受け取ることはなく、見ることもできません。</li>
+      <li>マルチプレイでは、ほかのプレイヤーにはニックネームと試合の状態だけが送られます。</li>
+    </ul>
+
+    <h2>10. 自動収集ツール</h2>
+    <p>本アプリはウェブの Cookie を使いません。Google AdMob SDK は広告表示のために広告IDを使います。広告IDは第7項の方法で削除またはリセットできます。</p>
+
+    <h2>11. 子ども</h2>
+    <p>本アプリは14歳未満の子どもを対象としておらず、その個人情報を意図的に収集しません。14歳未満の子どもの情報を収集していたことが分かった場合は、すぐに削除します。</p>
+
+    <h2>12. 個人情報保護責任者と連絡先</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">開発者</th><td>C&amp;C F.</td></tr>
+      <tr><th>個人情報保護責任者</th><td>C&amp;C F.</td></tr>
+      <tr><th>メール</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>個人情報に関するお問い合わせ、苦情、救済の申し立ては、メールでご連絡いただければ誠実に対応します。次の韓国の機関に問い合わせることもできます。</p>
+    <ul>
+      <li>個人情報紛争調停委員会：+82-1833-6972（www.kopico.go.kr）</li>
+      <li>個人情報侵害申告センター：118（privacy.kisa.or.kr）</li>
+    </ul>
+
+    <h2>13. 本ポリシーの変更</h2>
+    <p>本ポリシーを変更する場合は、変更内容を施行日とともにこのページでお知らせします。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">公表日</th><td>2026年11月14日</td></tr>
+      <tr><th>施行日</th><td>2026年11月14日</td></tr>
+      <tr><th>翻訳</th><td>2026年12月1日（内容に相違がある場合は韓国語版が優先されます）</td></tr>
+    </table></div>
+  </div>
+
+  <footer>© 2026 アイス・イン・ザ・ホール · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── 繁體中文 ───────────────────────────── -->
+  <section data-lang="zh" lang="zh-Hant">
+  <header>
+    <h1>隱私權政策</h1>
+    <p>雪人吞吞洞（Ice in the Hole）</p>
+  </header>
+
+  <nav class="links">
+    <a href="./delete-account.html#zh">申請刪除帳號</a>
+  </nav>
+
+  <div class="card">
+    <p>
+      <strong>雪人吞吞洞</strong>（以下稱「本應用程式」）重視您的個人資料，並遵守
+      韓國《個人資訊保護法》（PIPA）及其他相關法令。
+      本政策說明本應用程式蒐集哪些資料、為何蒐集、委託誰處理、保存多久，
+      以及如何銷毀。
+    </p>
+
+    <h2>1. 蒐集的資料</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">類別</th><th>項目</th><th>蒐集方式</th></tr>
+      <tr>
+        <td>必要<br><span class="sub">（訪客）</span></td>
+        <td>匿名帳號識別碼（玩家 ID）、驗證權杖</td>
+        <td>第一次開啟本應用程式時會自動建立訪客帳號（Unity Authentication）。
+          不會要求電子郵件、姓名、電話號碼等可識別個人身分的資料。</td>
+      </tr>
+      <tr>
+        <td>選擇<br><span class="sub">（Google Play 遊戲）</span></td>
+        <td>Google Play 遊戲玩家 ID、Play 遊戲顯示名稱（玩家代號）與個人資料圖片網址、
+          登入時使用的一次性伺服器授權碼</td>
+        <td>如果您的 Android 裝置可使用 Google Play 遊戲，本應用程式會嘗試自動登入；
+          您也可以在個人檔案中點選 <code>連結帳號（Play 遊戲）</code> 自行連結。
+          本應用程式不會要求您的 Google 帳戶電子郵件或聯絡人，連結的 Play 遊戲帳戶
+          僅用於把遊戲紀錄帶到其他裝置。</td>
+      </tr>
+      <tr>
+        <td>必要</td>
+        <td>暱稱（最多 10 個字）</td>
+        <td>一開始會自動給予 <code>努妮1a2b</code> 這類名稱，可在個人檔案中變更。</td>
+      </tr>
+      <tr>
+        <td>遊戲紀錄</td>
+        <td>關卡進度（已解鎖關卡、已通關關卡、各關卡最大尺寸）、
+          多人戰績（合作成功／失敗、對戰勝利／失敗）、暱稱、儲存時間</td>
+        <td>遊玩時儲存在您的裝置上；登入期間也會自動儲存到本公司伺服器上的帳號
+          （Unity Cloud Save）。訪客帳號同樣會儲存。</td>
+      </tr>
+      <tr>
+        <td>多人遊戲<br><span class="sub">（使用時）</span></td>
+        <td>玩家 ID、暱稱、大廳與對局資訊（模式、座位、準備狀態）、
+          對局中的位置與尺寸等即時遊戲狀態、連線所需的 IP 位址</td>
+        <td>開始合作或對戰對局時，會透過 Unity Lobby 與 Relay 與同一對局的其他玩家交換。
+          沒有語音或文字聊天。</td>
+      </tr>
+      <tr>
+        <td>自動<br><span class="sub">（使用服務）</span></td>
+        <td>IP 位址、裝置與作業系統資訊、應用程式版本、存取時間</td>
+        <td>登入、雲端儲存與多人連線時，為了驗證、安全與提供服務，
+          由 Unity Gaming Services 自動處理</td>
+      </tr>
+      <tr>
+        <td>自動<br><span class="sub">（廣告）</span></td>
+        <td>廣告 ID（AAID）、應用程式集 ID、IP 位址（概略位置）、
+          廣告曝光與點擊、應用程式效能與錯誤等診斷資訊、Android 廣告服務的主題與成效歸因資料（支援的裝置）</td>
+        <td>由 Google AdMob SDK 自動蒐集（插頁式廣告、獎勵廣告）</td>
+      </tr>
+    </table></div>
+    <p>
+      本應用程式需要的裝置權限只有網路存取與網路狀態，以及廣告 SDK（Google Mobile Ads）使用的
+      廣告 ID、Android 廣告服務（廣告 ID、成效歸因、主題）、廣告作業所需的防止休眠與前景服務。
+      本應用程式不會存取您的位置、相機、相片、聯絡人、麥克風或儲存空間。
+      本應用程式未使用其他分析或當機回報工具。
+    </p>
+
+    <h2>2. 資料的使用目的</h2>
+    <ul>
+      <li>識別您的帳號並維持登入狀態（訪客或 Google Play 遊戲）</li>
+      <li>透過 Google Play 遊戲，在其他裝置或重新安裝後還原遊戲紀錄</li>
+      <li>將關卡進度、多人戰績與暱稱儲存到帳號並讀取</li>
+      <li>多人配對（空位由 AI 努妮補上）、進行對局，以及向其他玩家顯示您的暱稱</li>
+      <li>防止濫用並維持服務穩定</li>
+      <li>顯示廣告（Google AdMob）</li>
+    </ul>
+
+    <h2>3. 其他玩家可以看到的資訊</h2>
+    <p>
+      在多人遊戲中，同一對局的其他玩家只會看到您的<strong>暱稱</strong>，以及對局中努妮的移動與尺寸。
+      不會顯示您的 Google Play 遊戲帳戶資訊與玩家 ID。
+      您可以隨時點選大廳左上角的個人檔案變更暱稱。
+    </p>
+
+    <h2>4. 保存期間</h2>
+    <ul>
+      <li>帳號資訊、遊戲紀錄與暱稱會在<strong>您刪除帳號時立即銷毀</strong>。</li>
+      <li>解除安裝應用程式不會從本公司伺服器刪除訪客帳號。請先透過 <code>個人檔案 → 刪除帳號</code> 刪除。</li>
+      <li>多人大廳與對局資訊會依 Unity 的服務政策，在對局結束後自動刪除。</li>
+      <li>登出只會讓這台裝置登出，紀錄仍保留在伺服器上，再次登入即可還原。</li>
+      <li>受託廠商（Unity、Google）為安全與營運而處理的存取紀錄，依各公司的政策保存與刪除。</li>
+      <li>法令要求保存時，僅於該期間保存，期滿後銷毀。</li>
+    </ul>
+
+    <h2>5. 委託處理與提供第三方</h2>
+    <p>本應用程式不會出售或提供您的個人資料給第三方。我們將營運應用程式所需的處理委託給下列服務。</p>
+    <div class="tbl"><table>
+      <tr><th>受託者</th><th>業務</th><th>處理的資料</th></tr>
+      <tr>
+        <td>Unity Technologies<br><span class="sub">（Unity Gaming Services）</span></td>
+        <td>帳號驗證（Authentication）、遊戲紀錄儲存（Cloud Save）、多人大廳與中繼（Lobby、Relay）</td>
+        <td>玩家 ID、驗證權杖、Play 遊戲連結資訊、暱稱、遊戲紀錄、多人對局資訊、IP 位址、裝置與作業系統資訊</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">（Google Play 遊戲服務）</span></td>
+        <td>Google Play 遊戲登入</td>
+        <td>Play 遊戲玩家 ID、顯示名稱與個人資料圖片、伺服器授權碼</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">（AdMob）</span></td>
+        <td>應用程式內廣告（插頁式、獎勵）</td>
+        <td>廣告 ID、IP 位址、廣告使用紀錄、診斷資訊</td>
+      </tr>
+    </table></div>
+
+    <h2>6. 跨境傳輸</h2>
+    <p>由於受託者的伺服器位於韓國境外，為提供服務，個人資料會依下列方式傳輸至境外（PIPA 第 28 條之 8）。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">接收者</th><td>
+        Unity Technologies（30 3rd Street, San Francisco, CA 94103, USA）— <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity 隱私權政策</a><br>
+        Google LLC（1600 Amphitheatre Parkway, Mountain View, CA 94043, USA）— <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a></td></tr>
+      <tr><th>國家</th><td>美國及各公司在全球營運或使用的資料中心</td></tr>
+      <tr><th>項目</th><td>玩家 ID、驗證權杖、Play 遊戲帳戶資訊、暱稱、遊戲紀錄、多人對局資訊、IP 位址、裝置與作業系統資訊、廣告 ID、廣告使用紀錄、診斷資訊</td></tr>
+      <tr><th>時間與方式</th><td>使用應用程式期間，透過加密連線（HTTPS/TLS）傳送</td></tr>
+      <tr><th>目的與保存期間</th><td>驗證、遊戲紀錄儲存、多人遊戲、廣告／直到您刪除帳號為止（存取紀錄與廣告相關資料依各公司政策）</td></tr>
+      <tr><th>拒絕方式</th><td>若不希望傳輸，您可以停止使用應用程式並刪除帳號。
+        不進行傳輸時，將無法使用雲端儲存、Play 遊戲連結與多人遊戲等伺服器功能。
+        廣告 ID 可依第 7 項說明刪除。</td></tr>
+    </table></div>
+
+    <h2>7. 您的權利</h2>
+    <p>您可以隨時行使下列權利。</p>
+    <ul>
+      <li><strong>查閱與更正</strong> — 點選大廳左上角的個人檔案，即可查看暱稱、登入方式、關卡進度與多人戰績，並變更暱稱。</li>
+      <li><strong>刪除帳號</strong> — 在 <code>個人檔案 → 刪除帳號</code> 中確認即可自行刪除。
+        伺服器上的遊戲紀錄與帳號，以及這台裝置上的紀錄會立即刪除，並以新的訪客重新開始。
+        若無法使用應用程式，也可以透過<a href="./delete-account.html#zh">申請刪除帳號頁面</a>提出申請。</li>
+      <li><strong>解除 Play 遊戲連結</strong> — 刪除帳號時也會解除連結。
+        Google 端的紀錄可在 Google Play 遊戲應用程式設定或您的 <a href="https://myaccount.google.com/" target="_blank" rel="noopener">Google 帳戶</a>中管理。</li>
+      <li><strong>停止處理、撤回同意等</strong> — 請寄信至第 12 項的電子郵件地址，我們會立即處理。</li>
+      <li><strong>關閉個人化廣告</strong> — 在 Android 的 <code>設定 → 隱私權 → 廣告</code> 中可刪除或重設廣告 ID（選單名稱可能因裝置而異）。</li>
+    </ul>
+
+    <h2>8. 銷毀程序與方法</h2>
+    <p>個人資料在保存期間屆滿或目的達成後會立即銷毀。電子檔案會以無法復原的方式永久刪除。</p>
+
+    <h2>9. 安全措施</h2>
+    <ul>
+      <li>所有通訊皆以 HTTPS/TLS 加密。</li>
+      <li>只有經 Unity 驗證的帳號本人可以讀寫自己的遊戲紀錄。</li>
+      <li>我們絕不會收到，也無法看到您的 Google 帳戶密碼或電子郵件。</li>
+      <li>在多人遊戲中，只會將您的暱稱與對局狀態傳送給其他玩家。</li>
+    </ul>
+
+    <h2>10. 自動蒐集工具</h2>
+    <p>本應用程式不使用網頁 Cookie。Google AdMob SDK 會使用廣告 ID 顯示廣告；您可依第 7 項說明刪除或重設。</p>
+
+    <h2>11. 兒童</h2>
+    <p>本應用程式並非以未滿 14 歲的兒童為對象，也不會在知情的情況下蒐集其個人資料。若發現蒐集了未滿 14 歲兒童的資料，我們會立即刪除。</p>
+
+    <h2>12. 個人資料保護負責人與聯絡方式</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">開發者</th><td>C&amp;C F.</td></tr>
+      <tr><th>個人資料保護負責人</th><td>C&amp;C F.</td></tr>
+      <tr><th>電子郵件</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>如有個人資料相關的疑問、申訴或救濟需求，請寄電子郵件給我們，我們會誠心回覆。您也可以聯絡下列韓國機關。</p>
+    <ul>
+      <li>個人資訊糾紛調解委員會：+82-1833-6972（www.kopico.go.kr）</li>
+      <li>個人資訊侵害申報中心：118（privacy.kisa.or.kr）</li>
+    </ul>
+
+    <h2>13. 本政策的變更</h2>
+    <p>本政策如有變更，我們會在此頁面公告變更內容與生效日期。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">公告日期</th><td>2026 年 11 月 14 日</td></tr>
+      <tr><th>生效日期</th><td>2026 年 11 月 14 日</td></tr>
+      <tr><th>翻譯</th><td>2026 年 12 月 1 日（內容如有出入，以韓文版為準）</td></tr>
+    </table></div>
+  </div>
+
+  <footer>© 2026 雪人吞吞洞 · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── ไทย ───────────────────────────── -->
+  <section data-lang="th" lang="th">
+  <header>
+    <h1>นโยบายความเป็นส่วนตัว</h1>
+    <p>ไอซ์ อิน เดอะ โฮล (Ice in the Hole)</p>
+  </header>
+
+  <nav class="links">
+    <a href="./delete-account.html#th">คำขอลบบัญชี</a>
+  </nav>
+
+  <div class="card">
+    <p>
+      <strong>ไอซ์ อิน เดอะ โฮล</strong> (ต่อไปนี้เรียกว่า "แอป") ดูแลข้อมูลส่วนบุคคลของคุณอย่างระมัดระวัง และปฏิบัติตาม
+      พระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคลของเกาหลี (PIPA) และกฎหมายอื่นที่เกี่ยวข้อง
+      นโยบายนี้อธิบายว่าแอปเก็บข้อมูลอะไร เพื่ออะไร ใครประมวลผลแทนเรา เก็บไว้นานเท่าใด
+      และทำลายอย่างไร
+    </p>
+
+    <h2>1. ข้อมูลที่เราเก็บ</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ประเภท</th><th>รายการ</th><th>วิธีเก็บ</th></tr>
+      <tr>
+        <td>จำเป็น<br><span class="sub">(ผู้เยี่ยมชม)</span></td>
+        <td>รหัสระบุบัญชีแบบไม่ระบุตัวตน (รหัสผู้เล่น) โทเค็นยืนยันตัวตน</td>
+        <td>บัญชีผู้เยี่ยมชมจะถูกสร้างให้อัตโนมัติเมื่อเปิดแอปครั้งแรก (Unity Authentication)
+          แอปไม่ขออีเมล ชื่อ หมายเลขโทรศัพท์ หรือข้อมูลอื่นที่ระบุตัวคุณได้</td>
+      </tr>
+      <tr>
+        <td>ไม่บังคับ<br><span class="sub">(Google Play เกม)</span></td>
+        <td>รหัสผู้เล่น Google Play เกม ชื่อที่แสดงของ Play เกม (เกมเมอร์แท็ก) และ URL รูปโปรไฟล์
+          รหัสการให้สิทธิ์เซิร์ฟเวอร์แบบใช้ครั้งเดียวสำหรับการลงชื่อเข้าใช้</td>
+        <td>หากใช้ Google Play เกมได้บนอุปกรณ์ Android ของคุณ แอปจะพยายามลงชื่อเข้าใช้ให้อัตโนมัติ
+          คุณยังเชื่อมโยงเองได้ด้วย <code>เชื่อมโยงบัญชี (Play เกม)</code> ในโปรไฟล์
+          แอปไม่ขออีเมลบัญชี Google หรือรายชื่อติดต่อของคุณ และใช้บัญชี Play เกมที่เชื่อมโยง
+          เพื่อย้ายบันทึกเกมไปยังอุปกรณ์อื่นเท่านั้น</td>
+      </tr>
+      <tr>
+        <td>จำเป็น</td>
+        <td>ชื่อเล่น (ไม่เกิน 10 ตัวอักษร)</td>
+        <td>ตอนแรกจะได้รับชื่ออย่าง <code>นูนี่1a2b</code> โดยอัตโนมัติ และเปลี่ยนได้ในโปรไฟล์</td>
+      </tr>
+      <tr>
+        <td>บันทึกเกม</td>
+        <td>ความคืบหน้าด่าน (ด่านที่ปลดล็อก ด่านที่ผ่าน ขนาดสูงสุดของแต่ละด่าน)
+          สถิติผู้เล่นหลายคน (สำเร็จ/ล้มเหลวในโหมดร่วมมือ ชนะ/แพ้ในโหมดแข่งขัน) ชื่อเล่น เวลาที่บันทึก</td>
+        <td>บันทึกไว้ในอุปกรณ์ขณะเล่น และเมื่อลงชื่อเข้าใช้อยู่ จะบันทึกลงบัญชีบนเซิร์ฟเวอร์ของเราโดยอัตโนมัติ
+          (Unity Cloud Save) บัญชีผู้เยี่ยมชมก็ถูกบันทึกด้วย</td>
+      </tr>
+      <tr>
+        <td>ผู้เล่นหลายคน<br><span class="sub">(เมื่อใช้)</span></td>
+        <td>รหัสผู้เล่น ชื่อเล่น ข้อมูลล็อบบี้และแมตช์ (โหมด ที่นั่ง สถานะพร้อม)
+          สถานะเกมแบบเรียลไทม์ เช่น ตำแหน่งและขนาดระหว่างแมตช์ ที่อยู่ IP สำหรับการเชื่อมต่อ</td>
+        <td>เมื่อเริ่มแมตช์ร่วมมือหรือแข่งขัน ข้อมูลเหล่านี้จะแลกเปลี่ยนกับผู้เล่นคนอื่นในแมตช์เดียวกัน
+          ผ่าน Unity Lobby และ Relay ไม่มีแชทเสียงหรือแชทข้อความ</td>
+      </tr>
+      <tr>
+        <td>อัตโนมัติ<br><span class="sub">(การใช้บริการ)</span></td>
+        <td>ที่อยู่ IP ข้อมูลอุปกรณ์และระบบปฏิบัติการ เวอร์ชันแอป เวลาที่เข้าใช้</td>
+        <td>Unity Gaming Services ประมวลผลอัตโนมัติเพื่อการยืนยันตัวตน ความปลอดภัย และการให้บริการ
+          ระหว่างการลงชื่อเข้าใช้ การบันทึกบนคลาวด์ และการเชื่อมต่อผู้เล่นหลายคน</td>
+      </tr>
+      <tr>
+        <td>อัตโนมัติ<br><span class="sub">(โฆษณา)</span></td>
+        <td>รหัสโฆษณา (AAID) รหัสชุดแอป ที่อยู่ IP (ตำแหน่งโดยประมาณ)
+          การแสดงและการคลิกโฆษณา ข้อมูลการวินิจฉัย เช่น ประสิทธิภาพและข้อผิดพลาดของแอป หัวข้อและข้อมูลการระบุแหล่งที่มาของบริการโฆษณา Android (อุปกรณ์ที่รองรับ)</td>
+        <td>เก็บโดยอัตโนมัติโดย Google AdMob SDK (โฆษณาคั่นระหว่างหน้าและโฆษณาที่มีรางวัล)</td>
+      </tr>
+    </table></div>
+    <p>
+      สิทธิ์อุปกรณ์ที่แอปต้องใช้มีเพียงการเข้าถึงอินเทอร์เน็ตและสถานะเครือข่าย รวมถึงสิทธิ์ที่ SDK โฆษณา (Google Mobile Ads) ใช้
+      ได้แก่ รหัสโฆษณา บริการโฆษณา Android (รหัสโฆษณา การระบุแหล่งที่มา หัวข้อ) การป้องกันไม่ให้เครื่องพักหน้าจอ และบริการที่ทำงานเบื้องหน้าสำหรับงานโฆษณา
+      แอปไม่เข้าถึงตำแหน่ง กล้อง รูปภาพ รายชื่อติดต่อ ไมโครโฟน หรือพื้นที่เก็บข้อมูลของคุณ
+      แอปไม่ใช้เครื่องมือวิเคราะห์หรือรายงานข้อขัดข้องแยกต่างหาก
+    </p>
+
+    <h2>2. วิธีที่เราใช้ข้อมูล</h2>
+    <ul>
+      <li>ระบุบัญชีของคุณและคงสถานะการลงชื่อเข้าใช้ (ผู้เยี่ยมชมหรือ Google Play เกม)</li>
+      <li>กู้คืนบันทึกเกมบนอุปกรณ์อื่นหรือหลังติดตั้งใหม่ผ่าน Google Play เกม</li>
+      <li>บันทึกและโหลดความคืบหน้าด่าน สถิติผู้เล่นหลายคน และชื่อเล่นลงบัญชีของคุณ</li>
+      <li>การจับคู่ผู้เล่นหลายคน (ที่นั่งว่างจะเติมด้วยนูนี่ AI) การดำเนินแมตช์ และการแสดงชื่อเล่นของคุณให้ผู้เล่นคนอื่น</li>
+      <li>ป้องกันการใช้งานในทางที่ผิดและรักษาเสถียรภาพของบริการ</li>
+      <li>แสดงโฆษณา (Google AdMob)</li>
+    </ul>
+
+    <h2>3. สิ่งที่ผู้เล่นคนอื่นมองเห็น</h2>
+    <p>
+      ในโหมดผู้เล่นหลายคน ผู้เล่นคนอื่นในแมตช์เดียวกันจะเห็นเพียง<strong>ชื่อเล่น</strong>ของคุณ และการเคลื่อนไหว
+      กับขนาดของนูนี่ของคุณระหว่างแมตช์ ข้อมูลบัญชี Google Play เกมและรหัสผู้เล่นของคุณจะไม่ถูกแสดง
+      คุณเปลี่ยนชื่อเล่นได้ทุกเมื่อโดยแตะโปรไฟล์ที่มุมซ้ายบนของล็อบบี้
+    </p>
+
+    <h2>4. ระยะเวลาการเก็บรักษา</h2>
+    <ul>
+      <li>ข้อมูลบัญชี บันทึกเกม และชื่อเล่นจะถูก<strong>ทำลายโดยไม่ชักช้าเมื่อคุณลบบัญชี</strong></li>
+      <li>การถอนการติดตั้งแอปไม่ได้ลบบัญชีผู้เยี่ยมชมออกจากเซิร์ฟเวอร์ของเรา โปรดลบก่อนด้วย <code>โปรไฟล์ → ลบบัญชี</code></li>
+      <li>ข้อมูลล็อบบี้และแมตช์ผู้เล่นหลายคนจะถูกลบอัตโนมัติหลังจบแมตช์ ตามนโยบายบริการของ Unity</li>
+      <li>การออกจากระบบเป็นเพียงการออกจากระบบบนอุปกรณ์นี้ บันทึกของคุณยังคงอยู่บนเซิร์ฟเวอร์และจะกู้คืนเมื่อลงชื่อเข้าใช้อีกครั้ง</li>
+      <li>บันทึกการเข้าถึงที่ผู้ให้บริการของเรา (Unity, Google) ประมวลผลเพื่อความปลอดภัยและการดำเนินงาน จะเก็บและลบตามนโยบายของแต่ละบริษัท</li>
+      <li>หากกฎหมายกำหนดให้เก็บรักษา ข้อมูลจะถูกเก็บไว้เฉพาะช่วงเวลานั้นแล้วจึงทำลาย</li>
+    </ul>
+
+    <h2>5. ผู้ประมวลผลข้อมูลและการเปิดเผยต่อบุคคลที่สาม</h2>
+    <p>แอปไม่ขายหรือเปิดเผยข้อมูลส่วนบุคคลของคุณต่อบุคคลที่สาม เรามอบหมายการประมวลผลที่จำเป็นต่อการให้บริการแอปแก่บริการต่อไปนี้</p>
+    <div class="tbl"><table>
+      <tr><th>ผู้ประมวลผล</th><th>งาน</th><th>ข้อมูลที่ประมวลผล</th></tr>
+      <tr>
+        <td>Unity Technologies<br><span class="sub">(Unity Gaming Services)</span></td>
+        <td>การยืนยันตัวตนบัญชี (Authentication) การเก็บบันทึกเกม (Cloud Save) ล็อบบี้และรีเลย์ผู้เล่นหลายคน (Lobby, Relay)</td>
+        <td>รหัสผู้เล่น โทเค็นยืนยันตัวตน ข้อมูลการเชื่อมโยง Play เกม ชื่อเล่น บันทึกเกม ข้อมูลแมตช์ผู้เล่นหลายคน ที่อยู่ IP ข้อมูลอุปกรณ์และระบบปฏิบัติการ</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">(บริการเกม Google Play)</span></td>
+        <td>การลงชื่อเข้าใช้ Google Play เกม</td>
+        <td>รหัสผู้เล่น Play เกม ชื่อที่แสดงและรูปโปรไฟล์ รหัสการให้สิทธิ์เซิร์ฟเวอร์</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">(AdMob)</span></td>
+        <td>โฆษณาในแอป (คั่นระหว่างหน้าและมีรางวัล)</td>
+        <td>รหัสโฆษณา ที่อยู่ IP บันทึกการใช้งานโฆษณา ข้อมูลการวินิจฉัย</td>
+      </tr>
+    </table></div>
+
+    <h2>6. การโอนข้อมูลไปต่างประเทศ</h2>
+    <p>เนื่องจากเซิร์ฟเวอร์ของผู้ประมวลผลอยู่นอกเกาหลี ข้อมูลส่วนบุคคลจึงถูกโอนไปต่างประเทศดังต่อไปนี้เพื่อให้บริการ (PIPA มาตรา 28-8)</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ผู้รับ</th><td>
+        Unity Technologies (30 3rd Street, San Francisco, CA 94103, USA) — <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัวของ Unity</a><br>
+        Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, USA) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">นโยบายความเป็นส่วนตัวของ Google</a></td></tr>
+      <tr><th>ประเทศ</th><td>สหรัฐอเมริกาและศูนย์ข้อมูลที่แต่ละบริษัทดำเนินการหรือใช้งานทั่วโลก</td></tr>
+      <tr><th>รายการ</th><td>รหัสผู้เล่น โทเค็นยืนยันตัวตน ข้อมูลบัญชี Play เกม ชื่อเล่น บันทึกเกม ข้อมูลแมตช์ผู้เล่นหลายคน ที่อยู่ IP ข้อมูลอุปกรณ์และระบบปฏิบัติการ รหัสโฆษณา บันทึกการใช้งานโฆษณา ข้อมูลการวินิจฉัย</td></tr>
+      <tr><th>เวลาและวิธีการ</th><td>ส่งผ่านการเชื่อมต่อที่เข้ารหัส (HTTPS/TLS) ขณะใช้งานแอป</td></tr>
+      <tr><th>วัตถุประสงค์และระยะเวลาเก็บ</th><td>การยืนยันตัวตน การเก็บบันทึกเกม ผู้เล่นหลายคน โฆษณา / จนกว่าคุณจะลบบัญชี (บันทึกการเข้าถึงและข้อมูลที่เกี่ยวกับโฆษณาเป็นไปตามนโยบายของแต่ละบริษัท)</td></tr>
+      <tr><th>วิธีปฏิเสธ</th><td>หากไม่ต้องการให้โอน คุณสามารถหยุดใช้แอปและลบบัญชีได้
+        หากไม่มีการโอน จะใช้ฟีเจอร์เซิร์ฟเวอร์ เช่น การบันทึกบนคลาวด์ การเชื่อมโยง Play เกม และผู้เล่นหลายคนไม่ได้
+        คุณลบรหัสโฆษณาได้ตามที่อธิบายไว้ในข้อ 7</td></tr>
+    </table></div>
+
+    <h2>7. สิทธิ์ของคุณ</h2>
+    <p>คุณใช้สิทธิ์ต่อไปนี้ได้ทุกเมื่อ</p>
+    <ul>
+      <li><strong>การเข้าถึงและการแก้ไข</strong> — แตะโปรไฟล์ที่มุมซ้ายบนของล็อบบี้เพื่อดูชื่อเล่น วิธีลงชื่อเข้าใช้ ความคืบหน้าด่าน และสถิติผู้เล่นหลายคน รวมถึงเปลี่ยนชื่อเล่น</li>
+      <li><strong>การลบบัญชี</strong> — ยืนยันใน <code>โปรไฟล์ → ลบบัญชี</code> เพื่อลบด้วยตัวเอง
+        บันทึกเกมและบัญชีบนเซิร์ฟเวอร์ รวมถึงบันทึกในอุปกรณ์นี้จะถูกลบทันที และคุณจะเริ่มใหม่เป็นผู้เยี่ยมชมคนใหม่
+        หากใช้แอปไม่ได้ คุณยังส่งคำขอได้ที่<a href="./delete-account.html#th">หน้าคำขอลบบัญชี</a></li>
+      <li><strong>ยกเลิกการเชื่อมโยง Play เกม</strong> — การลบบัญชีจะยกเลิกการเชื่อมโยงด้วย
+        บันทึกฝั่ง Google จัดการได้ในการตั้งค่าแอป Google Play เกม หรือใน<a href="https://myaccount.google.com/" target="_blank" rel="noopener">บัญชี Google</a> ของคุณ</li>
+      <li><strong>การระงับการประมวลผล การถอนความยินยอม ฯลฯ</strong> — ส่งอีเมลถึงเราตามที่อยู่ในข้อ 12 แล้วเราจะดำเนินการโดยไม่ชักช้า</li>
+      <li><strong>ปิดการปรับโฆษณาให้เหมาะกับคุณ</strong> — บน Android ไปที่ <code>การตั้งค่า → ความเป็นส่วนตัว → โฆษณา</code> เพื่อลบหรือรีเซ็ตรหัสโฆษณา (ชื่อเมนูอาจแตกต่างกันตามอุปกรณ์)</li>
+    </ul>
+
+    <h2>8. ขั้นตอนและวิธีการทำลาย</h2>
+    <p>ข้อมูลส่วนบุคคลจะถูกทำลายโดยไม่ชักช้าเมื่อสิ้นสุดระยะเวลาเก็บรักษาหรือบรรลุวัตถุประสงค์แล้ว ไฟล์อิเล็กทรอนิกส์จะถูกลบอย่างถาวรด้วยวิธีที่กู้คืนไม่ได้</p>
+
+    <h2>9. มาตรการรักษาความปลอดภัย</h2>
+    <ul>
+      <li>การสื่อสารทั้งหมดเข้ารหัสด้วย HTTPS/TLS</li>
+      <li>เฉพาะเจ้าของบัญชีที่ Unity ยืนยันตัวตนแล้วเท่านั้นที่อ่านและเขียนบันทึกเกมได้</li>
+      <li>เราไม่เคยได้รับและมองไม่เห็นรหัสผ่านหรืออีเมลบัญชี Google ของคุณ</li>
+      <li>ในโหมดผู้เล่นหลายคน จะส่งเฉพาะชื่อเล่นและสถานะแมตช์ของคุณไปยังผู้เล่นคนอื่น</li>
+    </ul>
+
+    <h2>10. เครื่องมือเก็บข้อมูลอัตโนมัติ</h2>
+    <p>แอปไม่ใช้คุกกี้เว็บ Google AdMob SDK ใช้รหัสโฆษณาเพื่อแสดงโฆษณา คุณลบหรือรีเซ็ตได้ตามที่อธิบายไว้ในข้อ 7</p>
+
+    <h2>11. เด็ก</h2>
+    <p>แอปไม่ได้มุ่งเป้าไปที่เด็กอายุต่ำกว่า 14 ปี และไม่เก็บข้อมูลส่วนบุคคลของเด็กโดยเจตนา หากพบว่ามีการเก็บข้อมูลของเด็กอายุต่ำกว่า 14 ปี เราจะลบทันที</p>
+
+    <h2>12. เจ้าหน้าที่คุ้มครองข้อมูลส่วนบุคคลและช่องทางติดต่อ</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ผู้พัฒนา</th><td>C&amp;C F.</td></tr>
+      <tr><th>เจ้าหน้าที่คุ้มครองข้อมูล</th><td>C&amp;C F.</td></tr>
+      <tr><th>อีเมล</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>หากมีคำถาม ข้อร้องเรียน หรือต้องการการเยียวยาเกี่ยวกับข้อมูลส่วนบุคคล โปรดส่งอีเมลถึงเรา แล้วเราจะตอบกลับอย่างจริงใจ คุณยังติดต่อหน่วยงานของเกาหลีต่อไปนี้ได้</p>
+    <ul>
+      <li>คณะกรรมการไกล่เกลี่ยข้อพิพาทข้อมูลส่วนบุคคล: +82-1833-6972 (www.kopico.go.kr)</li>
+      <li>ศูนย์รับแจ้งการละเมิดข้อมูลส่วนบุคคล: 118 (privacy.kisa.or.kr)</li>
+    </ul>
+
+    <h2>13. การเปลี่ยนแปลงนโยบายนี้</h2>
+    <p>หากนโยบายนี้เปลี่ยนแปลง เราจะประกาศการเปลี่ยนแปลงในหน้านี้พร้อมวันที่มีผลบังคับใช้</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">วันที่ประกาศ</th><td>14 พฤศจิกายน 2026</td></tr>
+      <tr><th>วันที่มีผล</th><td>14 พฤศจิกายน 2026</td></tr>
+      <tr><th>การแปล</th><td>1 ธันวาคม 2026 (หากมีความแตกต่าง ให้ถือฉบับภาษาเกาหลีเป็นหลัก)</td></tr>
+    </table></div>
+  </div>
+
+  <footer>© 2026 ไอซ์ อิน เดอะ โฮล · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── Français ───────────────────────────── -->
+  <section data-lang="fr" lang="fr">
+  <header>
+    <h1>Politique de confidentialité</h1>
+    <p>Ice in the Hole (아이스 인 더 홀)</p>
+  </header>
+
+  <nav class="links">
+    <a href="./delete-account.html#fr">Demande de suppression de compte</a>
+  </nav>
+
+  <div class="card">
+    <p>
+      <strong>Ice in the Hole</strong> (l'« application ») traite vos informations personnelles avec soin et respecte la
+      loi coréenne sur la protection des informations personnelles (PIPA) ainsi que les autres lois applicables.
+      Cette politique explique ce que l'application collecte, pourquoi, qui le traite pour notre compte, combien de temps c'est conservé
+      et comment c'est détruit.
+    </p>
+
+    <h2>1. Informations collectées</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Type</th><th>Données</th><th>Mode de collecte</th></tr>
+      <tr>
+        <td>Obligatoire<br><span class="sub">(invité)</span></td>
+        <td>Identifiant de compte anonyme (ID joueur), jeton d'authentification</td>
+        <td>Un compte invité est créé automatiquement à la première ouverture de l'application (Unity Authentication).
+          Aucune adresse e-mail, aucun nom, numéro de téléphone ou autre donnée permettant de vous identifier n'est demandé.</td>
+      </tr>
+      <tr>
+        <td>Facultatif<br><span class="sub">(Google Play Jeux)</span></td>
+        <td>ID joueur Google Play Jeux, nom affiché Play Jeux (gamertag) et URL de l'image de profil,
+          code d'autorisation serveur à usage unique pour la connexion</td>
+        <td>Si Google Play Jeux est disponible sur votre appareil Android, l'application tente de vous connecter automatiquement ;
+          vous pouvez aussi l'associer vous-même avec <code>Associer le compte (Play Jeux)</code> dans votre profil.
+          L'application ne demande ni l'e-mail de votre compte Google ni vos contacts, et n'utilise le compte Play Jeux associé
+          que pour retrouver vos données de jeu sur d'autres appareils.</td>
+      </tr>
+      <tr>
+        <td>Obligatoire</td>
+        <td>Pseudo (10 caractères maximum)</td>
+        <td>Un nom comme <code>Nuni1a2b</code> est attribué automatiquement au départ ; vous pouvez le modifier dans votre profil.</td>
+      </tr>
+      <tr>
+        <td>Données de jeu</td>
+        <td>Progression des niveaux (niveaux débloqués, niveaux terminés, meilleure taille par niveau),
+          historique multijoueur (réussites/échecs en coopération, victoires/défaites en duel), pseudo, heure de sauvegarde</td>
+        <td>Enregistrées sur votre appareil pendant que vous jouez et, lorsque vous êtes connecté, automatiquement sur votre compte sur notre serveur
+          (Unity Cloud Save). Les comptes invités sont aussi sauvegardés.</td>
+      </tr>
+      <tr>
+        <td>Multijoueur<br><span class="sub">(si utilisé)</span></td>
+        <td>ID joueur, pseudo, informations de salon et de partie (mode, place, état « prêt »),
+          état de jeu en temps réel comme la position et la taille pendant la partie, adresse IP pour la connexion</td>
+        <td>Lorsque vous lancez une partie en coopération ou en duel, ces données sont échangées avec les autres joueurs de la même partie
+          via Unity Lobby et Relay. Il n'y a pas de chat vocal ni écrit.</td>
+      </tr>
+      <tr>
+        <td>Automatique<br><span class="sub">(utilisation du service)</span></td>
+        <td>Adresse IP, informations sur l'appareil et le système, version de l'application, heure d'accès</td>
+        <td>Traitées automatiquement par Unity Gaming Services pour l'authentification, la sécurité et la fourniture du service
+          lors de la connexion, de la sauvegarde dans le cloud et des connexions multijoueur</td>
+      </tr>
+      <tr>
+        <td>Automatique<br><span class="sub">(publicités)</span></td>
+        <td>Identifiant publicitaire (AAID), ID de groupe d'applications, adresse IP (localisation approximative),
+          impressions et clics publicitaires, informations de diagnostic comme les performances et les erreurs de l'application, thèmes et données d'attribution des services publicitaires Android (appareils compatibles)</td>
+        <td>Collectées automatiquement par le SDK Google AdMob (publicités interstitielles et avec récompense)</td>
+      </tr>
+    </table></div>
+    <p>
+      Les seules autorisations de l'appareil requises sont l'accès à Internet et l'état du réseau, ainsi que celles utilisées par le SDK publicitaire
+      (Google Mobile Ads) : l'identifiant publicitaire, les services publicitaires Android (ID publicitaire, attribution, thèmes), le maintien de l'activité et le service au premier plan
+      pour les tâches publicitaires. L'application n'accède pas à votre position, à l'appareil photo, aux photos, aux contacts, au micro ni au stockage.
+      L'application n'utilise aucun outil d'analyse ou de rapport de plantage distinct.
+    </p>
+
+    <h2>2. Utilisation des informations</h2>
+    <ul>
+      <li>Identifier votre compte et vous garder connecté (invité ou Google Play Jeux)</li>
+      <li>Restaurer vos données de jeu sur un autre appareil ou après réinstallation, via Google Play Jeux</li>
+      <li>Enregistrer et charger sur votre compte la progression des niveaux, l'historique multijoueur et le pseudo</li>
+      <li>Matchmaking multijoueur (les places libres sont occupées par des Nunis IA), déroulement des parties et affichage de votre pseudo aux autres joueurs</li>
+      <li>Prévenir les abus et assurer la stabilité du service</li>
+      <li>Afficher des publicités (Google AdMob)</li>
+    </ul>
+
+    <h2>3. Ce que voient les autres joueurs</h2>
+    <p>
+      En multijoueur, les autres joueurs de la même partie ne voient que votre <strong>pseudo</strong> ainsi que les mouvements
+      et la taille de votre Nuni pendant la partie. Les informations de votre compte Google Play Jeux et votre ID joueur ne sont pas affichés.
+      Vous pouvez changer de pseudo à tout moment en touchant le profil en haut à gauche du hall.
+    </p>
+
+    <h2>4. Durée de conservation</h2>
+    <ul>
+      <li>Les informations du compte, les données de jeu et le pseudo sont <strong>détruits sans délai lorsque vous supprimez votre compte</strong>.</li>
+      <li>Désinstaller l'application ne supprime pas un compte invité de notre serveur. Supprimez-le d'abord avec <code>Profil → Supprimer le compte</code>.</li>
+      <li>Les informations de salon et de partie multijoueur sont supprimées automatiquement après la partie, selon les règles du service Unity.</li>
+      <li>La déconnexion ne déconnecte que cet appareil ; vos données restent sur le serveur et sont restaurées à la prochaine connexion.</li>
+      <li>Les journaux d'accès traités par nos prestataires (Unity, Google) pour la sécurité et l'exploitation sont conservés et supprimés selon les règles de chaque société.</li>
+      <li>Lorsque la loi impose une conservation, les données ne sont gardées que pendant cette durée puis détruites.</li>
+    </ul>
+
+    <h2>5. Sous-traitants et communication à des tiers</h2>
+    <p>L'application ne vend ni ne communique vos informations personnelles à des tiers. Nous confions aux services suivants les traitements nécessaires au fonctionnement de l'application.</p>
+    <div class="tbl"><table>
+      <tr><th>Sous-traitant</th><th>Tâche</th><th>Informations traitées</th></tr>
+      <tr>
+        <td>Unity Technologies<br><span class="sub">(Unity Gaming Services)</span></td>
+        <td>Authentification des comptes (Authentication), stockage des données de jeu (Cloud Save), salons et relais multijoueur (Lobby, Relay)</td>
+        <td>ID joueur, jeton d'authentification, informations d'association Play Jeux, pseudo, données de jeu, informations de partie multijoueur, adresse IP, informations sur l'appareil et le système</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">(services Google Play Jeux)</span></td>
+        <td>Connexion Google Play Jeux</td>
+        <td>ID joueur Play Jeux, nom affiché et image de profil, code d'autorisation serveur</td>
+      </tr>
+      <tr>
+        <td>Google LLC<br><span class="sub">(AdMob)</span></td>
+        <td>Publicités dans l'application (interstitielles et avec récompense)</td>
+        <td>Identifiant publicitaire, adresse IP, historique d'utilisation des publicités, informations de diagnostic</td>
+      </tr>
+    </table></div>
+
+    <h2>6. Transfert international</h2>
+    <p>Les serveurs des sous-traitants étant situés hors de Corée, les informations personnelles sont transférées à l'étranger comme suit pour fournir le service (article 28-8 de la PIPA).</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Destinataires</th><td>
+        Unity Technologies (30 3rd Street, San Francisco, CA 94103, États-Unis) — <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Politique de confidentialité de Unity</a><br>
+        Google LLC (1600 Amphitheatre Parkway, Mountain View, CA 94043, États-Unis) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Règles de confidentialité de Google</a></td></tr>
+      <tr><th>Pays</th><td>États-Unis et les centres de données que chaque société exploite ou utilise dans le monde</td></tr>
+      <tr><th>Données</th><td>ID joueur, jeton d'authentification, informations du compte Play Jeux, pseudo, données de jeu, informations de partie multijoueur, adresse IP, informations sur l'appareil et le système, identifiant publicitaire, historique d'utilisation des publicités, informations de diagnostic</td></tr>
+      <tr><th>Quand et comment</th><td>Envoyées via des connexions chiffrées (HTTPS/TLS) pendant l'utilisation de l'application</td></tr>
+      <tr><th>Finalité et conservation</th><td>Authentification, stockage des données de jeu, multijoueur, publicités / jusqu'à la suppression de votre compte (les journaux d'accès et les données publicitaires suivent les règles de chaque société)</td></tr>
+      <tr><th>Comment refuser</th><td>Si vous ne souhaitez pas ce transfert, vous pouvez cesser d'utiliser l'application et supprimer votre compte.
+        Sans ce transfert, les fonctions serveur comme la sauvegarde dans le cloud, l'association Play Jeux et le multijoueur ne sont pas disponibles.
+        Vous pouvez supprimer l'identifiant publicitaire comme indiqué à la section 7.</td></tr>
+    </table></div>
+
+    <h2>7. Vos droits</h2>
+    <p>Vous pouvez exercer les droits suivants à tout moment.</p>
+    <ul>
+      <li><strong>Accès et rectification</strong> — Touchez le profil en haut à gauche du hall pour voir votre pseudo, votre mode de connexion, la progression des niveaux et l'historique multijoueur, et pour changer de pseudo.</li>
+      <li><strong>Suppression du compte</strong> — Confirmez dans <code>Profil → Supprimer le compte</code> pour le supprimer vous-même.
+        Vos données de jeu et votre compte sur le serveur ainsi que les données de cet appareil sont supprimés immédiatement, et vous recommencez en tant que nouvel invité.
+        Si vous ne pouvez pas utiliser l'application, vous pouvez aussi en faire la demande sur la <a href="./delete-account.html#fr">page de demande de suppression de compte</a>.</li>
+      <li><strong>Dissocier Play Jeux</strong> — La suppression du compte supprime aussi l'association.
+        Les données côté Google se gèrent dans les paramètres de l'application Google Play Jeux ou dans votre <a href="https://myaccount.google.com/" target="_blank" rel="noopener">compte Google</a>.</li>
+      <li><strong>Suspension du traitement, retrait du consentement, etc.</strong> — Écrivez-nous à l'adresse de la section 12 et nous agirons sans délai.</li>
+      <li><strong>Désactiver la personnalisation des annonces</strong> — Sur Android, allez dans <code>Paramètres → Confidentialité → Annonces</code> pour supprimer ou réinitialiser votre identifiant publicitaire (les noms de menus peuvent varier selon l'appareil).</li>
+    </ul>
+
+    <h2>8. Procédure et méthode de destruction</h2>
+    <p>Les informations personnelles sont détruites sans délai à la fin de la durée de conservation ou une fois leur finalité atteinte. Les fichiers électroniques sont supprimés définitivement, sans possibilité de récupération.</p>
+
+    <h2>9. Mesures de sécurité</h2>
+    <ul>
+      <li>Toutes les communications sont chiffrées en HTTPS/TLS.</li>
+      <li>Seul le titulaire du compte authentifié par Unity peut lire et écrire ses données de jeu.</li>
+      <li>Nous ne recevons jamais, et ne pouvons pas voir, le mot de passe ni l'e-mail de votre compte Google.</li>
+      <li>En multijoueur, seuls votre pseudo et l'état de la partie sont envoyés aux autres joueurs.</li>
+    </ul>
+
+    <h2>10. Outils de collecte automatique</h2>
+    <p>L'application n'utilise pas de cookies web. Le SDK Google AdMob utilise l'identifiant publicitaire pour afficher des annonces ; vous pouvez le supprimer ou le réinitialiser comme indiqué à la section 7.</p>
+
+    <h2>11. Enfants</h2>
+    <p>L'application ne s'adresse pas aux enfants de moins de 14 ans et ne collecte pas sciemment leurs informations personnelles. Si nous apprenons que des informations d'un enfant de moins de 14 ans ont été collectées, nous les supprimerons immédiatement.</p>
+
+    <h2>12. Responsable de la protection des données et contact</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Développeur</th><td>C&amp;C F.</td></tr>
+      <tr><th>Responsable</th><td>C&amp;C F.</td></tr>
+      <tr><th>E-mail</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>Pour toute question, réclamation ou demande de recours concernant vos informations personnelles, écrivez-nous et nous vous répondrons avec attention. Vous pouvez aussi contacter les organismes coréens suivants.</p>
+    <ul>
+      <li>Comité de médiation des litiges relatifs aux informations personnelles : +82-1833-6972 (www.kopico.go.kr)</li>
+      <li>Centre de signalement des atteintes aux informations personnelles : 118 (privacy.kisa.or.kr)</li>
+    </ul>
+
+    <h2>13. Modifications de cette politique</h2>
+    <p>En cas de modification, nous publierons les changements sur cette page avec leur date d'entrée en vigueur.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Publication</th><td>14 novembre 2026</td></tr>
+      <tr><th>Entrée en vigueur</th><td>14 novembre 2026</td></tr>
+      <tr><th>Traduction</th><td>1er décembre 2026 (en cas de divergence, la version coréenne prévaut)</td></tr>
+    </table></div>
+  </div>
+
+  <footer>© 2026 Ice in the Hole · C&amp;C F.</footer>
+  </section>
+
 </div>
 <script>
-// 언어 고르기: 주소의 #en/#ko 가 있으면 그것을, 없으면 브라우저 언어를 따른다.
-// 자바스크립트가 꺼져 있으면 한국어가 그대로 보인다(CSS 기본값).
+// 언어 고르기: 주소의 #ko/#en/#es/#ja/#zh/#th/#fr 가 있으면 그것을, 없으면 브라우저 선호 언어 중 처음 지원하는 것(중국어는 번체), 없으면 영어.
+// 자바스크립트가 꺼져 있으면 한국어가 그대로 보인다(CSS 기본값). 2026-12-01 7개 언어로 확장.
 (function () {
-  var T = { ko: '개인정보 처리방침 · 아이스 인 더 홀', en: 'Privacy Policy · Ice in the Hole' };
+  var T = {
+    ko: '개인정보 처리방침 · 아이스 인 더 홀',
+    en: 'Privacy Policy · Ice in the Hole',
+    es: 'Política de privacidad · Ice in the Hole',
+    ja: 'プライバシーポリシー・アイス・イン・ザ・ホール',
+    zh: '隱私權政策・雪人吞吞洞',
+    th: 'นโยบายความเป็นส่วนตัว · ไอซ์ อิน เดอะ โฮล',
+    fr: 'Politique de confidentialité · Ice in the Hole'
+  };
 
   function wanted() {
     var h = (location.hash || '').replace('#', '').toLowerCase();
-    if (h === 'en' || h === 'ko') return h;
-    var n = (navigator.language || 'ko').toLowerCase();
-    return n.indexOf('ko') === 0 ? 'ko' : 'en';
+    if (T[h]) return h;
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0; i < list.length; i++) {
+      var c = String(list[i]).toLowerCase().split('-')[0];
+      if (T[c]) return c;
+    }
+    return 'en';
   }
 
   function apply(lang) {
-    document.documentElement.lang = lang;
+    document.documentElement.lang = (lang === 'zh') ? 'zh-Hant' : lang;
     document.title = T[lang];
     var i, s = document.querySelectorAll('section[data-lang]');
     for (i = 0; i < s.length; i++) {
