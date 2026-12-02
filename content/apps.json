@@ -582,6 +582,58 @@
         "errors": [],
         "warnings": []
       }
+    },
+    {
+      "slug": "iceinthehole",
+      "published": true,
+      "name": {
+        "ko": "아이스 인 더 홀",
+        "en": "Ice in the Hole"
+      },
+      "tagline": {
+        "ko": "눈사람 누니가 구멍으로 변신! 사람들 눈을 피해 마을을 통째로 삼키고 크게 자라세요.",
+        "en": "Snowman Nuni turns into a hole! Stay unseen, swallow the town and grow huge."
+      },
+      "body": {
+        "ko": "눈 내리는 마을에 장난꾸러기 눈사람 누니가 나타났습니다. 하늘을 보고 입을 쫙 벌리면 땅에 달라붙어 커다란 구멍이 되고, 구멍보다 작은 것은 무엇이든 꿀꺽 삼킵니다. 많이 삼킬수록 구멍이 커져서, 길가의 작은 소품에서 시작해 끝에는 집과 시계탑까지 삼킬 수 있습니다.\n\n다만 눈사람으로 돌아온 모습을 들키면 괴물로 찍혀 추격이 시작됩니다. 주민과 경찰, 수배 단계가 오르면 특수부대·탱크·헬리콥터까지 출동합니다. 시야를 벗어나 위장 버튼으로 숨고, 그사이 체력과 변신 에너지를 채우세요. 구멍일 때는 에너지를 쓰고 눈사람일 때 다시 찹니다. 언제 구멍이 되고 언제 눈사람이 될지가 이 게임의 핵심입니다.\n\n### 특징\n\n- 9가지 테마, 270개 스테이지 — 눈마을·해변·산속·사막·도시·땅속·해저·디스토피아·사이버펑크. 3분 안에 목표 크기나 특정 건물을 삼키기\n- 무한 모드 — 5분 동안 끝없이 커지기, 커질수록 세상도 추격자도 커짐\n- 4인 멀티플레이 — 협력(가운데 초대형 건물 삼키기)과 경쟁(서로 삼키기). 자리가 비면 AI가 채움\n- Google Play 게임즈 로그인 시 진행도·전적을 계정에 저장, 게스트로 바로 시작도 가능\n- 가로 화면, 7개 언어\n\n앱 안 결제는 없습니다. 광고가 포함되어 있고, 멀티플레이와 기록 저장에는 인터넷 연결이 필요합니다.",
+        "en": "A mischievous snowman named Nuni has shown up in a snowy town. Look up at the sky, open wide, and Nuni sticks to the ground as a huge hole that gulps down anything smaller than itself. The more you swallow, the bigger the hole gets — from little things on the street to houses and clock towers.\n\nBut if people see you turn back into a snowman, they brand you a monster and the chase is on: villagers, police and, as your wanted level rises, special forces, tanks and helicopters. Break their line of sight, hide with the disguise button and recover while you lie low. Being a hole uses transform energy, which refills while you're a snowman, so picking your moment is the whole game.\n\n### Highlights\n\n- 9 themes, 270 stages — snow town, beach, mountains, desert, city, underground, undersea, dystopia and cyberpunk; reach a target size or swallow a specific building in 3 minutes\n- Endless mode: grow without limits for 5 minutes as the world and the chasers scale up\n- 4-player multiplayer: co-op (swallow the giant building in the middle) and versus (swallow each other); AI fills empty seats\n- Sign in with Google Play Games to save progress and records, or jump in as a guest\n- Landscape play, seven languages\n\nNo in-app purchases. Contains ads; multiplayer and saving need an internet connection."
+      },
+      "kind": "game",
+      "status": "released",
+      "platforms": [
+        "Android"
+      ],
+      "tags": [
+        "캐주얼",
+        "멀티플레이"
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.ccfsoft.iceinthehole",
+      "privacyUrl": "https://ccfsoft.com/policy/iceinthehole/",
+      "releaseDate": "2026-12-02",
+      "order": 13,
+      "icon": "/media/iceinthehole/icon.png",
+      "screenshots": [
+        "/media/iceinthehole/shot1.jpg",
+        "/media/iceinthehole/shot2.jpg",
+        "/media/iceinthehole/shot3.jpg",
+        "/media/iceinthehole/shot4.jpg",
+        "/media/iceinthehole/shot5.jpg",
+        "/media/iceinthehole/shot6.jpg",
+        "/media/iceinthehole/shot7.jpg"
+      ],
+      "screenshotsEn": [
+        "/media/iceinthehole/en1.jpg",
+        "/media/iceinthehole/en2.jpg",
+        "/media/iceinthehole/en3.jpg",
+        "/media/iceinthehole/en4.jpg",
+        "/media/iceinthehole/en5.jpg",
+        "/media/iceinthehole/en6.jpg",
+        "/media/iceinthehole/en7.jpg"
+      ],
+      "_issues": {
+        "errors": [],
+        "warnings": []
+      }
     }
   ]
 }
