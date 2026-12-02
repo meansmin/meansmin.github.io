@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 · 오늘도버거</title>
+<meta name="description" content="오늘도버거 (Burger Today) 개인정보 처리방침 — 한국어, English, Español, 日本語, 繁體中文, ไทย, Français.">
+<style>
+  :root{
+    --bg:#fff6ec; --card:#ffffff; --line:#f0dccb;
+    --text:#4a3428; --muted:#8a7264; --point:#d8602c; --accent:#8d5a3b;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:32px 16px 72px;
+    background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",
+      "Noto Sans KR","Noto Sans JP","Noto Sans TC","Noto Sans Thai",system-ui,sans-serif;
+    line-height:1.75; font-size:16px;
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  header{text-align:center;margin-bottom:20px}
+  header h1{font-size:26px;margin:12px 0 6px}
+  header p{color:var(--muted);margin:0;font-size:14px}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:28px 26px;margin-bottom:18px;
+  }
+  h2{font-size:19px;margin:32px 0 10px;padding-left:11px;border-left:4px solid var(--point)}
+  h2:first-child{margin-top:0}
+  p,li{color:var(--text)}
+  ul{padding-left:20px;margin:8px 0}
+  li{margin:5px 0}
+  .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#fdf0e4;font-weight:600}
+  th.nowrap{white-space:nowrap}
+  .sub{color:var(--muted);font-size:.92em}
+  .note{
+    background:#fff4e2;border:1px solid #f2dcb8;border-radius:12px;
+    padding:16px 18px;margin:16px 0;font-size:15px;
+  }
+  a{color:var(--point)}
+  code{background:#f8ebdf;padding:2px 6px;border-radius:5px;font-size:14px}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:28px}
+  /* 언어 전환 (2026-11-10 7개 언어). 자바스크립트가 꺼져 있어도 한국어는 보이도록 기본값을 둔다. */
+  .langbar{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:18px}
+  .langbar button{
+    margin:0;padding:7px 16px;font:inherit;font-size:14px;cursor:pointer;
+    background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:999px;
+  }
+  .langbar button.on{background:var(--point);color:#fff;border-color:var(--point)}
+  :lang(ko){word-break:keep-all}
+  td,th{overflow-wrap:anywhere}
+  section[data-lang]{display:none}
+  section[data-lang="ko"]{display:block}
+  html.js section[data-lang]{display:none}
+  html.js section[data-lang].on{display:block}
+  @media (max-width:520px){
+    .card{padding:22px 16px}
+    table{font-size:14px}
+    th,td{padding:8px 9px}
+  }
+</style>
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="langbar">
+    <button type="button" data-set="ko" lang="ko" class="on">한국어</button>
+    <button type="button" data-set="en" lang="en">English</button>
+    <button type="button" data-set="es" lang="es">Español</button>
+    <button type="button" data-set="ja" lang="ja">日本語</button>
+    <button type="button" data-set="zh-TW" lang="zh-TW">繁體中文</button>
+    <button type="button" data-set="th" lang="th">ไทย</button>
+    <button type="button" data-set="fr" lang="fr">Français</button>
+  </div>
+
+  <!-- ───────────────────────────── 한국어 ───────────────────────────── -->
+  <section data-lang="ko" lang="ko" class="on">
+  <header>
+    <h1>개인정보 처리방침</h1>
+    <p>오늘도버거 (Burger Today)</p>
+  </header>
+
+  <div class="card">
+    <p>
+      <strong>오늘도버거</strong>(이하 "앱")는 이용자의 개인정보를 소중히 다루며,
+      「개인정보 보호법」 등 관련 법령을 준수합니다.
+      이 방침은 앱이 어떤 정보를 어떤 목적으로 처리하고, 누구에게 맡기며, 얼마나 보관하고,
+      어떻게 파기하는지를 설명합니다.
+    </p>
+    <div class="note">
+      <p style="margin:0">
+        <strong>앱은 회원가입·로그인이 없고, 개발자가 운영하는 서버도 없습니다.</strong>
+        이름·이메일·전화번호처럼 개인을 알아볼 수 있는 정보를 받지 않으며, 개발자가 직접 보관하는 이용자 정보는 없습니다.
+        다만 광고를 보여 주기 위해 Google AdMob이 아래 2번의 정보를 자동으로 처리합니다.
+      </p>
+    </div>
+
+    <h2>1. 기기 안에만 저장되는 정보</h2>
+    <p>아래 정보는 <strong>이용자의 기기 안에만</strong> 저장되고 서버로 보내지 않습니다.
+      앱을 삭제하면 함께 지워집니다.</p>
+    <ul>
+      <li>게임 진행 상황 — 날짜, 가진 돈과 빚, 평판, 점포·직원·설비, 재료 재고, 메뉴 가격, 시그니처 버거, 목표</li>
+      <li>가이드를 켠 기간, 처음 보는 안내를 이미 봤는지 여부</li>
+      <li>설정값(전체 소리·배경음악·효과음 크기, 언어)</li>
+    </ul>
+    <p class="sub">게임 속 돈과 대출은 게임 안에서만 쓰는 가상의 값이며, 앱에는 실제 돈으로 사는 결제(인앱 결제)가 없습니다.</p>
+
+    <h2>2. 광고를 위해 자동으로 처리되는 정보</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">항목</th><th>내용</th><th>처리 주체·목적</th></tr>
+      <tr><td>기기 식별자</td><td>광고 ID(AAID), 앱 세트 ID</td>
+        <td rowspan="4">Google AdMob SDK가 자동 수집 —
+          광고 게재·광고 성과 측정(분석)·부정 클릭 등 사기 방지</td></tr>
+      <tr><td>IP 주소</td><td>대략적인 지역 추정에 쓰입니다(정밀 위치는 수집하지 않습니다)</td></tr>
+      <tr><td>앱 이용 정보</td><td>앱 실행, 광고 조회·탭 등 상호작용</td></tr>
+      <tr><td>진단 정보</td><td>앱 실행 시간, 멈춤 비율, 에너지 사용 등 성능 정보</td></tr>
+    </table></div>
+    <p class="sub">근거: Google 「Google Mobile Ads SDK 데이터 공개」 문서. 모든 정보는 전송 구간에서 암호화(TLS)됩니다.</p>
+    <div class="note">
+      <p style="margin:0">
+        앱이 쓰는 기기 권한은 <strong>인터넷 연결</strong>과,
+        광고 SDK가 쓰는 <strong>네트워크 상태 확인</strong>·<strong>광고 ID 접근</strong>(및 이와 관련한 Android 광고 서비스 권한)뿐입니다.
+        위치, 카메라, 사진, 연락처, 마이크, 저장소에는 접근하지 않습니다.
+        설정 화면의 「개인정보처리방침」 버튼은 이 페이지를 기기의 웹 브라우저로 열 뿐, 앱이 정보를 보내지 않습니다.
+      </p>
+    </div>
+
+    <h2>3. 개인정보의 이용 목적</h2>
+    <ul>
+      <li>앱 안에서의 광고 게재(배너, 전면, 보상형 광고)와 보상형 광고 보상 지급(평판 지키기, 재료비 지원, 가이드 켜기)</li>
+      <li>광고 성과 측정과 부정 이용 방지(Google AdMob)</li>
+    </ul>
+
+    <h2>4. 보유 및 이용 기간</h2>
+    <ul>
+      <li>기기 안의 정보는 이용자가 앱을 삭제하거나 앱 데이터를 지울 때까지 보관됩니다.</li>
+      <li>Google AdMob이 처리하는 정보는 Google의 개인정보처리방침과 보관 정책에 따릅니다.</li>
+    </ul>
+
+    <h2>5. 개인정보 처리의 위탁 및 제3자 제공</h2>
+    <p>앱은 이용자의 개인정보를 판매하거나 제3자에게 제공하지 않습니다. 광고 게재는 아래와 같이 맡기고 있습니다.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">수탁자</th><th>위탁 업무</th><th>처리 정보</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td>
+        <td>앱 내 광고 게재·측정</td>
+        <td>광고 ID·앱 세트 ID, IP 주소, 앱·광고 이용 정보, 진단 정보</td></tr>
+    </table></div>
+
+    <h2>6. 개인정보의 국외 이전</h2>
+    <p>광고 게재를 위해 아래와 같이 정보가 국외로 이전됩니다(「개인정보 보호법」 제28조의8).</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">이전받는 자</th>
+        <td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>
+          개인정보 문의: <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">Google 개인정보 문의 양식</a></td></tr>
+      <tr><th class="nowrap">이전 국가</th><td>미국 및 Google이 운영하는 각국 데이터센터</td></tr>
+      <tr><th class="nowrap">이전 항목</th><td>광고 ID·앱 세트 ID, IP 주소, 앱·광고 이용 정보, 진단 정보</td></tr>
+      <tr><th class="nowrap">이전 시기·방법</th><td>광고를 불러오거나 보여 줄 때 암호화된 네트워크(TLS)로 전송</td></tr>
+      <tr><th class="nowrap">이용 목적·보유 기간</th><td>광고 게재·측정·사기 방지 / Google 정책에 따름</td></tr>
+      <tr><th class="nowrap">거부 방법과 효과</th>
+        <td>기기 설정에서 광고 ID를 삭제할 수 있고(아래 7번), 인터넷을 끄고 플레이하면 광고 관련 정보가 전송되지 않습니다.
+          이 경우 보상형 광고(평판 지키기·재료비 지원·가이드 켜기)를 이용할 수 없습니다.</td></tr>
+    </table></div>
+
+    <h2>7. 이용자의 권리와 행사 방법</h2>
+    <ul>
+      <li><strong>기기 안의 정보 삭제</strong> — 앱을 삭제하거나, Android <code>설정 → 앱 → 오늘도버거 → 저장공간 → 데이터 삭제</code>로 지울 수 있습니다(게임 진행 상황도 함께 지워집니다).</li>
+      <li><strong>광고 ID 삭제·재설정</strong> — Android <code>설정 → 개인정보 보호(또는 Google) → 광고</code>에서 광고 ID를 삭제하거나 재설정할 수 있습니다(기기마다 메뉴 이름이 다를 수 있습니다).</li>
+      <li>그 밖의 열람·정정·삭제·처리 정지 요청은 아래 11번의 이메일로 보내 주시면 지체 없이 답변드립니다.
+        개발자는 이용자 정보를 따로 보관하지 않으므로, Google이 처리하는 정보는 Google 문의 양식으로도 요청할 수 있습니다.</li>
+    </ul>
+
+    <h2>8. 개인정보의 파기 절차 및 방법</h2>
+    <p>기기 안의 정보는 앱 삭제 또는 앱 데이터 삭제 시 기기에서 지워집니다. 개발자가 따로 보관하는 정보는 없습니다.</p>
+
+    <h2>9. 자동 수집 장치의 설치·운영 및 거부</h2>
+    <p>앱은 웹 쿠키를 사용하지 않습니다. 광고 게재를 위해 Google AdMob SDK가 광고 ID를 사용하며, 위 7번의 방법으로 삭제하거나 재설정할 수 있습니다.</p>
+
+    <h2>10. 아동의 개인정보</h2>
+    <p>앱은 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+    <h2>11. 개인정보 보호책임자 및 문의처</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">개발자</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">개인정보 보호책임자</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">이메일</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>개인정보와 관련한 문의·불만·피해 구제는 위 이메일로 연락 주시면 확인 후 성실히 답변드리겠습니다. 그 밖에 아래 기관에 도움을 요청하실 수 있습니다.</p>
+    <ul>
+      <li>개인정보분쟁조정위원회: 1833-6972 (<a href="https://www.kopico.go.kr" target="_blank" rel="noopener">www.kopico.go.kr</a>)</li>
+      <li>개인정보침해신고센터: 118 (<a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener">privacy.kisa.or.kr</a>)</li>
+      <li>대검찰청: 1301 (<a href="https://www.spo.go.kr" target="_blank" rel="noopener">www.spo.go.kr</a>)</li>
+      <li>경찰청: 182 (<a href="https://ecrm.police.go.kr" target="_blank" rel="noopener">ecrm.police.go.kr</a>)</li>
+    </ul>
+
+    <h2>12. 방침의 변경</h2>
+    <p>이 방침이 변경되는 경우 변경 사항을 이 페이지에 게시하고 시행일을 함께 안내합니다.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">공고일</th><td>2026년 12월 3일</td></tr>
+      <tr><th class="nowrap">시행일</th><td>2026년 12월 3일</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 오늘도버거 (Burger Today) · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── English ───────────────────────────── -->
+  <section data-lang="en" lang="en">
+  <header>
+    <h1>Privacy Policy</h1>
+    <p>Burger Today (오늘도버거)</p>
+  </header>
+
+  <div class="card">
+    <p>
+      This Privacy Policy explains how <strong>Burger Today</strong> (the "App") handles information:
+      what is processed and why, who processes it on our behalf, how long it is kept, and how it is deleted.
+    </p>
+    <div class="note">
+      <p style="margin:0">
+        <strong>The App has no sign-up or login, and the developer runs no servers.</strong>
+        We do not ask for your name, email, phone number or any other information that identifies you,
+        and the developer does not store any user data. To show ads, however, Google AdMob automatically
+        processes the information listed in section 2.
+      </p>
+    </div>
+
+    <h2>1. Information stored only on your device</h2>
+    <p>The following stays <strong>on your device only</strong> and is never sent to a server. It is removed when you uninstall the App.</p>
+    <ul>
+      <li>Game progress — day, money and debt, reputation, stores, staff and equipment, ingredient stock, menu prices, your signature burger, goals</li>
+      <li>How long the guide is turned on, and which first-time tips you have already seen</li>
+      <li>Settings (master, music and sound effect volume, language)</li>
+    </ul>
+    <p class="sub">In-game money and loans exist only inside the game. The App has no real-money purchases (in-app purchases).</p>
+
+    <h2>2. Information processed automatically for ads</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Item</th><th>Details</th><th>Processor and purpose</th></tr>
+      <tr><td>Device identifiers</td><td>Advertising ID (AAID), app set ID</td>
+        <td rowspan="4">Collected automatically by the Google AdMob SDK —
+          ad serving, ad measurement (analytics), and fraud prevention</td></tr>
+      <tr><td>IP address</td><td>Used to estimate approximate location (precise location is not collected)</td></tr>
+      <tr><td>App interactions</td><td>App launches, ad views and taps</td></tr>
+      <tr><td>Diagnostics</td><td>Performance data such as app launch time, hang rate and energy usage</td></tr>
+    </table></div>
+    <p class="sub">Source: Google's "Google Mobile Ads SDK data disclosure". All data is encrypted in transit (TLS).</p>
+    <div class="note">
+      <p style="margin:0">
+        The App only uses the <strong>Internet</strong> permission, plus the <strong>network state</strong> and
+        <strong>Advertising ID access</strong> permissions (and related Android ad services permissions) used by the ads SDK.
+        It does not access your location, camera, photos, contacts, microphone or storage.
+        The "Privacy Policy" button in Settings simply opens this page in your web browser; the App sends no information.
+      </p>
+    </div>
+
+    <h2>3. Purposes of use</h2>
+    <ul>
+      <li>Showing in-app ads (banner, interstitial, rewarded) and granting rewards for rewarded ads (keep your reputation, ingredient money, turn on the guide)</li>
+      <li>Ad measurement and fraud prevention (Google AdMob)</li>
+    </ul>
+
+    <h2>4. Retention</h2>
+    <ul>
+      <li>Information on your device is kept until you uninstall the App or clear its data.</li>
+      <li>Information processed by Google AdMob is subject to Google's privacy policy and retention rules.</li>
+    </ul>
+
+    <h2>5. Processors and third parties</h2>
+    <p>We do not sell your information or share it with third parties. Ad serving is handled by:</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Processor</th><th>Task</th><th>Information</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td>
+        <td>Serving and measuring in-app ads</td>
+        <td>Advertising ID / app set ID, IP address, app and ad interactions, diagnostics</td></tr>
+    </table></div>
+
+    <h2>6. International transfer</h2>
+    <p>To serve ads, information is transferred outside your country as follows.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Recipient</th>
+        <td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>
+          Privacy contact: <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">Google privacy contact form</a></td></tr>
+      <tr><th class="nowrap">Countries</th><td>United States and other countries where Google operates data centers</td></tr>
+      <tr><th class="nowrap">Items</th><td>Advertising ID / app set ID, IP address, app and ad interactions, diagnostics</td></tr>
+      <tr><th class="nowrap">When and how</th><td>When ads are loaded or shown, over an encrypted connection (TLS)</td></tr>
+      <tr><th class="nowrap">Purpose and retention</th><td>Ad serving, measurement and fraud prevention / per Google's policies</td></tr>
+      <tr><th class="nowrap">How to refuse</th>
+        <td>You can delete your Advertising ID in device settings (section 7), or play offline so no ad data is sent.
+          Rewarded features (keep your reputation, ingredient money, turn on the guide) are then unavailable.</td></tr>
+    </table></div>
+
+    <h2>7. Your rights and how to exercise them</h2>
+    <ul>
+      <li><strong>Delete on-device data</strong> — uninstall the App, or go to Android <code>Settings → Apps → Burger Today → Storage → Clear data</code> (your game progress is also deleted).</li>
+      <li><strong>Delete or reset your Advertising ID</strong> — Android <code>Settings → Privacy (or Google) → Ads</code> (menu names vary by device).</li>
+      <li>For any other request (access, correction, deletion, restriction), email us at the address in section 11 and we will respond without delay.
+        Since the developer stores no user data, you can also contact Google directly about data it processes.</li>
+    </ul>
+
+    <h2>8. Deletion</h2>
+    <p>On-device information is erased when you uninstall the App or clear its data. The developer keeps no separate copy.</p>
+
+    <h2>9. Cookies and similar technologies</h2>
+    <p>The App does not use web cookies. The Google AdMob SDK uses the Advertising ID to serve ads; you can delete or reset it as described in section 7.</p>
+
+    <h2>10. Children</h2>
+    <p>The App is not primarily directed at children under 14 (Korea) or 13 (United States), and we do not knowingly collect personal information from children.</p>
+
+    <h2>11. Contact</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Developer</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Privacy officer</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Email</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+
+    <h2>12. Changes</h2>
+    <p>If this policy changes, we will post the update on this page with its effective date.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Published</th><td>December 3, 2026</td></tr>
+      <tr><th class="nowrap">Effective</th><td>December 3, 2026</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 Burger Today (오늘도버거) · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── Español ───────────────────────────── -->
+  <section data-lang="es" lang="es">
+  <header>
+    <h1>Política de privacidad</h1>
+    <p>Burger de Hoy (오늘도버거)</p>
+  </header>
+
+  <div class="card">
+    <p>
+      Esta Política de privacidad explica cómo <strong>Burger de Hoy</strong> (la "App") trata la información:
+      qué se procesa y para qué, quién la procesa en nuestro nombre, cuánto tiempo se conserva y cómo se elimina.
+    </p>
+    <div class="note">
+      <p style="margin:0">
+        <strong>La App no tiene registro ni inicio de sesión, y el desarrollador no opera servidores.</strong>
+        No pedimos tu nombre, correo electrónico, número de teléfono ni ningún otro dato que te identifique,
+        y el desarrollador no almacena datos de los usuarios. Sin embargo, para mostrar anuncios, Google AdMob
+        procesa automáticamente la información indicada en el apartado 2.
+      </p>
+    </div>
+
+    <h2>1. Información guardada solo en tu dispositivo</h2>
+    <p>Lo siguiente se guarda <strong>solo en tu dispositivo</strong> y nunca se envía a un servidor. Se elimina al desinstalar la App.</p>
+    <ul>
+      <li>Progreso del juego: día, dinero y deudas, reputación, locales, personal y equipamiento, inventario de ingredientes, precios del menú, tu hamburguesa especial y objetivos</li>
+      <li>Cuánto tiempo está activada la guía y qué consejos iniciales ya has visto</li>
+      <li>Ajustes (volumen general, de la música y de los efectos de sonido, idioma)</li>
+    </ul>
+    <p class="sub">El dinero y los préstamos del juego solo existen dentro del juego. La App no tiene compras con dinero real (compras integradas).</p>
+
+    <h2>2. Información procesada automáticamente para los anuncios</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Dato</th><th>Detalle</th><th>Responsable y finalidad</th></tr>
+      <tr><td>Identificadores del dispositivo</td><td>ID de publicidad (AAID), ID del conjunto de apps</td>
+        <td rowspan="4">Recogidos automáticamente por el SDK de Google AdMob —
+          publicación de anuncios, medición de anuncios (análisis) y prevención de fraude</td></tr>
+      <tr><td>Dirección IP</td><td>Se usa para estimar la ubicación aproximada (no se recoge la ubicación precisa)</td></tr>
+      <tr><td>Interacciones con la App</td><td>Aperturas de la App, visualizaciones y toques en anuncios</td></tr>
+      <tr><td>Diagnóstico</td><td>Datos de rendimiento como tiempo de inicio, bloqueos y consumo de energía</td></tr>
+    </table></div>
+    <p class="sub">Fuente: «Divulgación de datos del SDK de Google Mobile Ads» de Google. Todos los datos se cifran durante la transmisión (TLS).</p>
+    <div class="note">
+      <p style="margin:0">
+        La App solo usa el permiso de <strong>Internet</strong>, además de los permisos de <strong>estado de la red</strong> y
+        <strong>acceso al ID de publicidad</strong> (y los permisos relacionados de servicios publicitarios de Android) que usa el SDK de anuncios.
+        No accede a tu ubicación, cámara, fotos, contactos, micrófono ni almacenamiento.
+        El botón «Política de privacidad» de Ajustes solo abre esta página en tu navegador; la App no envía información.
+      </p>
+    </div>
+
+    <h2>3. Finalidades del uso</h2>
+    <ul>
+      <li>Mostrar anuncios en la App (banner, intersticiales y bonificados) y entregar las recompensas de los anuncios bonificados (conservar la reputación, dinero para ingredientes, activar la guía)</li>
+      <li>Medición de anuncios y prevención de fraude (Google AdMob)</li>
+    </ul>
+
+    <h2>4. Conservación</h2>
+    <ul>
+      <li>La información de tu dispositivo se conserva hasta que desinstales la App o borres sus datos.</li>
+      <li>La información procesada por Google AdMob se rige por la política de privacidad y las normas de conservación de Google.</li>
+    </ul>
+
+    <h2>5. Encargados del tratamiento y terceros</h2>
+    <p>No vendemos tu información ni la compartimos con terceros. La publicación de anuncios la realiza:</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Encargado</th><th>Tarea</th><th>Información</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td>
+        <td>Publicar y medir anuncios en la App</td>
+        <td>ID de publicidad / ID del conjunto de apps, dirección IP, interacciones con la App y los anuncios, diagnóstico</td></tr>
+    </table></div>
+
+    <h2>6. Transferencia internacional</h2>
+    <p>Para mostrar anuncios, la información se transfiere fuera de tu país de la siguiente manera.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Destinatario</th>
+        <td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>
+          Contacto de privacidad: <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">formulario de privacidad de Google</a></td></tr>
+      <tr><th class="nowrap">Países</th><td>Estados Unidos y otros países donde Google tiene centros de datos</td></tr>
+      <tr><th class="nowrap">Datos</th><td>ID de publicidad / ID del conjunto de apps, dirección IP, interacciones con la App y los anuncios, diagnóstico</td></tr>
+      <tr><th class="nowrap">Cuándo y cómo</th><td>Al cargar o mostrar anuncios, mediante una conexión cifrada (TLS)</td></tr>
+      <tr><th class="nowrap">Finalidad y conservación</th><td>Publicación y medición de anuncios y prevención de fraude / según las políticas de Google</td></tr>
+      <tr><th class="nowrap">Cómo oponerte</th>
+        <td>Puedes eliminar tu ID de publicidad en los ajustes del dispositivo (apartado 7) o jugar sin conexión para que no se envíen datos de anuncios.
+          En ese caso no podrás usar las funciones bonificadas (conservar la reputación, dinero para ingredientes, activar la guía).</td></tr>
+    </table></div>
+
+    <h2>7. Tus derechos y cómo ejercerlos</h2>
+    <ul>
+      <li><strong>Eliminar los datos del dispositivo</strong> — desinstala la App o ve a Android <code>Ajustes → Aplicaciones → Burger de Hoy → Almacenamiento → Borrar datos</code> (también se borra tu progreso del juego).</li>
+      <li><strong>Eliminar o restablecer tu ID de publicidad</strong> — Android <code>Ajustes → Privacidad (o Google) → Anuncios</code> (los nombres de los menús varían según el dispositivo).</li>
+      <li>Para cualquier otra solicitud (acceso, rectificación, supresión, limitación), escríbenos al correo del apartado 11 y te responderemos sin demora.
+        Como el desarrollador no almacena datos de usuarios, también puedes contactar directamente con Google sobre los datos que procesa.</li>
+    </ul>
+
+    <h2>8. Eliminación</h2>
+    <p>La información del dispositivo se borra al desinstalar la App o borrar sus datos. El desarrollador no guarda ninguna copia.</p>
+
+    <h2>9. Cookies y tecnologías similares</h2>
+    <p>La App no usa cookies web. El SDK de Google AdMob usa el ID de publicidad para mostrar anuncios; puedes eliminarlo o restablecerlo como se indica en el apartado 7.</p>
+
+    <h2>10. Menores</h2>
+    <p>La App no está dirigida principalmente a menores de 14 años (Corea) o de 13 años (Estados Unidos), y no recogemos a sabiendas información personal de menores.</p>
+
+    <h2>11. Contacto</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Desarrollador</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Responsable de privacidad</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Correo</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+
+    <h2>12. Cambios</h2>
+    <p>Si esta política cambia, publicaremos la actualización en esta página con su fecha de entrada en vigor.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Publicación</th><td>3 de diciembre de 2026</td></tr>
+      <tr><th class="nowrap">Entrada en vigor</th><td>3 de diciembre de 2026</td></tr>
+    </table></div>
+    <p class="sub">Si hay diferencias entre las versiones, prevalece la versión en coreano.</p>
+  </div>
+  <footer>© 2026 Burger de Hoy (오늘도버거) · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── 日本語 ───────────────────────────── -->
+  <section data-lang="ja" lang="ja">
+  <header>
+    <h1>プライバシーポリシー</h1>
+    <p>今日もバーガー（오늘도버거）</p>
+  </header>
+
+  <div class="card">
+    <p>
+      このプライバシーポリシーは、<strong>今日もバーガー</strong>（以下「本アプリ」）が情報をどのように取り扱うか、
+      つまり何をどの目的で処理し、誰に委託し、どれだけの期間保管し、どのように削除するかを説明するものです。
+    </p>
+    <div class="note">
+      <p style="margin:0">
+        <strong>本アプリには会員登録・ログインがなく、開発者が運営するサーバーもありません。</strong>
+        氏名・メールアドレス・電話番号など個人を特定できる情報はお預かりせず、開発者が保管する利用者情報はありません。
+        ただし、広告を表示するために Google AdMob が下記 2 の情報を自動的に処理します。
+      </p>
+    </div>
+
+    <h2>1. 端末内にのみ保存される情報</h2>
+    <p>以下の情報は<strong>利用者の端末内にのみ</strong>保存され、サーバーには送信されません。本アプリを削除すると一緒に消去されます。</p>
+    <ul>
+      <li>ゲームの進行状況 — 日付、所持金と借金、評判、店舗・スタッフ・設備、食材の在庫、メニューの価格、シグネチャーバーガー、目標</li>
+      <li>ガイドを使える期間、初めての案内をすでに見たかどうか</li>
+      <li>設定（全体の音量・BGM・効果音の音量、言語）</li>
+    </ul>
+    <p class="sub">ゲーム内のお金や借入はゲームの中だけの数値です。本アプリには実際のお金で購入する課金（アプリ内課金）はありません。</p>
+
+    <h2>2. 広告のために自動的に処理される情報</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">項目</th><th>内容</th><th>処理者・目的</th></tr>
+      <tr><td>端末識別子</td><td>広告 ID（AAID）、アプリセット ID</td>
+        <td rowspan="4">Google AdMob SDK が自動的に収集 —
+          広告配信、広告効果の測定（分析）、不正クリックなどの不正防止</td></tr>
+      <tr><td>IP アドレス</td><td>おおよその地域の推定に使われます（正確な位置情報は収集しません）</td></tr>
+      <tr><td>アプリの利用情報</td><td>アプリの起動、広告の表示・タップなどの操作</td></tr>
+      <tr><td>診断情報</td><td>起動時間、フリーズ率、電力使用量などのパフォーマンス情報</td></tr>
+    </table></div>
+    <p class="sub">根拠：Google「Google Mobile Ads SDK のデータ開示」。すべての情報は通信時に暗号化（TLS）されます。</p>
+    <div class="note">
+      <p style="margin:0">
+        本アプリが使う端末の権限は<strong>インターネット接続</strong>と、
+        広告 SDK が使う<strong>ネットワーク状態の確認</strong>・<strong>広告 ID へのアクセス</strong>（および関連する Android 広告サービスの権限）だけです。
+        位置情報、カメラ、写真、連絡先、マイク、ストレージにはアクセスしません。
+        設定画面の「プライバシーポリシー」ボタンはこのページを端末のブラウザで開くだけで、本アプリから情報は送信されません。
+      </p>
+    </div>
+
+    <h2>3. 利用目的</h2>
+    <ul>
+      <li>アプリ内での広告表示（バナー、インタースティシャル、リワード広告）とリワード広告の報酬付与（評判を守る、食材費の支援、ガイドをオン）</li>
+      <li>広告効果の測定と不正利用の防止（Google AdMob）</li>
+    </ul>
+
+    <h2>4. 保存期間</h2>
+    <ul>
+      <li>端末内の情報は、利用者が本アプリを削除するかアプリのデータを消去するまで保存されます。</li>
+      <li>Google AdMob が処理する情報は、Google のプライバシーポリシーと保存ポリシーに従います。</li>
+    </ul>
+
+    <h2>5. 処理の委託と第三者提供</h2>
+    <p>本アプリは利用者の情報を販売したり第三者に提供したりしません。広告配信は以下に委託しています。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">委託先</th><th>委託業務</th><th>処理する情報</th></tr>
+      <tr><td>Google LLC<br><span class="sub">（AdMob）</span></td>
+        <td>アプリ内広告の配信・測定</td>
+        <td>広告 ID・アプリセット ID、IP アドレス、アプリ・広告の利用情報、診断情報</td></tr>
+    </table></div>
+
+    <h2>6. 国外への移転</h2>
+    <p>広告配信のため、以下のとおり情報が国外へ移転されます。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">移転先</th>
+        <td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>
+          プライバシーに関するお問い合わせ：<a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">Google のお問い合わせフォーム</a></td></tr>
+      <tr><th class="nowrap">移転先の国</th><td>米国および Google がデータセンターを運営する各国</td></tr>
+      <tr><th class="nowrap">移転する項目</th><td>広告 ID・アプリセット ID、IP アドレス、アプリ・広告の利用情報、診断情報</td></tr>
+      <tr><th class="nowrap">時期・方法</th><td>広告の読み込み・表示時に、暗号化された通信（TLS）で送信</td></tr>
+      <tr><th class="nowrap">目的・保存期間</th><td>広告配信・測定・不正防止 / Google のポリシーに従う</td></tr>
+      <tr><th class="nowrap">拒否の方法と影響</th>
+        <td>端末の設定で広告 ID を削除できます（下記 7）。インターネットをオフにしてプレイすると広告関連の情報は送信されません。
+          その場合、リワード広告（評判を守る・食材費の支援・ガイドをオン）は利用できません。</td></tr>
+    </table></div>
+
+    <h2>7. 利用者の権利と行使方法</h2>
+    <ul>
+      <li><strong>端末内の情報の削除</strong> — 本アプリを削除するか、Android の <code>設定 → アプリ → 今日もバーガー → ストレージ → データを削除</code> で消去できます（ゲームの進行状況も消えます）。</li>
+      <li><strong>広告 ID の削除・リセット</strong> — Android の <code>設定 → プライバシー（または Google）→ 広告</code> で削除またはリセットできます（メニュー名は端末により異なります）。</li>
+      <li>その他の開示・訂正・削除・利用停止のご請求は、下記 11 のメールアドレスにご連絡いただければ速やかに対応します。
+        開発者は利用者情報を保管していないため、Google が処理する情報については Google のお問い合わせフォームからもご請求いただけます。</li>
+    </ul>
+
+    <h2>8. 削除の手順と方法</h2>
+    <p>端末内の情報は、本アプリの削除またはアプリデータの消去によって端末から消去されます。開発者が別に保管する情報はありません。</p>
+
+    <h2>9. クッキー等</h2>
+    <p>本アプリはウェブのクッキーを使用しません。Google AdMob SDK は広告配信のために広告 ID を使用し、上記 7 の方法で削除・リセットできます。</p>
+
+    <h2>10. 子どもの個人情報</h2>
+    <p>本アプリは14歳未満（韓国）または13歳未満（米国）の子どもを主な対象としておらず、子どもの個人情報を意図的に収集することはありません。</p>
+
+    <h2>11. お問い合わせ</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">開発者</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">個人情報保護責任者</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">メール</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+
+    <h2>12. 本ポリシーの変更</h2>
+    <p>本ポリシーを変更する場合は、変更内容をこのページに掲載し、施行日もあわせてお知らせします。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">公表日</th><td>2026年12月3日</td></tr>
+      <tr><th class="nowrap">施行日</th><td>2026年12月3日</td></tr>
+    </table></div>
+    <p class="sub">各言語版の間に相違がある場合は、韓国語版が優先します。</p>
+  </div>
+  <footer>© 2026 今日もバーガー（오늘도버거）· C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── 繁體中文 ───────────────────────────── -->
+  <section data-lang="zh-TW" lang="zh-TW">
+  <header>
+    <h1>隱私權政策</h1>
+    <p>天天漢堡（오늘도버거）</p>
+  </header>
+
+  <div class="card">
+    <p>
+      本隱私權政策說明<strong>天天漢堡</strong>（以下稱「本應用程式」）如何處理資訊：
+      處理哪些資訊與目的、委託誰處理、保存多久，以及如何刪除。
+    </p>
+    <div class="note">
+      <p style="margin:0">
+        <strong>本應用程式沒有會員註冊或登入，開發者也沒有營運伺服器。</strong>
+        我們不會要求您提供姓名、電子郵件、電話號碼等可識別個人的資訊，開發者也不保存任何使用者資料。
+        不過，為了顯示廣告，Google AdMob 會自動處理下方第 2 項的資訊。
+      </p>
+    </div>
+
+    <h2>1. 只儲存在裝置內的資訊</h2>
+    <p>以下資訊<strong>只儲存在您的裝置內</strong>，不會傳送到伺服器。刪除本應用程式時會一併清除。</p>
+    <ul>
+      <li>遊戲進度 — 日期、持有金錢與債務、評價、分店・員工・設備、食材庫存、菜單價格、招牌漢堡、目標</li>
+      <li>指引的開啟期間，以及是否已看過初次說明</li>
+      <li>設定（整體音量、背景音樂與音效音量、語言）</li>
+    </ul>
+    <p class="sub">遊戲中的金錢與貸款只存在於遊戲內。本應用程式沒有以真實金錢購買的付費項目（應用程式內購買）。</p>
+
+    <h2>2. 為了廣告而自動處理的資訊</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">項目</th><th>內容</th><th>處理者與目的</th></tr>
+      <tr><td>裝置識別碼</td><td>廣告 ID（AAID）、應用程式組 ID</td>
+        <td rowspan="4">由 Google AdMob SDK 自動收集 —
+          廣告投放、廣告成效評估（分析）、防止無效點擊等詐欺行為</td></tr>
+      <tr><td>IP 位址</td><td>用於推估大致地區（不收集精確位置）</td></tr>
+      <tr><td>應用程式使用資訊</td><td>啟動應用程式、廣告瀏覽與點擊等互動</td></tr>
+      <tr><td>診斷資訊</td><td>啟動時間、停止回應比率、耗電量等效能資訊</td></tr>
+    </table></div>
+    <p class="sub">依據：Google「Google Mobile Ads SDK 資料揭露」說明。所有資訊在傳輸過程中皆經加密（TLS）。</p>
+    <div class="note">
+      <p style="margin:0">
+        本應用程式使用的裝置權限只有<strong>網際網路連線</strong>，以及廣告 SDK 使用的<strong>網路狀態</strong>與<strong>廣告 ID 存取</strong>權限（及相關的 Android 廣告服務權限）。
+        不會存取您的位置、相機、相片、聯絡人、麥克風或儲存空間。
+        設定畫面中的「隱私權政策」按鈕只會用裝置的瀏覽器開啟此網頁，本應用程式不會傳送任何資訊。
+      </p>
+    </div>
+
+    <h2>3. 使用目的</h2>
+    <ul>
+      <li>在應用程式內顯示廣告（橫幅、插頁式、獎勵廣告）並發放獎勵廣告的獎勵（保住評價、食材費補助、開啟指引）</li>
+      <li>廣告成效評估與防止不當使用（Google AdMob）</li>
+    </ul>
+
+    <h2>4. 保存期間</h2>
+    <ul>
+      <li>裝置內的資訊會保存到您刪除本應用程式或清除應用程式資料為止。</li>
+      <li>Google AdMob 處理的資訊依 Google 的隱私權政策與保存規定辦理。</li>
+    </ul>
+
+    <h2>5. 委託處理與第三方提供</h2>
+    <p>本應用程式不會出售您的資訊，也不會提供給第三方。廣告投放委託如下：</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">受託者</th><th>委託業務</th><th>處理的資訊</th></tr>
+      <tr><td>Google LLC<br><span class="sub">（AdMob）</span></td>
+        <td>應用程式內廣告的投放與評估</td>
+        <td>廣告 ID／應用程式組 ID、IP 位址、應用程式與廣告使用資訊、診斷資訊</td></tr>
+    </table></div>
+
+    <h2>6. 跨境傳輸</h2>
+    <p>為了投放廣告，資訊會依下列方式傳輸至境外。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">接收者</th>
+        <td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>
+          隱私權聯絡方式：<a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">Google 隱私權聯絡表單</a></td></tr>
+      <tr><th class="nowrap">傳輸國家</th><td>美國及 Google 設有資料中心的其他國家</td></tr>
+      <tr><th class="nowrap">傳輸項目</th><td>廣告 ID／應用程式組 ID、IP 位址、應用程式與廣告使用資訊、診斷資訊</td></tr>
+      <tr><th class="nowrap">時間與方式</th><td>載入或顯示廣告時，透過加密連線（TLS）傳送</td></tr>
+      <tr><th class="nowrap">目的與保存期間</th><td>廣告投放、評估與防詐欺／依 Google 政策</td></tr>
+      <tr><th class="nowrap">拒絕方式與影響</th>
+        <td>您可以在裝置設定中刪除廣告 ID（見第 7 項），或在離線狀態下遊玩，即不會傳送廣告相關資訊。
+          此時將無法使用獎勵廣告功能（保住評價、食材費補助、開啟指引）。</td></tr>
+    </table></div>
+
+    <h2>7. 您的權利與行使方式</h2>
+    <ul>
+      <li><strong>刪除裝置內的資訊</strong> — 刪除本應用程式，或前往 Android <code>設定 → 應用程式 → 天天漢堡 → 儲存空間 → 清除資料</code>（遊戲進度也會一併清除）。</li>
+      <li><strong>刪除或重設廣告 ID</strong> — Android <code>設定 → 隱私權（或 Google）→ 廣告</code>（選單名稱依裝置而異）。</li>
+      <li>其他查閱、更正、刪除或停止處理的請求，請寄信至第 11 項的電子郵件，我們會盡速回覆。
+        由於開發者不保存使用者資料，關於 Google 處理的資訊，您也可以直接透過 Google 聯絡表單提出請求。</li>
+    </ul>
+
+    <h2>8. 刪除程序與方法</h2>
+    <p>刪除本應用程式或清除應用程式資料時，裝置內的資訊即會從裝置中刪除。開發者不另行保存任何資訊。</p>
+
+    <h2>9. Cookie 及類似技術</h2>
+    <p>本應用程式不使用網頁 Cookie。Google AdMob SDK 會使用廣告 ID 投放廣告，您可依第 7 項的方式刪除或重設。</p>
+
+    <h2>10. 兒童隱私</h2>
+    <p>本應用程式並非以未滿 14 歲（韓國）或未滿 13 歲（美國）的兒童為主要對象，也不會刻意收集兒童的個人資料。</p>
+
+    <h2>11. 聯絡我們</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">開發者</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">隱私權負責人</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">電子郵件</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+
+    <h2>12. 政策變更</h2>
+    <p>本政策如有變更，我們會在此網頁公告變更內容並一併說明生效日期。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">公告日</th><td>2026年12月3日</td></tr>
+      <tr><th class="nowrap">生效日</th><td>2026年12月3日</td></tr>
+    </table></div>
+    <p class="sub">各語言版本如有不一致，以韓文版為準。</p>
+  </div>
+  <footer>© 2026 天天漢堡（오늘도버거）· C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── ไทย ───────────────────────────── -->
+  <section data-lang="th" lang="th">
+  <header>
+    <h1>นโยบายความเป็นส่วนตัว</h1>
+    <p>เบอร์เกอร์ทุกวัน (오늘도버거)</p>
+  </header>
+
+  <div class="card">
+    <p>
+      นโยบายความเป็นส่วนตัวนี้อธิบายว่า <strong>เบอร์เกอร์ทุกวัน</strong> (ต่อไปเรียกว่า "แอป") จัดการข้อมูลอย่างไร
+      ได้แก่ ประมวลผลข้อมูลอะไรและเพื่อวัตถุประสงค์ใด มอบหมายให้ใครประมวลผล เก็บไว้นานเท่าใด และลบอย่างไร
+    </p>
+    <div class="note">
+      <p style="margin:0">
+        <strong>แอปไม่มีการสมัครสมาชิกหรือเข้าสู่ระบบ และผู้พัฒนาไม่มีเซิร์ฟเวอร์ของตนเอง</strong>
+        เราไม่ขอชื่อ อีเมล หมายเลขโทรศัพท์ หรือข้อมูลอื่นใดที่ระบุตัวคุณได้ และผู้พัฒนาไม่ได้เก็บข้อมูลผู้ใช้ไว้
+        อย่างไรก็ตาม เพื่อแสดงโฆษณา Google AdMob จะประมวลผลข้อมูลในข้อ 2 โดยอัตโนมัติ
+      </p>
+    </div>
+
+    <h2>1. ข้อมูลที่เก็บไว้ในอุปกรณ์เท่านั้น</h2>
+    <p>ข้อมูลต่อไปนี้เก็บไว้<strong>ในอุปกรณ์ของคุณเท่านั้น</strong> และไม่ถูกส่งไปยังเซิร์ฟเวอร์ จะถูกลบเมื่อคุณถอนการติดตั้งแอป</p>
+    <ul>
+      <li>ความคืบหน้าของเกม — วัน เงินและหนี้ ชื่อเสียง ร้าน พนักงานและอุปกรณ์ วัตถุดิบในคลัง ราคาเมนู เบอร์เกอร์ซิกเนเจอร์ และเป้าหมาย</li>
+      <li>ช่วงเวลาที่เปิดไกด์ และคำแนะนำครั้งแรกที่ดูไปแล้ว</li>
+      <li>การตั้งค่า (ระดับเสียงรวม เพลงประกอบ เสียงเอฟเฟกต์ ภาษา)</li>
+    </ul>
+    <p class="sub">เงินและเงินกู้ในเกมมีอยู่ในเกมเท่านั้น แอปไม่มีการซื้อด้วยเงินจริง (การซื้อในแอป)</p>
+
+    <h2>2. ข้อมูลที่ประมวลผลโดยอัตโนมัติเพื่อโฆษณา</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">รายการ</th><th>รายละเอียด</th><th>ผู้ประมวลผลและวัตถุประสงค์</th></tr>
+      <tr><td>ตัวระบุอุปกรณ์</td><td>รหัสโฆษณา (AAID), รหัสชุดแอป</td>
+        <td rowspan="4">เก็บรวบรวมโดยอัตโนมัติโดย Google AdMob SDK —
+          เพื่อแสดงโฆษณา วัดผลโฆษณา (การวิเคราะห์) และป้องกันการฉ้อโกง</td></tr>
+      <tr><td>ที่อยู่ IP</td><td>ใช้ประมาณตำแหน่งคร่าว ๆ (ไม่เก็บตำแหน่งที่แม่นยำ)</td></tr>
+      <tr><td>การใช้งานแอป</td><td>การเปิดแอป การดูและแตะโฆษณา</td></tr>
+      <tr><td>ข้อมูลการวินิจฉัย</td><td>ข้อมูลประสิทธิภาพ เช่น เวลาเปิดแอป อัตราค้าง และการใช้พลังงาน</td></tr>
+    </table></div>
+    <p class="sub">อ้างอิง: เอกสาร "การเปิดเผยข้อมูลของ Google Mobile Ads SDK" ของ Google ข้อมูลทั้งหมดเข้ารหัสระหว่างส่ง (TLS)</p>
+    <div class="note">
+      <p style="margin:0">
+        แอปใช้สิทธิ์ของอุปกรณ์เพียง<strong>การเชื่อมต่ออินเทอร์เน็ต</strong> รวมถึงสิทธิ์<strong>ตรวจสอบสถานะเครือข่าย</strong>และ<strong>เข้าถึงรหัสโฆษณา</strong>
+        (และสิทธิ์บริการโฆษณาของ Android ที่เกี่ยวข้อง) ที่ SDK โฆษณาใช้เท่านั้น
+        แอปไม่เข้าถึงตำแหน่ง กล้อง รูปภาพ รายชื่อติดต่อ ไมโครโฟน หรือพื้นที่เก็บข้อมูล
+        ปุ่ม "นโยบายความเป็นส่วนตัว" ในหน้าตั้งค่าเพียงเปิดหน้านี้ในเบราว์เซอร์ของอุปกรณ์ แอปไม่ได้ส่งข้อมูลใด ๆ
+      </p>
+    </div>
+
+    <h2>3. วัตถุประสงค์ในการใช้</h2>
+    <ul>
+      <li>แสดงโฆษณาในแอป (แบนเนอร์ โฆษณาคั่นระหว่างหน้า โฆษณาแบบมีรางวัล) และมอบรางวัลจากโฆษณาแบบมีรางวัล (รักษาชื่อเสียง เงินค่าวัตถุดิบ เปิดไกด์)</li>
+      <li>วัดผลโฆษณาและป้องกันการใช้งานในทางที่ผิด (Google AdMob)</li>
+    </ul>
+
+    <h2>4. ระยะเวลาการเก็บรักษา</h2>
+    <ul>
+      <li>ข้อมูลในอุปกรณ์จะถูกเก็บไว้จนกว่าคุณจะถอนการติดตั้งแอปหรือล้างข้อมูลแอป</li>
+      <li>ข้อมูลที่ Google AdMob ประมวลผลเป็นไปตามนโยบายความเป็นส่วนตัวและนโยบายการเก็บรักษาของ Google</li>
+    </ul>
+
+    <h2>5. ผู้ประมวลผลข้อมูลและบุคคลที่สาม</h2>
+    <p>เราไม่ขายข้อมูลของคุณและไม่เปิดเผยแก่บุคคลที่สาม การแสดงโฆษณาดำเนินการโดย:</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ผู้ประมวลผล</th><th>งานที่มอบหมาย</th><th>ข้อมูล</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td>
+        <td>แสดงและวัดผลโฆษณาในแอป</td>
+        <td>รหัสโฆษณา / รหัสชุดแอป ที่อยู่ IP การใช้งานแอปและโฆษณา ข้อมูลการวินิจฉัย</td></tr>
+    </table></div>
+
+    <h2>6. การโอนข้อมูลไปต่างประเทศ</h2>
+    <p>เพื่อแสดงโฆษณา ข้อมูลจะถูกโอนออกนอกประเทศของคุณดังนี้</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ผู้รับ</th>
+        <td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>
+          ติดต่อเรื่องความเป็นส่วนตัว: <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">แบบฟอร์มติดต่อด้านความเป็นส่วนตัวของ Google</a></td></tr>
+      <tr><th class="nowrap">ประเทศ</th><td>สหรัฐอเมริกาและประเทศอื่นที่ Google มีศูนย์ข้อมูล</td></tr>
+      <tr><th class="nowrap">รายการที่โอน</th><td>รหัสโฆษณา / รหัสชุดแอป ที่อยู่ IP การใช้งานแอปและโฆษณา ข้อมูลการวินิจฉัย</td></tr>
+      <tr><th class="nowrap">เวลาและวิธีการ</th><td>เมื่อโหลดหรือแสดงโฆษณา ผ่านการเชื่อมต่อที่เข้ารหัส (TLS)</td></tr>
+      <tr><th class="nowrap">วัตถุประสงค์และระยะเวลา</th><td>แสดงโฆษณา วัดผล และป้องกันการฉ้อโกง / ตามนโยบายของ Google</td></tr>
+      <tr><th class="nowrap">วิธีปฏิเสธและผลกระทบ</th>
+        <td>คุณสามารถลบรหัสโฆษณาในการตั้งค่าอุปกรณ์ (ข้อ 7) หรือเล่นแบบออฟไลน์เพื่อไม่ให้ส่งข้อมูลเกี่ยวกับโฆษณา
+          ในกรณีนี้จะใช้ฟีเจอร์โฆษณาแบบมีรางวัล (รักษาชื่อเสียง เงินค่าวัตถุดิบ เปิดไกด์) ไม่ได้</td></tr>
+    </table></div>
+
+    <h2>7. สิทธิของคุณและวิธีใช้สิทธิ</h2>
+    <ul>
+      <li><strong>ลบข้อมูลในอุปกรณ์</strong> — ถอนการติดตั้งแอป หรือไปที่ Android <code>การตั้งค่า → แอป → เบอร์เกอร์ทุกวัน → พื้นที่เก็บข้อมูล → ล้างข้อมูล</code> (ความคืบหน้าของเกมจะถูกลบด้วย)</li>
+      <li><strong>ลบหรือรีเซ็ตรหัสโฆษณา</strong> — Android <code>การตั้งค่า → ความเป็นส่วนตัว (หรือ Google) → โฆษณา</code> (ชื่อเมนูอาจต่างกันในแต่ละอุปกรณ์)</li>
+      <li>สำหรับคำขออื่น ๆ (การเข้าถึง แก้ไข ลบ หรือระงับการประมวลผล) โปรดส่งอีเมลถึงที่อยู่ในข้อ 11 แล้วเราจะตอบกลับโดยไม่ล่าช้า
+        เนื่องจากผู้พัฒนาไม่ได้เก็บข้อมูลผู้ใช้ คุณสามารถติดต่อ Google โดยตรงเกี่ยวกับข้อมูลที่ Google ประมวลผลได้ด้วย</li>
+    </ul>
+
+    <h2>8. การลบข้อมูล</h2>
+    <p>ข้อมูลในอุปกรณ์จะถูกลบเมื่อถอนการติดตั้งแอปหรือล้างข้อมูลแอป ผู้พัฒนาไม่ได้เก็บสำเนาแยกไว้</p>
+
+    <h2>9. คุกกี้และเทคโนโลยีที่คล้ายกัน</h2>
+    <p>แอปไม่ใช้คุกกี้ของเว็บ Google AdMob SDK ใช้รหัสโฆษณาเพื่อแสดงโฆษณา ซึ่งคุณลบหรือรีเซ็ตได้ตามวิธีในข้อ 7</p>
+
+    <h2>10. ข้อมูลของเด็ก</h2>
+    <p>แอปไม่ได้มุ่งเน้นกลุ่มเด็กอายุต่ำกว่า 14 ปี (เกาหลี) หรือ 13 ปี (สหรัฐอเมริกา) เป็นหลัก และเราไม่เก็บข้อมูลส่วนบุคคลของเด็กโดยเจตนา</p>
+
+    <h2>11. ติดต่อเรา</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ผู้พัฒนา</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">ผู้รับผิดชอบด้านความเป็นส่วนตัว</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">อีเมล</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+
+    <h2>12. การเปลี่ยนแปลงนโยบาย</h2>
+    <p>หากนโยบายนี้มีการเปลี่ยนแปลง เราจะประกาศการเปลี่ยนแปลงในหน้านี้พร้อมวันที่มีผลบังคับใช้</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">วันที่ประกาศ</th><td>3 ธันวาคม 2026</td></tr>
+      <tr><th class="nowrap">วันที่มีผล</th><td>3 ธันวาคม 2026</td></tr>
+    </table></div>
+    <p class="sub">หากฉบับภาษาต่าง ๆ มีความแตกต่างกัน ให้ถือฉบับภาษาเกาหลีเป็นหลัก</p>
+  </div>
+  <footer>© 2026 เบอร์เกอร์ทุกวัน (오늘도버거) · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── Français ───────────────────────────── -->
+  <section data-lang="fr" lang="fr">
+  <header>
+    <h1>Politique de confidentialité</h1>
+    <p>Burger du Jour (오늘도버거)</p>
+  </header>
+
+  <div class="card">
+    <p>
+      Cette Politique de confidentialité explique comment <strong>Burger du Jour</strong> (l'« Application ») traite les informations :
+      ce qui est traité et pourquoi, qui le traite pour notre compte, combien de temps c'est conservé et comment c'est supprimé.
+    </p>
+    <div class="note">
+      <p style="margin:0">
+        <strong>L'Application n'a ni inscription ni connexion, et le développeur n'exploite aucun serveur.</strong>
+        Nous ne demandons ni votre nom, ni votre e-mail, ni votre numéro de téléphone, ni aucune autre information permettant de vous identifier,
+        et le développeur ne conserve aucune donnée utilisateur. Toutefois, pour afficher des publicités, Google AdMob
+        traite automatiquement les informations indiquées à la section 2.
+      </p>
+    </div>
+
+    <h2>1. Informations stockées uniquement sur votre appareil</h2>
+    <p>Les éléments suivants restent <strong>uniquement sur votre appareil</strong> et ne sont jamais envoyés à un serveur. Ils sont supprimés lorsque vous désinstallez l'Application.</p>
+    <ul>
+      <li>Votre progression — jour, argent et dettes, réputation, restaurants, personnel et équipement, stock d'ingrédients, prix du menu, votre burger signature, objectifs</li>
+      <li>La durée d'activation du guide et les conseils de démarrage déjà vus</li>
+      <li>Les réglages (volume général, de la musique et des effets sonores, langue)</li>
+    </ul>
+    <p class="sub">L'argent et les prêts du jeu n'existent que dans le jeu. L'Application ne propose aucun achat avec de l'argent réel (achats intégrés).</p>
+
+    <h2>2. Informations traitées automatiquement pour la publicité</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Élément</th><th>Détails</th><th>Responsable et finalité</th></tr>
+      <tr><td>Identifiants de l'appareil</td><td>Identifiant publicitaire (AAID), identifiant de groupe d'applications</td>
+        <td rowspan="4">Collectés automatiquement par le SDK Google AdMob —
+          diffusion des annonces, mesure des annonces (analyse) et prévention de la fraude</td></tr>
+      <tr><td>Adresse IP</td><td>Sert à estimer une localisation approximative (la localisation précise n'est pas collectée)</td></tr>
+      <tr><td>Interactions avec l'Application</td><td>Lancements de l'Application, affichages et appuis sur les annonces</td></tr>
+      <tr><td>Diagnostics</td><td>Données de performance comme le temps de lancement, le taux de blocage et la consommation d'énergie</td></tr>
+    </table></div>
+    <p class="sub">Source : « Divulgation des données du SDK Google Mobile Ads » de Google. Toutes les données sont chiffrées pendant leur transmission (TLS).</p>
+    <div class="note">
+      <p style="margin:0">
+        L'Application utilise uniquement l'autorisation <strong>Internet</strong>, ainsi que les autorisations <strong>état du réseau</strong> et
+        <strong>accès à l'identifiant publicitaire</strong> (et les autorisations des services publicitaires Android associées) utilisées par le SDK publicitaire.
+        Elle n'accède ni à votre position, ni à l'appareil photo, ni aux photos, ni aux contacts, ni au micro, ni au stockage.
+        Le bouton « Politique de confidentialité » des Réglages ouvre simplement cette page dans votre navigateur ; l'Application n'envoie aucune information.
+      </p>
+    </div>
+
+    <h2>3. Finalités</h2>
+    <ul>
+      <li>Afficher des annonces dans l'Application (bannière, interstitielles, annonces avec récompense) et accorder les récompenses (garder sa réputation, argent pour les ingrédients, activer le guide)</li>
+      <li>Mesure des annonces et prévention des abus (Google AdMob)</li>
+    </ul>
+
+    <h2>4. Durée de conservation</h2>
+    <ul>
+      <li>Les informations sur votre appareil sont conservées jusqu'à ce que vous désinstalliez l'Application ou effaciez ses données.</li>
+      <li>Les informations traitées par Google AdMob sont soumises à la politique de confidentialité et aux règles de conservation de Google.</li>
+    </ul>
+
+    <h2>5. Sous-traitants et tiers</h2>
+    <p>Nous ne vendons pas vos informations et ne les partageons pas avec des tiers. La diffusion des annonces est assurée par :</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Sous-traitant</th><th>Mission</th><th>Informations</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td>
+        <td>Diffusion et mesure des annonces dans l'Application</td>
+        <td>Identifiant publicitaire / de groupe d'applications, adresse IP, interactions avec l'Application et les annonces, diagnostics</td></tr>
+    </table></div>
+
+    <h2>6. Transferts internationaux</h2>
+    <p>Pour diffuser des annonces, des informations sont transférées hors de votre pays comme suit.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Destinataire</th>
+        <td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>
+          Contact confidentialité : <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">formulaire de confidentialité de Google</a></td></tr>
+      <tr><th class="nowrap">Pays</th><td>États-Unis et autres pays où Google exploite des centres de données</td></tr>
+      <tr><th class="nowrap">Éléments</th><td>Identifiant publicitaire / de groupe d'applications, adresse IP, interactions avec l'Application et les annonces, diagnostics</td></tr>
+      <tr><th class="nowrap">Quand et comment</th><td>Lors du chargement ou de l'affichage des annonces, via une connexion chiffrée (TLS)</td></tr>
+      <tr><th class="nowrap">Finalité et conservation</th><td>Diffusion, mesure des annonces et prévention de la fraude / selon les règles de Google</td></tr>
+      <tr><th class="nowrap">Comment refuser</th>
+        <td>Vous pouvez supprimer votre identifiant publicitaire dans les réglages de l'appareil (section 7) ou jouer hors ligne pour qu'aucune donnée publicitaire ne soit envoyée.
+          Les fonctions avec récompense (garder sa réputation, argent pour les ingrédients, activer le guide) ne sont alors pas disponibles.</td></tr>
+    </table></div>
+
+    <h2>7. Vos droits et comment les exercer</h2>
+    <ul>
+      <li><strong>Supprimer les données de l'appareil</strong> — désinstallez l'Application ou allez dans Android <code>Paramètres → Applications → Burger du Jour → Stockage → Effacer les données</code> (votre progression est aussi supprimée).</li>
+      <li><strong>Supprimer ou réinitialiser votre identifiant publicitaire</strong> — Android <code>Paramètres → Confidentialité (ou Google) → Annonces</code> (les noms des menus varient selon l'appareil).</li>
+      <li>Pour toute autre demande (accès, rectification, effacement, limitation), écrivez-nous à l'adresse indiquée à la section 11 ; nous vous répondrons sans délai.
+        Comme le développeur ne conserve aucune donnée utilisateur, vous pouvez aussi contacter directement Google au sujet des données qu'il traite.</li>
+    </ul>
+
+    <h2>8. Suppression</h2>
+    <p>Les informations de l'appareil sont effacées lorsque vous désinstallez l'Application ou effacez ses données. Le développeur n'en conserve aucune copie.</p>
+
+    <h2>9. Cookies et technologies similaires</h2>
+    <p>L'Application n'utilise pas de cookies web. Le SDK Google AdMob utilise l'identifiant publicitaire pour diffuser des annonces ; vous pouvez le supprimer ou le réinitialiser comme indiqué à la section 7.</p>
+
+    <h2>10. Enfants</h2>
+    <p>L'Application ne s'adresse pas principalement aux enfants de moins de 14 ans (Corée) ou de 13 ans (États-Unis), et nous ne collectons pas sciemment d'informations personnelles concernant des enfants.</p>
+
+    <h2>11. Contact</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Développeur</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Responsable de la confidentialité</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">E-mail</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+
+    <h2>12. Modifications</h2>
+    <p>Si cette politique change, nous publierons la mise à jour sur cette page avec sa date d'entrée en vigueur.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Publication</th><td>3 décembre 2026</td></tr>
+      <tr><th class="nowrap">Entrée en vigueur</th><td>3 décembre 2026</td></tr>
+    </table></div>
+    <p class="sub">En cas de divergence entre les versions linguistiques, la version coréenne prévaut.</p>
+  </div>
+  <footer>© 2026 Burger du Jour (오늘도버거) · C&amp;C F.</footer>
+  </section>
+
+</div>
+
+<script>
+// 언어 고르기 (오늘도버거 2026-12-03, grownmelon 과 같은 방식): 주소의 #ko|#en|#es|#ja|#zh-TW|#th|#fr 가 있으면
+// 그것을, 없으면 브라우저 언어를 따른다(중국어는 간체도 번체, 모르는 말은 English — 앱과 같은 규칙).
+// 앱은 이 주소를 그대로 연다(app/lib/ui/settings.dart kPrivacyUrl). 자바스크립트가 꺼져 있으면 한국어.
+(function () {
+  var T = {"ko": "개인정보 처리방침 · 오늘도버거", "en": "Privacy Policy · Burger Today", "es": "Política de privacidad · Burger de Hoy", "ja": "プライバシーポリシー · 今日もバーガー", "zh-TW": "隱私權政策 · 天天漢堡", "th": "นโยบายความเป็นส่วนตัว · เบอร์เกอร์ทุกวัน", "fr": "Politique de confidentialité · Burger du Jour"};
+  var LANGS = ['ko','en','es','ja','zh-TW','th','fr'];
+  function norm(x) {
+    x = (x || '').replace('#','').toLowerCase().replace('_','-');
+    if (x.indexOf('zh') === 0) return 'zh-TW';
+    var b = x.split('-')[0];
+    return LANGS.indexOf(b) >= 0 ? b : '';
+  }
+  function wanted() {
+    var h = norm(location.hash);
+    if (h) return h;
+    var n = norm(navigator.language || 'en');
+    return n || 'en';
+  }
+  function apply(lang) {
+    document.documentElement.lang = lang;
+    document.title = T[lang];
+    var i, s = document.querySelectorAll('section[data-lang]');
+    for (i = 0; i < s.length; i++) s[i].className = (s[i].getAttribute('data-lang') === lang) ? 'on' : '';
+    var b = document.querySelectorAll('.langbar button');
+    for (i = 0; i < b.length; i++) b[i].className = (b[i].getAttribute('data-set') === lang) ? 'on' : '';
+  }
+  var bar = document.querySelectorAll('.langbar button');
+  for (var i = 0; i < bar.length; i++) {
+    bar[i].onclick = function () {
+      var l = this.getAttribute('data-set');
+      if (location.hash !== '#' + l) history.replaceState(null, '', '#' + l);
+      apply(l);
+    };
+  }
+  window.addEventListener('hashchange', function () { apply(wanted()); });
+  apply(wanted());
+})();
+</script>
+</body>
+</html>
