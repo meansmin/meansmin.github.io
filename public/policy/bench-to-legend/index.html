@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보 처리방침 · Bench to Legend</title>
+<meta name="description" content="Bench to Legend (벤치 투 레전드) 개인정보 처리방침 · 계정 삭제 — 한국어, English, Español, 日本語, 繁體中文, ไทย, Français.">
+<style>
+  :root{
+    --bg:#eef4f0; --card:#ffffff; --line:#d6e4da;
+    --text:#1f2e27; --muted:#5f7368; --point:#1e8a4f; --accent:#0f5a34;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:32px 16px 72px;
+    background:var(--bg); color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",
+      "Noto Sans KR","Noto Sans JP","Noto Sans TC","Noto Sans Thai",system-ui,sans-serif;
+    line-height:1.75; font-size:16px;
+  }
+  .wrap{max-width:760px;margin:0 auto}
+  header{text-align:center;margin-bottom:20px}
+  header h1{font-size:clamp(22px,5.4vw,28px);margin:12px 0 6px;line-height:1.35}
+  header p{color:var(--muted);margin:0;font-size:14px;letter-spacing:.02em}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:28px 26px;margin-bottom:18px;
+  }
+  h2{font-size:clamp(17px,4.3vw,19px);line-height:1.45;margin:32px 0 10px;padding-left:11px;border-left:4px solid var(--point)}
+  p,li{color:var(--text)}
+  ul{padding-left:20px;margin:8px 0}
+  li{margin:6px 0}
+  .tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px;line-height:1.6}
+  th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#e6f1ea;font-weight:600}
+  th.nowrap{white-space:nowrap}
+  .sub{color:var(--muted);font-size:.9em}
+  .note{
+    background:#f1f8f3;border:1px solid #cfe5d7;border-radius:12px;
+    padding:16px 18px;margin:16px 0;font-size:15px;
+  }
+  a{color:var(--point)}
+  code{background:#e8f1eb;padding:2px 6px;border-radius:5px;font-size:.88em;white-space:normal}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:28px}
+  /* 언어 전환(7개 언어). 자바스크립트가 꺼져 있어도 한국어는 보이도록 기본값을 둔다. */
+  .langbar{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:18px}
+  .langbar button{
+    margin:0;padding:7px 16px;font:inherit;font-size:14px;cursor:pointer;
+    background:#fff;color:var(--muted);border:1px solid var(--line);border-radius:999px;
+  }
+  .langbar button.on{background:var(--point);color:#fff;border-color:var(--point)}
+  /* 줄바꿈: 한국어는 낱말 단위, 일본어 · 중국어는 금칙 처리, 태국어는 브라우저 사전 단위, 긴 영문 주소는 표 안에서 끊는다 */
+  :lang(ko){word-break:keep-all}
+  :lang(ja),:lang(zh-TW){line-break:strict}
+  :lang(th){word-break:normal;line-height:1.85}
+  :lang(ja) body,:lang(zh-TW) body{letter-spacing:.01em}
+  td,th{overflow-wrap:anywhere}
+  section[data-lang]{display:none}
+  section[data-lang="ko"]{display:block}
+  html.js section[data-lang]{display:none}
+  html.js section[data-lang].on{display:block}
+  @media (max-width:520px){
+    body{font-size:15px}
+    .card{padding:22px 16px}
+    table{font-size:14px}
+    th,td{padding:8px 9px}
+  }
+</style>
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="langbar">
+    <button type="button" data-set="ko" lang="ko" class="on">한국어</button>
+    <button type="button" data-set="en" lang="en">English</button>
+    <button type="button" data-set="es" lang="es">Español</button>
+    <button type="button" data-set="ja" lang="ja">日本語</button>
+    <button type="button" data-set="zh-TW" lang="zh-TW">繁體中文</button>
+    <button type="button" data-set="th" lang="th">ไทย</button>
+    <button type="button" data-set="fr" lang="fr">Français</button>
+  </div>
+
+  <!-- ───────────────────────────── 한국어 ───────────────────────────── -->
+  <section data-lang="ko" lang="ko" class="on">
+  <header>
+    <h1>개인정보 처리방침</h1>
+    <p>Bench to Legend</p>
+  </header>
+
+  <div class="card">
+    <p><strong>Bench to Legend</strong>(벤치 투 레전드, 이하 "앱")는 이용자의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 준수합니다. 이 방침은 앱이 어떤 정보를 어떤 목적으로 처리하고, 누구에게 맡기며, 얼마나 보관하고, 어떻게 지우는지를 설명합니다.</p>
+    <div class="note"><p style="margin:0"><strong>로그인은 선택입니다.</strong> 로그인하지 않으면 이메일·이름처럼 개인을 알아볼 수 있는 정보를 받지 않고, 게임 기록은 기기 안에만 저장됩니다. 로그인(이메일·비밀번호 또는 Google 계정)하면 계정 정보와, 이용자가 직접 백업한 게임 기록이 서버(Google Firebase)에 저장됩니다. 광고를 보여 주기 위해 Google AdMob이 아래 3번의 정보를 자동으로 처리합니다.</p></div>
+
+    <h2>1. 기기 안에만 저장되는 정보</h2>
+    <p>아래 정보는 <strong>이용자의 기기 안에만</strong> 저장되고, 이용자가 백업을 누르지 않는 한 서버로 보내지 않습니다. 앱을 삭제하면 함께 지워집니다.</p>
+    <ul>
+      <li>게임 기록 — 저장 칸 3개의 선수(이름·국적·포지션·체격·능력치·특성), 소속 클럽·계약, 경기·시즌 기록, 업적, 명예의 전당, 훈련 프리셋</li>
+      <li>진행 정보 — 열린 잠재력 등급, 광고 보상 사용 기록</li>
+      <li>설정값 — 효과음 크기, 언어</li>
+      <li>서버 백업을 불러오기 직전에 남기는 기기 저장 사본 1개</li>
+    </ul>
+    <p class="sub">선수 이름은 이용자가 정하는 게임 속 이름입니다. 실명을 넣지 않기를 권합니다. 게임 속 돈은 가상의 값이며, 앱에는 실제 돈으로 사는 결제(인앱 결제)가 없습니다.</p>
+
+    <h2>2. 계정을 만들거나 로그인하면 처리되는 정보</h2>
+    <p>계정 기능은 Google Firebase(Authentication · Cloud Firestore)로 운영합니다. 로그인하지 않으면 이 항목의 정보는 처리하지 않습니다.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">구분</th><th>처리하는 정보</th></tr>
+      <tr><td>이메일로 가입·로그인</td><td>이메일 주소, 비밀번호(Firebase가 암호화해 저장하며 개발자는 볼 수 없습니다), 계정 고유 ID(UID), 가입·최근 로그인 시각</td></tr>
+      <tr><td>Google 계정으로 로그인</td><td>Google 계정의 이메일 주소·이름·프로필 사진 주소, Google 계정 식별자, 계정 고유 ID(UID), 가입·최근 로그인 시각. Google 비밀번호는 받지 않습니다</td></tr>
+      <tr><td>로그인 보안</td><td>IP 주소, 기기·앱 정보(Firebase Authentication이 무단 로그인·부정 사용을 막기 위해 처리)</td></tr>
+      <tr><td>서버 백업</td><td>이용자가 「지금 백업」을 누를 때만 위 1번의 게임 기록(저장 칸 3개)과 진행 정보를 압축해 저장, 백업 시각·크기·선수 수</td></tr>
+      <tr><td>비밀번호 재설정</td><td>재설정 메일을 보낼 이메일 주소(Firebase가 발송)</td></tr>
+    </table></div>
+    <p class="sub">언어·효과음 같은 기기 설정은 백업하지 않습니다.</p>
+
+    <h2>3. 광고를 위해 자동으로 처리되는 정보</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">항목</th><th>내용</th><th>처리 주체·목적</th></tr>
+      <tr><td>기기 식별자</td><td>광고 ID(AAID), 앱 세트 ID</td>
+        <td rowspan="4">Google AdMob SDK가 자동 수집 — 광고 게재·광고 성과 측정(분석)·부정 클릭 등 사기 방지</td></tr>
+      <tr><td>IP 주소</td><td>대략적인 지역 추정에 쓰입니다(정밀 위치는 수집하지 않습니다)</td></tr>
+      <tr><td>앱 이용 정보</td><td>앱 실행, 광고 조회·탭 등 상호작용</td></tr>
+      <tr><td>진단 정보</td><td>앱 실행 시간, 멈춤 비율, 에너지 사용 등 성능 정보</td></tr>
+    </table></div>
+    <p class="sub">근거: Google 「Google Mobile Ads SDK 데이터 공개」 문서. 모든 정보는 전송 구간에서 암호화(TLS)됩니다.</p>
+    <div class="note"><p style="margin:0">앱이 쓰는 기기 권한은 <strong>인터넷 연결</strong>과, 광고 SDK가 쓰는 <strong>네트워크 상태 확인</strong>·<strong>광고 ID 접근</strong>(및 이와 관련한 Android 광고 서비스 권한)뿐입니다. 위치, 카메라, 사진, 연락처, 마이크에는 접근하지 않습니다. 설정 화면의 「개인정보처리방침」 버튼은 이 페이지를 기기의 웹 브라우저로 열 뿐입니다.</p></div>
+
+    <h2>4. 개인정보의 이용 목적</h2>
+    <ul>
+      <li>계정 식별, 로그인 유지, 비밀번호 재설정 메일 발송</li>
+      <li>서버 백업 보관과 불러오기(휴대폰을 바꿔도 이어서 플레이)</li>
+      <li>무단 로그인·부정 사용 방지</li>
+      <li>앱 안의 광고 게재(배너, 전면, 보상형)와 보상 지급(훈련 경험치 2배, 컨디션 회복 등), 광고 성과 측정과 부정 이용 방지</li>
+    </ul>
+
+    <h2>5. 보유 및 이용 기간</h2>
+    <ul>
+      <li><strong>계정 정보와 서버 백업</strong> — 이용자가 계정을 삭제할 때까지 보관합니다. 앱에서 계정을 삭제하면 서버 백업과 계정이 그 자리에서 삭제되고, 이메일로 요청하면 확인 후 30일 이내에 삭제합니다. Google의 시스템 백업에서 완전히 지워지기까지는 Google 정책에 따라 일정 기간이 걸릴 수 있습니다.</li>
+      <li><strong>기기 안의 정보</strong> — 이용자가 앱을 삭제하거나 앱 데이터를 지울 때까지 보관됩니다.</li>
+      <li><strong>Google AdMob이 처리하는 정보</strong> — Google의 개인정보처리방침과 보관 정책에 따릅니다.</li>
+    </ul>
+
+    <h2>6. 개인정보 처리의 위탁 및 제3자 제공</h2>
+    <p>앱은 이용자의 개인정보를 판매하거나 제3자에게 제공하지 않습니다. 다음 업무를 맡기고 있습니다.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">수탁자</th><th>위탁 업무</th><th>처리 정보</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(Firebase Authentication)</span></td><td>로그인·계정 관리, 비밀번호 재설정 메일 발송, 부정 로그인 방지</td><td>이메일, (Google 로그인 시) 이름·프로필 사진 주소, 계정 ID, IP 주소, 기기·앱 정보</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(Cloud Firestore)</span></td><td>서버 백업 보관(서울 리전)</td><td>계정 ID, 게임 기록 백업, 백업 시각·크기</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td><td>앱 내 광고 게재·측정</td><td>광고 ID·앱 세트 ID, IP 주소, 앱·광고 이용 정보, 진단 정보</td></tr>
+    </table></div>
+
+    <h2>7. 개인정보의 국외 이전</h2>
+    <p>서버 백업 데이터는 Google Cloud 서울 리전(asia-northeast3)에 저장하지만, 서비스를 운영하는 Google LLC가 미국 회사이고 로그인·광고 처리는 Google의 각국 데이터센터에서 이루어지므로 아래와 같이 국외 이전이 있습니다(「개인정보 보호법」 제28조의8).</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">이전받는 자</th><td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>개인정보 문의: <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">Google 개인정보 문의 양식</a></td></tr>
+      <tr><th class="nowrap">이전 국가</th><td>미국 및 Google이 운영하는 각국 데이터센터(서버 백업은 대한민국 서울 리전)</td></tr>
+      <tr><th class="nowrap">이전 항목</th><td>로그인 시: 이메일, (Google 로그인 시) 이름·프로필 사진 주소, 계정 ID, IP 주소, 기기·앱 정보, 서버 백업 / 광고: 광고 ID·앱 세트 ID, IP 주소, 앱·광고 이용 정보, 진단 정보</td></tr>
+      <tr><th class="nowrap">이전 시기·방법</th><td>가입·로그인·백업할 때, 광고를 불러오거나 보여 줄 때 암호화된 네트워크(TLS)로 전송</td></tr>
+      <tr><th class="nowrap">이용 목적·보유 기간</th><td>계정 관리·서버 백업 — 계정 삭제 시까지 / 광고 게재·측정·사기 방지 — Google 정책에 따름</td></tr>
+      <tr><th class="nowrap">거부 방법과 효과</th><td>로그인하지 않으면 계정·백업 정보는 이전되지 않습니다(서버 백업을 쓸 수 없습니다). 광고 ID는 기기 설정에서 삭제할 수 있고(아래 8번), 인터넷을 끄고 플레이하면 광고 관련 정보가 전송되지 않습니다. 이 경우 보상형 광고를 이용할 수 없습니다.</td></tr>
+    </table></div>
+
+    <h2 id="delete-ko">8. 이용자의 권리와 행사 방법 (계정 삭제)</h2>
+    <ul>
+      <li><strong>앱에서 계정 삭제</strong> — <code>설정(⚙) → 로그인(계정) → 계정 삭제</code>에서 본인 확인(비밀번호 입력) 후 삭제합니다. 계정과 서버 백업이 함께 삭제되며 되돌릴 수 없습니다. 기기 안의 게임 기록은 남아 게스트로 계속 플레이할 수 있습니다.</li>
+      <li><strong>앱 없이 삭제 요청</strong> — 앱을 지웠거나 쓸 수 없다면, 가입한 이메일 주소로 아래 13번 이메일에 「Bench to Legend 계정 삭제 요청」이라고 보내 주세요. 본인 확인 후 30일 이내에 계정과 서버 백업을 삭제하고 결과를 알려 드립니다. 계정은 두고 서버 백업만 지우기를 원하시면 그렇게 적어 주세요.</li>
+      <li><strong>로그아웃</strong> — <code>설정(⚙) → 로그인(계정) → 로그아웃</code>. 로그아웃해도 서버 백업은 지워지지 않습니다.</li>
+      <li><strong>기기 안의 정보 삭제</strong> — 앱을 삭제하거나, Android <code>설정 → 앱 → Bench to Legend → 저장공간 → 데이터 삭제</code>로 지울 수 있습니다.</li>
+      <li><strong>광고 ID 삭제·재설정</strong> — Android <code>설정 → 개인정보 보호(또는 Google) → 광고</code>(기기마다 메뉴 이름이 다를 수 있습니다).</li>
+      <li>그 밖의 열람·정정·삭제·처리 정지 요청은 아래 13번의 이메일로 보내 주시면 지체 없이 답변드립니다.</li>
+    </ul>
+
+    <h2>9. 개인정보의 파기 절차 및 방법</h2>
+    <p>계정을 삭제하면 서버의 계정 정보와 백업 데이터를 복구할 수 없도록 삭제합니다. 기기 안의 정보는 앱 삭제 또는 앱 데이터 삭제 시 기기에서 지워집니다. 종이 문서로 보관하는 개인정보는 없습니다.</p>
+
+    <h2>10. 자동 수집 장치의 설치·운영 및 거부</h2>
+    <p>앱은 웹 쿠키를 사용하지 않습니다. 로그인 상태 유지를 위해 Firebase가 기기 안에 인증 토큰을 보관하며, 로그아웃하면 지워집니다. 광고 게재를 위해 Google AdMob SDK가 광고 ID를 사용하며, 위 8번의 방법으로 삭제하거나 재설정할 수 있습니다.</p>
+
+    <h2>11. 아동의 개인정보</h2>
+    <p>앱은 만 14세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다. 만 14세 미만은 계정을 만들지 말고 로그인 없이 플레이해 주세요. 만 14세 미만 아동의 계정이 만들어진 사실을 알게 되면 지체 없이 삭제합니다.</p>
+
+    <h2>12. 개인정보의 안전성 확보 조치</h2>
+    <ul>
+      <li>모든 통신은 암호화(TLS)합니다.</li>
+      <li>비밀번호는 Firebase가 암호화(해시)해 저장하며, 개발자를 포함해 누구도 원래 비밀번호를 볼 수 없습니다.</li>
+      <li>서버 접근 규칙으로 로그인한 본인만 자신의 백업을 읽고 쓸 수 있게 막아 둡니다.</li>
+      <li>개인정보를 다룰 수 있는 사람은 개발자 1명으로 제한합니다.</li>
+    </ul>
+
+    <h2>13. 개인정보 보호책임자 및 문의처</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">개발자</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">개인정보 보호책임자</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">이메일</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>개인정보와 관련한 문의·불만·피해 구제는 위 이메일로 연락 주시면 확인 후 성실히 답변드리겠습니다. 그 밖에 아래 기관에 도움을 요청하실 수 있습니다.</p>
+    <ul>
+      <li>개인정보분쟁조정위원회: 1833-6972 (<a href="https://www.kopico.go.kr" target="_blank" rel="noopener">www.kopico.go.kr</a>)</li>
+      <li>개인정보침해신고센터: 118 (<a href="https://privacy.kisa.or.kr" target="_blank" rel="noopener">privacy.kisa.or.kr</a>)</li>
+      <li>대검찰청: 1301 (<a href="https://www.spo.go.kr" target="_blank" rel="noopener">www.spo.go.kr</a>)</li>
+      <li>경찰청: 182 (<a href="https://ecrm.police.go.kr" target="_blank" rel="noopener">ecrm.police.go.kr</a>)</li>
+    </ul>
+
+    <h2>14. 방침의 변경</h2>
+    <p>이 방침이 변경되는 경우 변경 사항을 이 페이지에 게시하고 시행일을 함께 안내합니다.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">공고일</th><td>2026년 12월 5일</td></tr>
+      <tr><th class="nowrap">시행일</th><td>2026년 12월 5일</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 Bench to Legend (벤치 투 레전드) · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── English ───────────────────────────── -->
+  <section data-lang="en" lang="en">
+  <header>
+    <h1>Privacy Policy</h1>
+    <p>Bench to Legend</p>
+  </header>
+
+  <div class="card">
+    <p><strong>Bench to Legend</strong> (the "App") respects your privacy. This policy explains what information the App processes and why, who processes it on our behalf, how long it is kept, and how it is deleted.</p>
+    <div class="note"><p style="margin:0"><strong>Signing in is optional.</strong> If you do not sign in, we do not receive information that identifies you, such as your email or name, and your game data stays on your device. If you sign in (email and password, or a Google account), your account details and any game data you choose to back up are stored on our server (Google Firebase). To show ads, Google AdMob automatically processes the information in section 3.</p></div>
+
+    <h2>1. Information stored only on your device</h2>
+    <p>The following is stored <strong>only on your device</strong> and is not sent to a server unless you choose to back it up. It is deleted when you uninstall the App.</p>
+    <ul>
+      <li>Game data — the players in your 3 save slots (name, nationality, position, build, attributes, traits), club and contract, match and season records, achievements, hall of fame, training presets</li>
+      <li>Progress — unlocked potential tiers, rewarded-ad usage</li>
+      <li>Settings — sound effect volume, language</li>
+      <li>One copy of your on-device saves, kept just before you restore a server backup</li>
+    </ul>
+    <p class="sub">The player name is an in-game name you choose; we recommend not using your real name. In-game money is virtual. The App has no purchases with real money (no in-app purchases).</p>
+
+    <h2>2. Information processed when you create an account or sign in</h2>
+    <p>Accounts are run on Google Firebase (Authentication and Cloud Firestore). If you do not sign in, none of the information in this section is processed.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Type</th><th>Information processed</th></tr>
+      <tr><td>Email sign-up / sign-in</td><td>Email address, password (stored encrypted by Firebase; we cannot see it), account ID (UID), sign-up and last sign-in time</td></tr>
+      <tr><td>Sign in with Google</td><td>Your Google account email, name and profile photo URL, Google account identifier, account ID (UID), sign-up and last sign-in time. We never receive your Google password</td></tr>
+      <tr><td>Sign-in security</td><td>IP address, device and app information (processed by Firebase Authentication to prevent unauthorized sign-ins and abuse)</td></tr>
+      <tr><td>Server backup</td><td>Only when you tap "Back up now": your game data (3 save slots) and progress from section 1, compressed, plus backup time, size and number of players</td></tr>
+      <tr><td>Password reset</td><td>The email address the reset email is sent to (sent by Firebase)</td></tr>
+    </table></div>
+    <p class="sub">Device settings such as language and volume are not backed up.</p>
+
+    <h2>3. Information processed automatically for ads</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Item</th><th>Details</th><th>Processed by / purpose</th></tr>
+      <tr><td>Device identifiers</td><td>Advertising ID (AAID), app set ID</td>
+        <td rowspan="4">Collected automatically by the Google AdMob SDK — ad serving, ad measurement (analytics) and fraud prevention</td></tr>
+      <tr><td>IP address</td><td>Used to estimate a general location (precise location is not collected)</td></tr>
+      <tr><td>App interactions</td><td>App launches, ad views and taps</td></tr>
+      <tr><td>Diagnostics</td><td>App launch time, hang rate, energy use and other performance data</td></tr>
+    </table></div>
+    <p class="sub">Source: Google "Google Mobile Ads SDK data disclosure". All data is encrypted in transit (TLS).</p>
+    <div class="note"><p style="margin:0">The App only uses the <strong>Internet</strong> permission, plus the <strong>network state</strong> and <strong>Advertising ID</strong> permissions used by the ads SDK (and related Android ad services permissions). It does not access your location, camera, photos, contacts or microphone. The "Privacy policy" button in Settings simply opens this page in your browser.</p></div>
+
+    <h2>4. Purposes of use</h2>
+    <ul>
+      <li>Identifying your account, keeping you signed in, sending password reset emails</li>
+      <li>Storing and restoring server backups (continue on a new phone)</li>
+      <li>Preventing unauthorized sign-ins and abuse</li>
+      <li>Showing ads in the App (banner, interstitial, rewarded), granting rewards (double training XP, condition recovery, etc.), ad measurement and fraud prevention</li>
+    </ul>
+
+    <h2>5. Retention</h2>
+    <ul>
+      <li><strong>Account details and server backup</strong> — kept until you delete your account. Deleting your account in the App deletes the server backup and the account immediately; requests by email are completed within 30 days after verification. Complete removal from Google's system backups may take some time under Google's policies.</li>
+      <li><strong>On-device data</strong> — kept until you uninstall the App or clear its data.</li>
+      <li><strong>Information processed by Google AdMob</strong> — governed by Google's privacy policy and retention policies.</li>
+    </ul>
+
+    <h2>6. Processors and third parties</h2>
+    <p>We do not sell your personal information or share it with third parties. The following work is done for us by:</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Processor</th><th>Service</th><th>Information</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(Firebase Authentication)</span></td><td>Sign-in and account management, password reset emails, preventing unauthorized sign-ins</td><td>Email, (with Google sign-in) name and profile photo URL, account ID, IP address, device and app information</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(Cloud Firestore)</span></td><td>Storing server backups (Seoul region)</td><td>Account ID, game data backup, backup time and size</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td><td>Serving and measuring ads in the App</td><td>Advertising ID / app set ID, IP address, app and ad interactions, diagnostics</td></tr>
+    </table></div>
+
+    <h2>7. International transfer</h2>
+    <p>Server backups are stored in the Google Cloud Seoul region (asia-northeast3). Because the services are operated by Google LLC, a US company, and sign-in and ads are processed in Google data centers around the world, information is transferred as follows.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Recipient</th><td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>Privacy contact: <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">Google privacy contact form</a></td></tr>
+      <tr><th class="nowrap">Countries</th><td>United States and other countries where Google operates data centers (server backups: Seoul, Republic of Korea)</td></tr>
+      <tr><th class="nowrap">Items</th><td>When signed in: email, (with Google sign-in) name and profile photo URL, account ID, IP address, device and app information, server backup / Ads: Advertising ID / app set ID, IP address, app and ad interactions, diagnostics</td></tr>
+      <tr><th class="nowrap">When and how</th><td>When you sign up, sign in or back up, and when ads are loaded or shown, over an encrypted connection (TLS)</td></tr>
+      <tr><th class="nowrap">Purpose and retention</th><td>Account management and server backup — until you delete your account / Ad serving, measurement and fraud prevention — per Google's policies</td></tr>
+      <tr><th class="nowrap">How to refuse</th><td>If you do not sign in, no account or backup data is transferred (server backup is then unavailable). You can delete your Advertising ID in device settings (section 8), or play offline so no ad data is sent; rewarded ads are then unavailable.</td></tr>
+    </table></div>
+
+    <h2 id="delete-en">8. Your rights and how to exercise them (account deletion)</h2>
+    <ul>
+      <li><strong>Delete your account in the App</strong> — <code>Settings (⚙) → Sign in (Account) → Delete account</code>, then confirm with your password. Your account and server backup are deleted together and cannot be recovered. Game data on your device stays, so you can keep playing as a guest.</li>
+      <li><strong>Request deletion without the App</strong> — if you have uninstalled the App or cannot use it, email us from your account email address at the address in section 13 with the subject "Bench to Legend account deletion". After verification we delete your account and server backup within 30 days and let you know. If you want to keep your account and delete only the server backup, please say so.</li>
+      <li><strong>Sign out</strong> — <code>Settings (⚙) → Sign in (Account) → Sign out</code>. Signing out does not delete your server backup.</li>
+      <li><strong>Delete on-device data</strong> — uninstall the App, or go to Android <code>Settings → Apps → Bench to Legend → Storage → Clear data</code>.</li>
+      <li><strong>Delete or reset your Advertising ID</strong> — Android <code>Settings → Privacy (or Google) → Ads</code> (menu names vary by device).</li>
+      <li>For any other request (access, correction, deletion, restriction), email us at the address in section 13 and we will reply without delay.</li>
+    </ul>
+
+    <h2>9. Deletion</h2>
+    <p>When you delete your account, your account details and backup data on the server are deleted so that they cannot be recovered. On-device data is erased when you uninstall the App or clear its data. We keep no personal information on paper.</p>
+
+    <h2>10. Cookies and similar technologies</h2>
+    <p>The App does not use web cookies. To keep you signed in, Firebase stores an authentication token on your device, which is removed when you sign out. To serve ads, the Google AdMob SDK uses the Advertising ID, which you can delete or reset as described in section 8.</p>
+
+    <h2>11. Children</h2>
+    <p>The App is not directed primarily at children under 14 (or the minimum age of digital consent in your country), and we do not knowingly collect their personal information. Children under that age should play without signing in. If we learn that such a child has created an account, we will delete it without delay.</p>
+
+    <h2>12. Security</h2>
+    <ul>
+      <li>All communication is encrypted (TLS).</li>
+      <li>Passwords are stored encrypted (hashed) by Firebase; nobody, including us, can see your original password.</li>
+      <li>Server access rules allow only the signed-in owner to read and write their own backup.</li>
+      <li>Access to personal information is limited to one developer.</li>
+    </ul>
+
+    <h2>13. Contact</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Developer</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Privacy officer</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Email</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>For privacy questions, complaints or remedies, please email us and we will respond promptly.</p>
+    
+
+    <h2>14. Changes</h2>
+    <p>If this policy changes, we will post the update on this page with its effective date.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Published</th><td>December 5, 2026</td></tr>
+      <tr><th class="nowrap">Effective</th><td>December 5, 2026</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 Bench to Legend (벤치 투 레전드) · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── Español ───────────────────────────── -->
+  <section data-lang="es" lang="es">
+  <header>
+    <h1>Política de privacidad</h1>
+    <p>Bench to Legend</p>
+  </header>
+
+  <div class="card">
+    <p><strong>Bench to Legend</strong> (la "App") respeta tu privacidad. Esta política explica qué información trata la App y para qué, quién la trata en nuestro nombre, cuánto tiempo se conserva y cómo se elimina.</p>
+    <div class="note"><p style="margin:0"><strong>Iniciar sesión es opcional.</strong> Si no inicias sesión, no recibimos información que te identifique, como tu correo o tu nombre, y tus datos de juego se quedan en tu dispositivo. Si inicias sesión (correo y contraseña, o una cuenta de Google), los datos de tu cuenta y las partidas que decidas copiar se guardan en nuestro servidor (Google Firebase). Para mostrar anuncios, Google AdMob trata automáticamente la información del apartado 3.</p></div>
+
+    <h2>1. Información guardada solo en tu dispositivo</h2>
+    <p>Lo siguiente se guarda <strong>solo en tu dispositivo</strong> y no se envía a ningún servidor salvo que decidas hacer una copia. Se borra al desinstalar la App.</p>
+    <ul>
+      <li>Datos de juego: los jugadores de tus 3 espacios de guardado (nombre, nacionalidad, posición, físico, atributos, rasgos), club y contrato, registros de partidos y temporadas, logros, salón de la fama, plantillas de entreno</li>
+      <li>Progreso: niveles de potencial desbloqueados, uso de anuncios con recompensa</li>
+      <li>Ajustes: volumen de los efectos de sonido, idioma</li>
+      <li>Una copia de tus partidas del dispositivo, guardada justo antes de restaurar una copia del servidor</li>
+    </ul>
+    <p class="sub">El nombre del jugador es un nombre dentro del juego que eliges tú; te recomendamos no usar tu nombre real. El dinero del juego es virtual. La App no tiene compras con dinero real (sin compras dentro de la aplicación).</p>
+
+    <h2>2. Información tratada al crear una cuenta o iniciar sesión</h2>
+    <p>Las cuentas funcionan con Google Firebase (Authentication y Cloud Firestore). Si no inicias sesión, no se trata nada de este apartado.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Tipo</th><th>Información tratada</th></tr>
+      <tr><td>Registro / inicio de sesión con correo</td><td>Dirección de correo, contraseña (Firebase la guarda cifrada; no podemos verla), ID de cuenta (UID), fecha de registro y del último inicio de sesión</td></tr>
+      <tr><td>Inicio de sesión con Google</td><td>Correo, nombre y URL de la foto de perfil de tu cuenta de Google, identificador de la cuenta de Google, ID de cuenta (UID), fecha de registro y del último inicio de sesión. Nunca recibimos tu contraseña de Google</td></tr>
+      <tr><td>Seguridad del inicio de sesión</td><td>Dirección IP, información del dispositivo y de la App (la trata Firebase Authentication para evitar accesos no autorizados y abusos)</td></tr>
+      <tr><td>Copia en el servidor</td><td>Solo cuando tocas «Hacer copia ahora»: tus datos de juego (3 espacios) y el progreso del apartado 1, comprimidos, más la fecha, el tamaño y el número de jugadores</td></tr>
+      <tr><td>Restablecer contraseña</td><td>La dirección de correo a la que se envía el mensaje (lo envía Firebase)</td></tr>
+    </table></div>
+    <p class="sub">Los ajustes del dispositivo, como el idioma y el volumen, no se copian.</p>
+
+    <h2>3. Información tratada automáticamente para los anuncios</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Elemento</th><th>Detalle</th><th>Quién la trata / finalidad</th></tr>
+      <tr><td>Identificadores del dispositivo</td><td>ID de publicidad (AAID), ID del conjunto de apps</td>
+        <td rowspan="4">Los recoge automáticamente el SDK de Google AdMob: mostrar anuncios, medirlos (analítica) y prevenir el fraude</td></tr>
+      <tr><td>Dirección IP</td><td>Se usa para estimar una ubicación aproximada (no se recoge la ubicación precisa)</td></tr>
+      <tr><td>Interacciones con la App</td><td>Aperturas de la App, visualizaciones y toques en anuncios</td></tr>
+      <tr><td>Diagnóstico</td><td>Tiempo de inicio, bloqueos, consumo de energía y otros datos de rendimiento</td></tr>
+    </table></div>
+    <p class="sub">Fuente: Google, «Divulgación de datos del SDK de anuncios de Google para móviles». Todos los datos se cifran en tránsito (TLS).</p>
+    <div class="note"><p style="margin:0">La App solo usa el permiso de <strong>Internet</strong>, además de los permisos de <strong>estado de la red</strong> e <strong>ID de publicidad</strong> que usa el SDK de anuncios (y los permisos relacionados de servicios publicitarios de Android). No accede a tu ubicación, cámara, fotos, contactos ni micrófono. El botón «Política de privacidad» de los ajustes solo abre esta página en tu navegador.</p></div>
+
+    <h2>4. Finalidades del uso</h2>
+    <ul>
+      <li>Identificar tu cuenta, mantener la sesión iniciada y enviar correos para restablecer la contraseña</li>
+      <li>Guardar y restaurar copias en el servidor (seguir jugando en un móvil nuevo)</li>
+      <li>Evitar accesos no autorizados y abusos</li>
+      <li>Mostrar anuncios en la App (banner, intersticial, con recompensa), dar las recompensas (doble EXP de entreno, recuperar forma, etc.), medir los anuncios y prevenir el fraude</li>
+    </ul>
+
+    <h2>5. Conservación</h2>
+    <ul>
+      <li><strong>Datos de la cuenta y copia en el servidor</strong>: se conservan hasta que elimines tu cuenta. Al eliminarla desde la App, la copia y la cuenta se borran en el acto; las solicitudes por correo se completan en un plazo de 30 días tras la verificación. La eliminación completa de las copias de seguridad de los sistemas de Google puede tardar un tiempo según las políticas de Google.</li>
+      <li><strong>Datos del dispositivo</strong>: hasta que desinstales la App o borres sus datos.</li>
+      <li><strong>Información tratada por Google AdMob</strong>: según la política de privacidad y de conservación de Google.</li>
+    </ul>
+
+    <h2>6. Encargados del tratamiento y terceros</h2>
+    <p>No vendemos tus datos personales ni los compartimos con terceros. Estos servicios trabajan en nuestro nombre:</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Encargado</th><th>Servicio</th><th>Información</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(Firebase Authentication)</span></td><td>Inicio de sesión y gestión de cuentas, correos para restablecer la contraseña, prevención de accesos no autorizados</td><td>Correo, (con Google) nombre y URL de la foto de perfil, ID de cuenta, dirección IP, información del dispositivo y de la App</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(Cloud Firestore)</span></td><td>Guardar las copias en el servidor (región de Seúl)</td><td>ID de cuenta, copia de los datos de juego, fecha y tamaño de la copia</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td><td>Mostrar y medir anuncios en la App</td><td>ID de publicidad / ID del conjunto de apps, dirección IP, interacciones con la App y los anuncios, diagnóstico</td></tr>
+    </table></div>
+
+    <h2>7. Transferencia internacional</h2>
+    <p>Las copias se guardan en la región de Seúl de Google Cloud (asia-northeast3). Como los servicios los gestiona Google LLC, una empresa estadounidense, y el inicio de sesión y los anuncios se tratan en centros de datos de Google de todo el mundo, la información se transfiere así:</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Destinatario</th><td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>Contacto de privacidad: <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">formulario de privacidad de Google</a></td></tr>
+      <tr><th class="nowrap">Países</th><td>Estados Unidos y otros países donde Google tiene centros de datos (copias en el servidor: Seúl, República de Corea)</td></tr>
+      <tr><th class="nowrap">Datos</th><td>Con sesión iniciada: correo, (con Google) nombre y URL de la foto de perfil, ID de cuenta, dirección IP, información del dispositivo y de la App, copia en el servidor / Anuncios: ID de publicidad / ID del conjunto de apps, dirección IP, interacciones, diagnóstico</td></tr>
+      <tr><th class="nowrap">Cuándo y cómo</th><td>Al registrarte, iniciar sesión o hacer una copia, y al cargar o mostrar anuncios, mediante una conexión cifrada (TLS)</td></tr>
+      <tr><th class="nowrap">Finalidad y conservación</th><td>Gestión de la cuenta y copia: hasta que elimines la cuenta / Anuncios, medición y prevención del fraude: según las políticas de Google</td></tr>
+      <tr><th class="nowrap">Cómo negarte</th><td>Si no inicias sesión, no se transfieren datos de cuenta ni copias (la copia en el servidor no estará disponible). Puedes borrar tu ID de publicidad en los ajustes del dispositivo (apartado 8) o jugar sin conexión para que no se envíen datos de anuncios; entonces no podrás usar los anuncios con recompensa.</td></tr>
+    </table></div>
+
+    <h2 id="delete-es">8. Tus derechos y cómo ejercerlos (eliminar la cuenta)</h2>
+    <ul>
+      <li><strong>Eliminar la cuenta en la App</strong>: <code>Ajustes (⚙) → Iniciar sesión (Cuenta) → Eliminar cuenta</code> y confirma con tu contraseña. La cuenta y la copia del servidor se eliminan juntas y no se pueden recuperar. Los datos de tu dispositivo se conservan, así que puedes seguir jugando como invitado.</li>
+      <li><strong>Solicitar la eliminación sin la App</strong>: si desinstalaste la App o no puedes usarla, escríbenos desde el correo de tu cuenta a la dirección del apartado 13 con el asunto «Eliminar cuenta de Bench to Legend». Tras verificarlo, eliminaremos tu cuenta y tu copia en un plazo de 30 días y te avisaremos. Si quieres conservar la cuenta y borrar solo la copia, indícalo.</li>
+      <li><strong>Cerrar sesión</strong>: <code>Ajustes (⚙) → Iniciar sesión (Cuenta) → Cerrar sesión</code>. Cerrar sesión no borra la copia del servidor.</li>
+      <li><strong>Borrar los datos del dispositivo</strong>: desinstala la App o ve a Android <code>Ajustes → Aplicaciones → Bench to Legend → Almacenamiento → Borrar datos</code>.</li>
+      <li><strong>Borrar o restablecer el ID de publicidad</strong>: Android <code>Ajustes → Privacidad (o Google) → Anuncios</code> (los nombres cambian según el dispositivo).</li>
+      <li>Para cualquier otra solicitud (acceso, rectificación, supresión, limitación), escríbenos a la dirección del apartado 13 y te responderemos sin demora.</li>
+    </ul>
+
+    <h2>9. Eliminación</h2>
+    <p>Al eliminar tu cuenta, los datos de la cuenta y la copia del servidor se borran de forma que no se puedan recuperar. Los datos del dispositivo se borran al desinstalar la App o borrar sus datos. No guardamos datos personales en papel.</p>
+
+    <h2>10. Cookies y tecnologías similares</h2>
+    <p>La App no usa cookies web. Para mantener la sesión iniciada, Firebase guarda un token de autenticación en tu dispositivo, que se elimina al cerrar sesión. Para mostrar anuncios, el SDK de Google AdMob usa el ID de publicidad, que puedes borrar o restablecer como se indica en el apartado 8.</p>
+
+    <h2>11. Menores</h2>
+    <p>La App no está dirigida principalmente a menores de 14 años (o de la edad mínima de consentimiento digital de tu país), y no recogemos conscientemente sus datos. Los menores de esa edad deben jugar sin iniciar sesión. Si sabemos que un menor así ha creado una cuenta, la eliminaremos sin demora.</p>
+
+    <h2>12. Seguridad</h2>
+    <ul>
+      <li>Todas las comunicaciones van cifradas (TLS).</li>
+      <li>Firebase guarda las contraseñas cifradas (hash); nadie, ni siquiera nosotros, puede ver la contraseña original.</li>
+      <li>Las reglas de acceso del servidor solo permiten que el titular con sesión iniciada lea y escriba su propia copia.</li>
+      <li>El acceso a los datos personales se limita a un desarrollador.</li>
+    </ul>
+
+    <h2>13. Contacto</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Desarrollador</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Responsable de privacidad</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Correo</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>Para dudas, quejas o reclamaciones sobre privacidad, escríbenos y te responderemos lo antes posible.</p>
+    
+
+    <h2>14. Cambios</h2>
+    <p>Si esta política cambia, publicaremos la actualización en esta página con su fecha de entrada en vigor.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Publicación</th><td>5 de diciembre de 2026</td></tr>
+      <tr><th class="nowrap">Entrada en vigor</th><td>5 de diciembre de 2026</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 Bench to Legend (벤치 투 레전드) · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── 日本語 ───────────────────────────── -->
+  <section data-lang="ja" lang="ja">
+  <header>
+    <h1>プライバシーポリシー</h1>
+    <p>Bench to Legend</p>
+  </header>
+
+  <div class="card">
+    <p><strong>Bench to Legend</strong>（以下「本アプリ」）は、利用者の個人情報を大切に扱います。本ポリシーでは、本アプリがどの情報を何のために処理し、誰に委託し、どれくらい保存し、どのように削除するかを説明します。</p>
+    <div class="note"><p style="margin:0"><strong>ログインは任意です。</strong>ログインしない場合、メールアドレスや氏名など個人を特定できる情報は受け取らず、ゲームデータは端末内にのみ保存されます。ログイン（メールアドレスとパスワード、またはGoogleアカウント）すると、アカウント情報と、利用者が自分でバックアップしたゲームデータがサーバー（Google Firebase）に保存されます。広告表示のため、Google AdMobが下記3の情報を自動的に処理します。</p></div>
+
+    <h2>1. 端末内にのみ保存される情報</h2>
+    <p>次の情報は<strong>利用者の端末内にのみ</strong>保存され、利用者がバックアップしない限りサーバーには送られません。アプリを削除すると一緒に消えます。</p>
+    <ul>
+      <li>ゲームデータ — 3つの保存スロットの選手（名前・国籍・ポジション・体格・能力値・特性）、所属クラブ・契約、試合・シーズン記録、実績、殿堂、トレーニングプリセット</li>
+      <li>進行情報 — 解放したポテンシャル等級、報酬型広告の利用記録</li>
+      <li>設定 — 効果音の音量、言語</li>
+      <li>サーバーのバックアップを復元する直前に残す、端末の保存データのコピー1つ</li>
+    </ul>
+    <p class="sub">選手名は利用者が決めるゲーム内の名前です。本名を使わないことをおすすめします。ゲーム内のお金は仮想のもので、本アプリに実際のお金で購入する課金（アプリ内課金）はありません。</p>
+
+    <h2>2. アカウント作成・ログイン時に処理される情報</h2>
+    <p>アカウント機能はGoogle Firebase（Authentication・Cloud Firestore）で運営しています。ログインしなければ、この項目の情報は処理しません。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">区分</th><th>処理する情報</th></tr>
+      <tr><td>メールアドレスで登録・ログイン</td><td>メールアドレス、パスワード（Firebaseが暗号化して保存し、開発者は見られません）、アカウントID（UID）、登録・最終ログイン日時</td></tr>
+      <tr><td>Googleアカウントでログイン</td><td>Googleアカウントのメールアドレス・名前・プロフィール写真のURL、Googleアカウント識別子、アカウントID（UID）、登録・最終ログイン日時。Googleのパスワードは受け取りません</td></tr>
+      <tr><td>ログインの安全確保</td><td>IPアドレス、端末・アプリ情報（不正ログイン・不正利用を防ぐためFirebase Authenticationが処理）</td></tr>
+      <tr><td>サーバーバックアップ</td><td>「今すぐバックアップ」を押したときだけ、上記1のゲームデータ（保存スロット3つ）と進行情報を圧縮して保存、バックアップ日時・サイズ・選手数</td></tr>
+      <tr><td>パスワード再設定</td><td>再設定メールを送るメールアドレス（Firebaseが送信）</td></tr>
+    </table></div>
+    <p class="sub">言語・音量など端末の設定はバックアップしません。</p>
+
+    <h2>3. 広告のために自動的に処理される情報</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">項目</th><th>内容</th><th>処理主体・目的</th></tr>
+      <tr><td>端末識別子</td><td>広告ID（AAID）、アプリセットID</td>
+        <td rowspan="4">Google AdMob SDKが自動収集 — 広告配信・広告効果の測定（分析）・不正クリックなどの不正防止</td></tr>
+      <tr><td>IPアドレス</td><td>おおよその地域の推定に使われます（正確な位置情報は収集しません）</td></tr>
+      <tr><td>アプリの利用情報</td><td>アプリの起動、広告の表示・タップなどの操作</td></tr>
+      <tr><td>診断情報</td><td>起動時間、フリーズ率、電力使用量などのパフォーマンス情報</td></tr>
+    </table></div>
+    <p class="sub">出典：Google「Google Mobile Ads SDK のデータ開示」。すべての情報は通信中に暗号化（TLS）されます。</p>
+    <div class="note"><p style="margin:0">本アプリが使う端末の権限は<strong>インターネット接続</strong>と、広告SDKが使う<strong>ネットワーク状態の確認</strong>・<strong>広告IDへのアクセス</strong>（および関連するAndroid広告サービスの権限）だけです。位置情報、カメラ、写真、連絡先、マイクにはアクセスしません。設定画面の「プライバシーポリシー」ボタンは、このページをブラウザで開くだけです。</p></div>
+
+    <h2>4. 利用目的</h2>
+    <ul>
+      <li>アカウントの識別、ログイン状態の維持、パスワード再設定メールの送信</li>
+      <li>サーバーバックアップの保存と復元（機種変更後も続きから遊べる）</li>
+      <li>不正ログイン・不正利用の防止</li>
+      <li>アプリ内での広告配信（バナー、インタースティシャル、報酬型）と報酬の付与（トレーニング経験値2倍、コンディション回復など）、広告効果の測定と不正防止</li>
+    </ul>
+
+    <h2>5. 保存期間</h2>
+    <ul>
+      <li><strong>アカウント情報とサーバーバックアップ</strong> — アカウントを削除するまで保存します。アプリでアカウントを削除すると、サーバーバックアップとアカウントはその場で削除されます。メールでのご依頼は本人確認後30日以内に削除します。Googleのシステムバックアップから完全に消えるまでには、Googleのポリシーにより一定の期間がかかる場合があります。</li>
+      <li><strong>端末内の情報</strong> — アプリを削除するか、アプリのデータを消去するまで保存されます。</li>
+      <li><strong>Google AdMobが処理する情報</strong> — Googleのプライバシーポリシーと保存ポリシーに従います。</li>
+    </ul>
+
+    <h2>6. 処理の委託と第三者提供</h2>
+    <p>本アプリは利用者の個人情報を販売したり、第三者に提供したりしません。次の業務を委託しています。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">委託先</th><th>委託業務</th><th>処理する情報</th></tr>
+      <tr><td>Google LLC<br><span class="sub">（Firebase Authentication）</span></td><td>ログイン・アカウント管理、パスワード再設定メールの送信、不正ログインの防止</td><td>メールアドレス、（Googleログイン時）名前・プロフィール写真のURL、アカウントID、IPアドレス、端末・アプリ情報</td></tr>
+      <tr><td>Google LLC<br><span class="sub">（Cloud Firestore）</span></td><td>サーバーバックアップの保存（ソウルリージョン）</td><td>アカウントID、ゲームデータのバックアップ、バックアップ日時・サイズ</td></tr>
+      <tr><td>Google LLC<br><span class="sub">（AdMob）</span></td><td>アプリ内広告の配信・測定</td><td>広告ID・アプリセットID、IPアドレス、アプリ・広告の利用情報、診断情報</td></tr>
+    </table></div>
+
+    <h2>7. 国外への移転</h2>
+    <p>サーバーバックアップはGoogle Cloudのソウルリージョン（asia-northeast3）に保存しますが、サービスを運営するGoogle LLCは米国企業であり、ログインと広告は世界各地のGoogleのデータセンターで処理されるため、次のとおり国外への移転があります。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">移転先</th><td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>プライバシーのお問い合わせ：<a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">Google プライバシーお問い合わせフォーム</a></td></tr>
+      <tr><th class="nowrap">移転先の国</th><td>米国およびGoogleがデータセンターを運営する各国（サーバーバックアップは大韓民国ソウル）</td></tr>
+      <tr><th class="nowrap">移転する項目</th><td>ログイン時：メールアドレス、（Googleログイン時）名前・プロフィール写真のURL、アカウントID、IPアドレス、端末・アプリ情報、サーバーバックアップ／広告：広告ID・アプリセットID、IPアドレス、アプリ・広告の利用情報、診断情報</td></tr>
+      <tr><th class="nowrap">移転の時期・方法</th><td>登録・ログイン・バックアップのとき、広告の読み込み・表示のときに暗号化された通信（TLS）で送信</td></tr>
+      <tr><th class="nowrap">利用目的・保存期間</th><td>アカウント管理・サーバーバックアップ — アカウント削除まで／広告配信・測定・不正防止 — Googleのポリシーに従う</td></tr>
+      <tr><th class="nowrap">拒否の方法と影響</th><td>ログインしなければアカウント・バックアップの情報は移転されません（サーバーバックアップは使えません）。広告IDは端末の設定で削除でき（下記8）、インターネットを切ってプレイすれば広告関連の情報は送信されません。その場合、報酬型広告は利用できません。</td></tr>
+    </table></div>
+
+    <h2 id="delete-ja">8. 利用者の権利と行使方法（アカウント削除）</h2>
+    <ul>
+      <li><strong>アプリでアカウントを削除</strong> — <code>設定（⚙）→ ログイン（アカウント）→ アカウント削除</code>で、本人確認（パスワード入力）のうえ削除します。アカウントとサーバーバックアップが一緒に削除され、元に戻せません。端末内のゲームデータは残り、ゲストとしてプレイを続けられます。</li>
+      <li><strong>アプリなしで削除を依頼</strong> — アプリを削除した、または使えない場合は、登録したメールアドレスから下記13のメールアドレスへ件名「Bench to Legend アカウント削除依頼」で送ってください。本人確認後30日以内にアカウントとサーバーバックアップを削除し、結果をお知らせします。アカウントは残してサーバーバックアップだけを削除したい場合は、その旨をお書きください。</li>
+      <li><strong>ログアウト</strong> — <code>設定（⚙）→ ログイン（アカウント）→ ログアウト</code>。ログアウトしてもサーバーバックアップは削除されません。</li>
+      <li><strong>端末内の情報の削除</strong> — アプリを削除するか、Android の <code>設定 → アプリ → Bench to Legend → ストレージ → データを削除</code>で消去できます。</li>
+      <li><strong>広告IDの削除・リセット</strong> — Android の <code>設定 → プライバシー（または Google）→ 広告</code>（端末によりメニュー名が異なります）。</li>
+      <li>その他の開示・訂正・削除・利用停止のご依頼は、下記13のメールアドレスへお送りいただければ遅滞なく回答します。</li>
+    </ul>
+
+    <h2>9. 削除の手順と方法</h2>
+    <p>アカウントを削除すると、サーバー上のアカウント情報とバックアップデータを復元できない方法で削除します。端末内の情報は、アプリの削除またはアプリのデータ消去で端末から消えます。紙で保管している個人情報はありません。</p>
+
+    <h2>10. クッキー等</h2>
+    <p>本アプリはウェブクッキーを使いません。ログイン状態を保つため、Firebaseが端末内に認証トークンを保存し、ログアウトすると削除されます。広告配信のため、Google AdMob SDKが広告IDを使い、上記8の方法で削除・リセットできます。</p>
+
+    <h2>11. 子どもの個人情報</h2>
+    <p>本アプリは14歳未満（またはお住まいの国のデジタル同意年齢未満）の子どもを主な対象としておらず、その個人情報を意図的に収集しません。その年齢未満の方はログインせずにプレイしてください。そのような子どものアカウントが作成されたことがわかった場合は、遅滞なく削除します。</p>
+
+    <h2>12. 安全管理措置</h2>
+    <ul>
+      <li>すべての通信を暗号化（TLS）します。</li>
+      <li>パスワードはFirebaseが暗号化（ハッシュ化）して保存し、開発者を含め誰も元のパスワードを見られません。</li>
+      <li>サーバーのアクセスルールにより、ログインした本人だけが自分のバックアップを読み書きできます。</li>
+      <li>個人情報を扱える者は開発者1名に限定しています。</li>
+    </ul>
+
+    <h2>13. お問い合わせ</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">開発者</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">個人情報保護責任者</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">メール</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>個人情報に関するお問い合わせ・苦情・救済のご相談は、上記メールアドレスへご連絡ください。確認のうえ誠実に回答します。</p>
+    
+
+    <h2>14. 本ポリシーの変更</h2>
+    <p>本ポリシーを変更する場合は、このページに変更内容と施行日を掲載します。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">公表日</th><td>2026年12月5日</td></tr>
+      <tr><th class="nowrap">施行日</th><td>2026年12月5日</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 Bench to Legend（벤치 투 레전드）· C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── 繁體中文 ───────────────────────────── -->
+  <section data-lang="zh-TW" lang="zh-TW">
+  <header>
+    <h1>隱私權政策</h1>
+    <p>Bench to Legend</p>
+  </header>
+
+  <div class="card">
+    <p><strong>Bench to Legend</strong>（以下稱「本應用程式」）重視您的個人資料。本政策說明本應用程式處理哪些資訊、目的為何、委託給誰、保存多久，以及如何刪除。</p>
+    <div class="note"><p style="margin:0"><strong>登入為選擇性功能。</strong>若您不登入，我們不會取得電子郵件、姓名等可識別您身分的資訊，遊戲資料只會儲存在您的裝置內。若您登入（電子郵件與密碼，或 Google 帳號），帳號資訊與您自行備份的遊戲資料會儲存在伺服器（Google Firebase）。為了顯示廣告，Google AdMob 會自動處理下列第 3 項的資訊。</p></div>
+
+    <h2>1. 只儲存在裝置內的資訊</h2>
+    <p>下列資訊<strong>只儲存在您的裝置內</strong>，除非您自行備份，否則不會傳送到伺服器。解除安裝本應用程式時會一併刪除。</p>
+    <ul>
+      <li>遊戲資料 — 3 個存檔欄位中的球員（名字、國籍、位置、體格、能力值、特性）、所屬俱樂部與合約、比賽與賽季紀錄、成就、名人堂、訓練預設</li>
+      <li>進度資訊 — 已解鎖的潛力等級、獎勵廣告使用紀錄</li>
+      <li>設定 — 音效音量、語言</li>
+      <li>讀取伺服器備份前保留的一份裝置存檔副本</li>
+    </ul>
+    <p class="sub">球員名字是您自行決定的遊戲內名稱，建議不要使用真實姓名。遊戲內金錢為虛擬數值，本應用程式沒有以真實金錢購買的付費項目（無應用程式內購買）。</p>
+
+    <h2>2. 建立帳號或登入時處理的資訊</h2>
+    <p>帳號功能以 Google Firebase（Authentication、Cloud Firestore）運作。若不登入，就不會處理本項目的任何資訊。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">類別</th><th>處理的資訊</th></tr>
+      <tr><td>以電子郵件註冊／登入</td><td>電子郵件地址、密碼（由 Firebase 加密儲存，開發者無法查看）、帳號 ID（UID）、註冊與最近登入時間</td></tr>
+      <tr><td>以 Google 帳號登入</td><td>Google 帳號的電子郵件地址、名稱與大頭貼網址、Google 帳號識別碼、帳號 ID（UID）、註冊與最近登入時間。我們不會取得您的 Google 密碼</td></tr>
+      <tr><td>登入安全</td><td>IP 位址、裝置與應用程式資訊（由 Firebase Authentication 處理，以防止未經授權的登入與濫用）</td></tr>
+      <tr><td>伺服器備份</td><td>僅在您點選「立即備份」時，壓縮儲存上述第 1 項的遊戲資料（3 個存檔欄位）與進度資訊，以及備份時間、大小、球員數</td></tr>
+      <tr><td>重設密碼</td><td>寄送重設信的電子郵件地址（由 Firebase 寄送）</td></tr>
+    </table></div>
+    <p class="sub">語言、音量等裝置設定不會備份。</p>
+
+    <h2>3. 為了廣告而自動處理的資訊</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">項目</th><th>內容</th><th>處理者／目的</th></tr>
+      <tr><td>裝置識別碼</td><td>廣告 ID（AAID）、應用程式組 ID</td>
+        <td rowspan="4">由 Google AdMob SDK 自動收集 — 投放廣告、衡量廣告成效（分析）、防止無效點擊等詐欺</td></tr>
+      <tr><td>IP 位址</td><td>用於推估大略地區（不收集精確位置）</td></tr>
+      <tr><td>應用程式使用資訊</td><td>啟動應用程式、觀看與點擊廣告等互動</td></tr>
+      <tr><td>診斷資訊</td><td>啟動時間、當機率、耗電量等效能資訊</td></tr>
+    </table></div>
+    <p class="sub">依據：Google「Google Mobile Ads SDK 資料揭露」文件。所有資訊在傳輸過程中皆經加密（TLS）。</p>
+    <div class="note"><p style="margin:0">本應用程式使用的裝置權限只有<strong>網際網路連線</strong>，以及廣告 SDK 使用的<strong>網路狀態確認</strong>、<strong>存取廣告 ID</strong>（及相關的 Android 廣告服務權限）。不會存取位置、相機、相片、聯絡人或麥克風。設定畫面的「隱私權政策」按鈕只會以瀏覽器開啟本頁。</p></div>
+
+    <h2>4. 使用目的</h2>
+    <ul>
+      <li>識別帳號、維持登入狀態、寄送重設密碼信</li>
+      <li>保存與讀取伺服器備份（換手機也能接續遊玩）</li>
+      <li>防止未經授權的登入與濫用</li>
+      <li>在應用程式內投放廣告（橫幅、插頁、獎勵廣告）與發放獎勵（訓練經驗值加倍、恢復狀態等）、衡量廣告成效與防止詐欺</li>
+    </ul>
+
+    <h2>5. 保存期間</h2>
+    <ul>
+      <li><strong>帳號資訊與伺服器備份</strong> — 保存至您刪除帳號為止。在應用程式內刪除帳號時，伺服器備份與帳號會立即刪除；以電子郵件申請者，於確認身分後 30 日內刪除。依 Google 政策，從 Google 系統備份中完全移除可能需要一段時間。</li>
+      <li><strong>裝置內的資訊</strong> — 保存至您解除安裝本應用程式或清除其資料為止。</li>
+      <li><strong>Google AdMob 處理的資訊</strong> — 依 Google 隱私權政策與保存政策辦理。</li>
+    </ul>
+
+    <h2>6. 委託處理與第三方提供</h2>
+    <p>本應用程式不會出售您的個人資料，也不會提供給第三方。下列業務委託處理：</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">受託者</th><th>委託業務</th><th>處理的資訊</th></tr>
+      <tr><td>Google LLC<br><span class="sub">（Firebase Authentication）</span></td><td>登入與帳號管理、寄送重設密碼信、防止未經授權的登入</td><td>電子郵件、（Google 登入時）名稱與大頭貼網址、帳號 ID、IP 位址、裝置與應用程式資訊</td></tr>
+      <tr><td>Google LLC<br><span class="sub">（Cloud Firestore）</span></td><td>保存伺服器備份（首爾區域）</td><td>帳號 ID、遊戲資料備份、備份時間與大小</td></tr>
+      <tr><td>Google LLC<br><span class="sub">（AdMob）</span></td><td>應用程式內廣告投放與衡量</td><td>廣告 ID／應用程式組 ID、IP 位址、應用程式與廣告使用資訊、診斷資訊</td></tr>
+    </table></div>
+
+    <h2>7. 跨境傳輸</h2>
+    <p>伺服器備份儲存在 Google Cloud 首爾區域（asia-northeast3），但營運服務的 Google LLC 為美國公司，登入與廣告由 Google 位於世界各地的資料中心處理，因此有下列跨境傳輸：</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">接收者</th><td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>隱私權聯絡：<a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">Google 隱私權聯絡表單</a></td></tr>
+      <tr><th class="nowrap">接收國家</th><td>美國及 Google 營運資料中心的其他國家（伺服器備份位於大韓民國首爾）</td></tr>
+      <tr><th class="nowrap">傳輸項目</th><td>登入時：電子郵件、（Google 登入時）名稱與大頭貼網址、帳號 ID、IP 位址、裝置與應用程式資訊、伺服器備份／廣告：廣告 ID／應用程式組 ID、IP 位址、應用程式與廣告使用資訊、診斷資訊</td></tr>
+      <tr><th class="nowrap">傳輸時間與方式</th><td>註冊、登入、備份時，以及載入或顯示廣告時，透過加密連線（TLS）傳送</td></tr>
+      <tr><th class="nowrap">使用目的與保存期間</th><td>帳號管理與伺服器備份 — 至刪除帳號為止／廣告投放、衡量與防止詐欺 — 依 Google 政策</td></tr>
+      <tr><th class="nowrap">拒絕方式與影響</th><td>不登入即不會傳輸帳號與備份資訊（無法使用伺服器備份）。可在裝置設定刪除廣告 ID（見第 8 項），或關閉網路遊玩，就不會傳送廣告相關資訊；此時無法使用獎勵廣告。</td></tr>
+    </table></div>
+
+    <h2 id="delete-zh-TW">8. 您的權利與行使方式（刪除帳號）</h2>
+    <ul>
+      <li><strong>在應用程式內刪除帳號</strong> — <code>設定（⚙）→ 登入（帳號）→ 刪除帳號</code>，輸入密碼確認身分後刪除。帳號與伺服器備份會一併刪除，且無法復原。裝置內的遊戲資料會保留，可繼續以訪客身分遊玩。</li>
+      <li><strong>不透過應用程式申請刪除</strong> — 若已解除安裝或無法使用本應用程式，請以註冊的電子郵件寄信至第 13 項的信箱，主旨註明「Bench to Legend 帳號刪除申請」。確認身分後，我們會在 30 日內刪除帳號與伺服器備份並通知您。若只想刪除伺服器備份而保留帳號，請在信中說明。</li>
+      <li><strong>登出</strong> — <code>設定（⚙）→ 登入（帳號）→ 登出</code>。登出不會刪除伺服器備份。</li>
+      <li><strong>刪除裝置內的資訊</strong> — 解除安裝本應用程式，或前往 Android <code>設定 → 應用程式 → Bench to Legend → 儲存空間 → 清除資料</code>。</li>
+      <li><strong>刪除或重設廣告 ID</strong> — Android <code>設定 → 隱私權（或 Google）→ 廣告</code>（選單名稱依裝置而異）。</li>
+      <li>其他查閱、更正、刪除、停止處理等請求，請寄至第 13 項的信箱，我們會盡速回覆。</li>
+    </ul>
+
+    <h2>9. 刪除程序與方法</h2>
+    <p>刪除帳號時，伺服器上的帳號資訊與備份資料會以無法復原的方式刪除。裝置內的資訊會在解除安裝或清除應用程式資料時從裝置刪除。我們不以紙本保存個人資料。</p>
+
+    <h2>10. Cookie 及類似技術</h2>
+    <p>本應用程式不使用網頁 Cookie。為維持登入狀態，Firebase 會在裝置內保存驗證權杖，登出後即刪除。為投放廣告，Google AdMob SDK 會使用廣告 ID，您可依第 8 項的方法刪除或重設。</p>
+
+    <h2>11. 兒童隱私</h2>
+    <p>本應用程式並非以未滿 14 歲（或您所在國家數位同意年齡以下）的兒童為主要對象，也不會刻意收集其個人資料。未滿該年齡者請勿建立帳號，以不登入方式遊玩。若得知有此類兒童建立了帳號，我們會立即刪除。</p>
+
+    <h2>12. 安全維護措施</h2>
+    <ul>
+      <li>所有通訊皆經加密（TLS）。</li>
+      <li>密碼由 Firebase 加密（雜湊）儲存，包括開發者在內，任何人都看不到原始密碼。</li>
+      <li>伺服器存取規則只允許已登入的本人讀寫自己的備份。</li>
+      <li>能處理個人資料的人員僅限開發者 1 人。</li>
+    </ul>
+
+    <h2>13. 聯絡我們</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">開發者</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">個人資料保護負責人</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">電子郵件</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>如有個人資料相關的詢問、申訴或救濟需求，請寄信至上述信箱，我們確認後會誠實回覆。</p>
+    
+
+    <h2>14. 政策變更</h2>
+    <p>本政策如有變更，我們會在本頁公告變更內容與生效日期。</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">公告日期</th><td>2026 年 12 月 5 日</td></tr>
+      <tr><th class="nowrap">生效日期</th><td>2026 年 12 月 5 日</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 Bench to Legend（벤치 투 레전드）· C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── ไทย ───────────────────────────── -->
+  <section data-lang="th" lang="th">
+  <header>
+    <h1>นโยบายความเป็นส่วนตัว</h1>
+    <p>Bench to Legend</p>
+  </header>
+
+  <div class="card">
+    <p><strong>Bench to Legend</strong> ("แอป") ให้ความสำคัญกับข้อมูลส่วนบุคคลของคุณ นโยบายนี้อธิบายว่าแอปประมวลผลข้อมูลอะไร เพื่ออะไร มอบหมายให้ใคร เก็บไว้นานเท่าใด และลบอย่างไร</p>
+    <div class="note"><p style="margin:0"><strong>การเข้าสู่ระบบเป็นทางเลือก</strong> หากไม่เข้าสู่ระบบ เราจะไม่ได้รับข้อมูลที่ระบุตัวคุณได้ เช่น อีเมลหรือชื่อ และข้อมูลเกมจะอยู่ในอุปกรณ์ของคุณเท่านั้น หากเข้าสู่ระบบ (อีเมลและรหัสผ่าน หรือบัญชี Google) ข้อมูลบัญชีและข้อมูลเกมที่คุณเลือกสำรองไว้จะถูกเก็บบนเซิร์ฟเวอร์ (Google Firebase) เพื่อแสดงโฆษณา Google AdMob จะประมวลผลข้อมูลในข้อ 3 โดยอัตโนมัติ</p></div>
+
+    <h2>1. ข้อมูลที่เก็บไว้ในอุปกรณ์เท่านั้น</h2>
+    <p>ข้อมูลต่อไปนี้เก็บไว้<strong>ในอุปกรณ์ของคุณเท่านั้น</strong> และจะไม่ส่งไปยังเซิร์ฟเวอร์ เว้นแต่คุณเลือกสำรองข้อมูล ข้อมูลจะถูกลบเมื่อถอนการติดตั้งแอป</p>
+    <ul>
+      <li>ข้อมูลเกม — นักเตะในช่องเซฟ 3 ช่อง (ชื่อ สัญชาติ ตำแหน่ง รูปร่าง ค่าพลัง คุณลักษณะ) สโมสรและสัญญา สถิติการแข่งและฤดูกาล ความสำเร็จ หอเกียรติยศ พรีเซ็ตการฝึก</li>
+      <li>ความคืบหน้า — ระดับศักยภาพที่ปลดล็อก ประวัติการใช้โฆษณาแบบรับรางวัล</li>
+      <li>การตั้งค่า — ระดับเสียงเอฟเฟกต์ ภาษา</li>
+      <li>สำเนาเซฟในอุปกรณ์ 1 ชุด ที่เก็บไว้ก่อนกู้คืนข้อมูลสำรองจากเซิร์ฟเวอร์</li>
+    </ul>
+    <p class="sub">ชื่อนักเตะเป็นชื่อในเกมที่คุณตั้งเอง เราแนะนำว่าไม่ควรใช้ชื่อจริง เงินในเกมเป็นค่าสมมติ และแอปไม่มีการซื้อด้วยเงินจริง (ไม่มีการซื้อในแอป)</p>
+
+    <h2>2. ข้อมูลที่ประมวลผลเมื่อสร้างบัญชีหรือเข้าสู่ระบบ</h2>
+    <p>ระบบบัญชีทำงานบน Google Firebase (Authentication และ Cloud Firestore) หากไม่เข้าสู่ระบบ จะไม่มีการประมวลผลข้อมูลในข้อนี้</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ประเภท</th><th>ข้อมูลที่ประมวลผล</th></tr>
+      <tr><td>สมัคร / เข้าสู่ระบบด้วยอีเมล</td><td>อีเมล รหัสผ่าน (Firebase เก็บแบบเข้ารหัส ผู้พัฒนาไม่สามารถดูได้) รหัสบัญชี (UID) เวลาที่สมัครและเข้าสู่ระบบล่าสุด</td></tr>
+      <tr><td>เข้าสู่ระบบด้วย Google</td><td>อีเมล ชื่อ และ URL รูปโปรไฟล์ของบัญชี Google ตัวระบุบัญชี Google รหัสบัญชี (UID) เวลาที่สมัครและเข้าสู่ระบบล่าสุด เราไม่ได้รับรหัสผ่าน Google ของคุณ</td></tr>
+      <tr><td>ความปลอดภัยในการเข้าสู่ระบบ</td><td>ที่อยู่ IP ข้อมูลอุปกรณ์และแอป (Firebase Authentication ประมวลผลเพื่อป้องกันการเข้าสู่ระบบโดยไม่ได้รับอนุญาตและการใช้งานในทางที่ผิด)</td></tr>
+      <tr><td>การสำรองบนเซิร์ฟเวอร์</td><td>เฉพาะเมื่อคุณแตะ "สำรองตอนนี้": ข้อมูลเกม (ช่องเซฟ 3 ช่อง) และความคืบหน้าในข้อ 1 ที่บีบอัดแล้ว พร้อมเวลา ขนาด และจำนวนนักเตะ</td></tr>
+      <tr><td>รีเซ็ตรหัสผ่าน</td><td>อีเมลที่ใช้ส่งลิงก์รีเซ็ต (Firebase เป็นผู้ส่ง)</td></tr>
+    </table></div>
+    <p class="sub">การตั้งค่าอุปกรณ์ เช่น ภาษาและระดับเสียง จะไม่ถูกสำรอง</p>
+
+    <h2>3. ข้อมูลที่ประมวลผลโดยอัตโนมัติเพื่อโฆษณา</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">รายการ</th><th>รายละเอียด</th><th>ผู้ประมวลผล / วัตถุประสงค์</th></tr>
+      <tr><td>ตัวระบุอุปกรณ์</td><td>รหัสโฆษณา (AAID) รหัสชุดแอป</td>
+        <td rowspan="4">เก็บโดยอัตโนมัติโดย Google AdMob SDK — แสดงโฆษณา วัดผลโฆษณา (การวิเคราะห์) และป้องกันการฉ้อโกง</td></tr>
+      <tr><td>ที่อยู่ IP</td><td>ใช้ประมาณตำแหน่งคร่าว ๆ (ไม่เก็บตำแหน่งที่แม่นยำ)</td></tr>
+      <tr><td>การใช้งานแอป</td><td>การเปิดแอป การดูและแตะโฆษณา</td></tr>
+      <tr><td>ข้อมูลการวินิจฉัย</td><td>เวลาเปิดแอป อัตราค้าง การใช้พลังงาน และข้อมูลประสิทธิภาพอื่น ๆ</td></tr>
+    </table></div>
+    <p class="sub">อ้างอิง: เอกสาร "การเปิดเผยข้อมูลของ Google Mobile Ads SDK" ข้อมูลทั้งหมดถูกเข้ารหัสระหว่างส่ง (TLS)</p>
+    <div class="note"><p style="margin:0">แอปใช้เฉพาะสิทธิ์<strong>อินเทอร์เน็ต</strong> และสิทธิ์<strong>ตรวจสอบสถานะเครือข่าย</strong>กับ<strong>การเข้าถึงรหัสโฆษณา</strong>ที่ SDK โฆษณาใช้ (รวมถึงสิทธิ์บริการโฆษณาของ Android ที่เกี่ยวข้อง) แอปไม่เข้าถึงตำแหน่ง กล้อง รูปภาพ รายชื่อติดต่อ หรือไมโครโฟน ปุ่ม "นโยบายความเป็นส่วนตัว" ในการตั้งค่าเพียงเปิดหน้านี้ในเบราว์เซอร์</p></div>
+
+    <h2>4. วัตถุประสงค์ในการใช้</h2>
+    <ul>
+      <li>ระบุบัญชี คงสถานะการเข้าสู่ระบบ ส่งอีเมลรีเซ็ตรหัสผ่าน</li>
+      <li>เก็บและกู้คืนข้อมูลสำรองบนเซิร์ฟเวอร์ (เล่นต่อได้แม้เปลี่ยนมือถือ)</li>
+      <li>ป้องกันการเข้าสู่ระบบโดยไม่ได้รับอนุญาตและการใช้งานในทางที่ผิด</li>
+      <li>แสดงโฆษณาในแอป (แบนเนอร์ โฆษณาคั่นหน้า โฆษณาแบบรับรางวัล) และมอบรางวัล (EXP ฝึก x2 ฟื้นความฟิต ฯลฯ) วัดผลโฆษณาและป้องกันการฉ้อโกง</li>
+    </ul>
+
+    <h2>5. ระยะเวลาการเก็บรักษา</h2>
+    <ul>
+      <li><strong>ข้อมูลบัญชีและข้อมูลสำรองบนเซิร์ฟเวอร์</strong> — เก็บไว้จนกว่าคุณจะลบบัญชี เมื่อลบบัญชีในแอป ข้อมูลสำรองและบัญชีจะถูกลบทันที หากขอทางอีเมล จะลบภายใน 30 วันหลังยืนยันตัวตน การลบออกจากระบบสำรองของ Google อย่างสมบูรณ์อาจใช้เวลาระยะหนึ่งตามนโยบายของ Google</li>
+      <li><strong>ข้อมูลในอุปกรณ์</strong> — เก็บไว้จนกว่าคุณจะถอนการติดตั้งแอปหรือล้างข้อมูลแอป</li>
+      <li><strong>ข้อมูลที่ Google AdMob ประมวลผล</strong> — เป็นไปตามนโยบายความเป็นส่วนตัวและการเก็บรักษาของ Google</li>
+    </ul>
+
+    <h2>6. ผู้ประมวลผลข้อมูลและบุคคลที่สาม</h2>
+    <p>เราไม่ขายข้อมูลส่วนบุคคลของคุณและไม่ให้แก่บุคคลที่สาม งานต่อไปนี้มอบหมายให้:</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ผู้ประมวลผล</th><th>บริการ</th><th>ข้อมูล</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(Firebase Authentication)</span></td><td>การเข้าสู่ระบบและจัดการบัญชี ส่งอีเมลรีเซ็ตรหัสผ่าน ป้องกันการเข้าสู่ระบบโดยไม่ได้รับอนุญาต</td><td>อีเมล (เมื่อใช้ Google) ชื่อและ URL รูปโปรไฟล์ รหัสบัญชี ที่อยู่ IP ข้อมูลอุปกรณ์และแอป</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(Cloud Firestore)</span></td><td>เก็บข้อมูลสำรองบนเซิร์ฟเวอร์ (ภูมิภาคโซล)</td><td>รหัสบัญชี ข้อมูลเกมที่สำรอง เวลาและขนาดของข้อมูลสำรอง</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td><td>แสดงและวัดผลโฆษณาในแอป</td><td>รหัสโฆษณา / รหัสชุดแอป ที่อยู่ IP การใช้งานแอปและโฆษณา ข้อมูลการวินิจฉัย</td></tr>
+    </table></div>
+
+    <h2>7. การโอนข้อมูลไปต่างประเทศ</h2>
+    <p>ข้อมูลสำรองบนเซิร์ฟเวอร์เก็บไว้ที่ภูมิภาคโซลของ Google Cloud (asia-northeast3) แต่บริการดำเนินการโดย Google LLC ซึ่งเป็นบริษัทในสหรัฐอเมริกา และการเข้าสู่ระบบกับโฆษณาประมวลผลในศูนย์ข้อมูลของ Google ทั่วโลก จึงมีการโอนข้อมูลดังนี้</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ผู้รับข้อมูล</th><td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>ติดต่อเรื่องความเป็นส่วนตัว: <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">แบบฟอร์มติดต่อของ Google</a></td></tr>
+      <tr><th class="nowrap">ประเทศ</th><td>สหรัฐอเมริกาและประเทศอื่นที่ Google มีศูนย์ข้อมูล (ข้อมูลสำรองบนเซิร์ฟเวอร์: โซล สาธารณรัฐเกาหลี)</td></tr>
+      <tr><th class="nowrap">รายการข้อมูล</th><td>เมื่อเข้าสู่ระบบ: อีเมล (เมื่อใช้ Google) ชื่อและ URL รูปโปรไฟล์ รหัสบัญชี ที่อยู่ IP ข้อมูลอุปกรณ์และแอป ข้อมูลสำรอง / โฆษณา: รหัสโฆษณา / รหัสชุดแอป ที่อยู่ IP การใช้งาน ข้อมูลการวินิจฉัย</td></tr>
+      <tr><th class="nowrap">เวลาและวิธีการ</th><td>เมื่อสมัคร เข้าสู่ระบบ หรือสำรองข้อมูล และเมื่อโหลดหรือแสดงโฆษณา ผ่านการเชื่อมต่อที่เข้ารหัส (TLS)</td></tr>
+      <tr><th class="nowrap">วัตถุประสงค์และระยะเวลา</th><td>จัดการบัญชีและสำรองข้อมูล — จนกว่าจะลบบัญชี / แสดงโฆษณา วัดผล และป้องกันการฉ้อโกง — ตามนโยบายของ Google</td></tr>
+      <tr><th class="nowrap">วิธีปฏิเสธ</th><td>หากไม่เข้าสู่ระบบ จะไม่มีการโอนข้อมูลบัญชีหรือข้อมูลสำรอง (จะใช้การสำรองบนเซิร์ฟเวอร์ไม่ได้) คุณลบรหัสโฆษณาได้ในการตั้งค่าอุปกรณ์ (ข้อ 8) หรือเล่นแบบออฟไลน์เพื่อไม่ให้ส่งข้อมูลโฆษณา ซึ่งจะทำให้ใช้โฆษณาแบบรับรางวัลไม่ได้</td></tr>
+    </table></div>
+
+    <h2 id="delete-th">8. สิทธิของคุณและวิธีใช้สิทธิ (การลบบัญชี)</h2>
+    <ul>
+      <li><strong>ลบบัญชีในแอป</strong> — <code>การตั้งค่า (⚙) → เข้าสู่ระบบ (บัญชี) → ลบบัญชี</code> แล้วยืนยันด้วยรหัสผ่าน บัญชีและข้อมูลสำรองบนเซิร์ฟเวอร์จะถูกลบพร้อมกันและกู้คืนไม่ได้ ข้อมูลเกมในอุปกรณ์ยังอยู่ จึงเล่นต่อในฐานะผู้เยี่ยมชมได้</li>
+      <li><strong>ขอลบโดยไม่ใช้แอป</strong> — หากถอนการติดตั้งแอปแล้วหรือใช้แอปไม่ได้ โปรดส่งอีเมลจากอีเมลที่ใช้สมัครมาที่อีเมลในข้อ 13 โดยใช้หัวเรื่อง "ขอลบบัญชี Bench to Legend" หลังยืนยันตัวตน เราจะลบบัญชีและข้อมูลสำรองภายใน 30 วันและแจ้งผลให้ทราบ หากต้องการเก็บบัญชีไว้และลบเฉพาะข้อมูลสำรอง โปรดระบุ</li>
+      <li><strong>ออกจากระบบ</strong> — <code>การตั้งค่า (⚙) → เข้าสู่ระบบ (บัญชี) → ออกจากระบบ</code> การออกจากระบบไม่ลบข้อมูลสำรองบนเซิร์ฟเวอร์</li>
+      <li><strong>ลบข้อมูลในอุปกรณ์</strong> — ถอนการติดตั้งแอป หรือไปที่ Android <code>การตั้งค่า → แอป → Bench to Legend → พื้นที่เก็บข้อมูล → ล้างข้อมูล</code></li>
+      <li><strong>ลบหรือรีเซ็ตรหัสโฆษณา</strong> — Android <code>การตั้งค่า → ความเป็นส่วนตัว (หรือ Google) → โฆษณา</code> (ชื่อเมนูอาจต่างกันตามอุปกรณ์)</li>
+      <li>คำขออื่น ๆ (การเข้าถึง แก้ไข ลบ หรือระงับการประมวลผล) โปรดส่งอีเมลมาที่อีเมลในข้อ 13 เราจะตอบกลับโดยไม่ชักช้า</li>
+    </ul>
+
+    <h2>9. การลบข้อมูล</h2>
+    <p>เมื่อคุณลบบัญชี ข้อมูลบัญชีและข้อมูลสำรองบนเซิร์ฟเวอร์จะถูกลบจนกู้คืนไม่ได้ ข้อมูลในอุปกรณ์จะถูกลบเมื่อถอนการติดตั้งแอปหรือล้างข้อมูลแอป เราไม่เก็บข้อมูลส่วนบุคคลในรูปแบบกระดาษ</p>
+
+    <h2>10. คุกกี้และเทคโนโลยีที่คล้ายกัน</h2>
+    <p>แอปไม่ใช้คุกกี้เว็บ เพื่อคงสถานะการเข้าสู่ระบบ Firebase จะเก็บโทเค็นยืนยันตัวตนไว้ในอุปกรณ์ และลบเมื่อออกจากระบบ เพื่อแสดงโฆษณา Google AdMob SDK ใช้รหัสโฆษณา ซึ่งคุณลบหรือรีเซ็ตได้ตามข้อ 8</p>
+
+    <h2>11. ข้อมูลของเด็ก</h2>
+    <p>แอปไม่ได้มุ่งเป้าหมายหลักไปที่เด็กอายุต่ำกว่า 14 ปี (หรือต่ำกว่าอายุที่ให้ความยินยอมทางดิจิทัลได้ในประเทศของคุณ) และไม่เก็บข้อมูลส่วนบุคคลของเด็กโดยเจตนา ผู้ที่อายุต่ำกว่าเกณฑ์ดังกล่าวควรเล่นโดยไม่เข้าสู่ระบบ หากเราทราบว่าเด็กดังกล่าวสร้างบัญชี เราจะลบบัญชีนั้นโดยไม่ชักช้า</p>
+
+    <h2>12. มาตรการรักษาความปลอดภัย</h2>
+    <ul>
+      <li>การสื่อสารทั้งหมดถูกเข้ารหัส (TLS)</li>
+      <li>Firebase เก็บรหัสผ่านแบบเข้ารหัส (แฮช) ไม่มีใคร รวมถึงผู้พัฒนา ที่ดูรหัสผ่านจริงได้</li>
+      <li>กฎการเข้าถึงเซิร์ฟเวอร์อนุญาตให้เฉพาะเจ้าของที่เข้าสู่ระบบอ่านและเขียนข้อมูลสำรองของตัวเองได้</li>
+      <li>จำกัดผู้เข้าถึงข้อมูลส่วนบุคคลไว้ที่ผู้พัฒนา 1 คน</li>
+    </ul>
+
+    <h2>13. ติดต่อเรา</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">ผู้พัฒนา</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">ผู้รับผิดชอบด้านข้อมูลส่วนบุคคล</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">อีเมล</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>หากมีคำถาม ข้อร้องเรียน หรือต้องการการเยียวยาเกี่ยวกับข้อมูลส่วนบุคคล โปรดส่งอีเมลมา เราจะตรวจสอบและตอบกลับโดยเร็ว</p>
+    
+
+    <h2>14. การเปลี่ยนแปลงนโยบาย</h2>
+    <p>หากนโยบายนี้มีการเปลี่ยนแปลง เราจะประกาศในหน้านี้พร้อมวันที่มีผลบังคับใช้</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">วันที่ประกาศ</th><td>5 ธันวาคม 2026</td></tr>
+      <tr><th class="nowrap">วันที่มีผล</th><td>5 ธันวาคม 2026</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 Bench to Legend (벤치 투 레전드) · C&amp;C F.</footer>
+  </section>
+
+  <!-- ───────────────────────────── Français ───────────────────────────── -->
+  <section data-lang="fr" lang="fr">
+  <header>
+    <h1>Politique de confidentialité</h1>
+    <p>Bench to Legend</p>
+  </header>
+
+  <div class="card">
+    <p><strong>Bench to Legend</strong> (l'« Application ») respecte votre vie privée. Cette politique explique quelles informations l'Application traite et pourquoi, qui les traite pour notre compte, combien de temps elles sont conservées et comment elles sont supprimées.</p>
+    <div class="note"><p style="margin:0"><strong>La connexion est facultative.</strong> Si vous ne vous connectez pas, nous ne recevons aucune information qui vous identifie, comme votre e-mail ou votre nom, et vos données de jeu restent sur votre appareil. Si vous vous connectez (e-mail et mot de passe, ou compte Google), les informations de votre compte et les données de jeu que vous choisissez de sauvegarder sont stockées sur notre serveur (Google Firebase). Pour afficher des publicités, Google AdMob traite automatiquement les informations de la section 3.</p></div>
+
+    <h2>1. Informations stockées uniquement sur votre appareil</h2>
+    <p>Les éléments suivants sont stockés <strong>uniquement sur votre appareil</strong> et ne sont envoyés à aucun serveur, sauf si vous choisissez de les sauvegarder. Ils sont supprimés lorsque vous désinstallez l'Application.</p>
+    <ul>
+      <li>Données de jeu — les joueurs de vos 3 emplacements de sauvegarde (nom, nationalité, poste, morphologie, attributs, traits), club et contrat, statistiques de matchs et de saisons, succès, panthéon, programmes d'entraînement</li>
+      <li>Progression — niveaux de potentiel débloqués, utilisation des publicités avec récompense</li>
+      <li>Paramètres — volume des effets sonores, langue</li>
+      <li>Une copie de vos sauvegardes locales, conservée juste avant la restauration d'une sauvegarde serveur</li>
+    </ul>
+    <p class="sub">Le nom du joueur est un nom de jeu que vous choisissez ; nous vous conseillons de ne pas utiliser votre vrai nom. L'argent du jeu est virtuel. L'Application ne propose aucun achat avec de l'argent réel (pas d'achats intégrés).</p>
+
+    <h2>2. Informations traitées lors de la création d'un compte ou de la connexion</h2>
+    <p>Les comptes fonctionnent avec Google Firebase (Authentication et Cloud Firestore). Si vous ne vous connectez pas, aucune information de cette section n'est traitée.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Type</th><th>Informations traitées</th></tr>
+      <tr><td>Inscription / connexion par e-mail</td><td>Adresse e-mail, mot de passe (stocké chiffré par Firebase ; nous ne pouvons pas le voir), identifiant de compte (UID), date d'inscription et de dernière connexion</td></tr>
+      <tr><td>Connexion avec Google</td><td>Adresse e-mail, nom et URL de la photo de profil de votre compte Google, identifiant du compte Google, identifiant de compte (UID), date d'inscription et de dernière connexion. Nous ne recevons jamais votre mot de passe Google</td></tr>
+      <tr><td>Sécurité de la connexion</td><td>Adresse IP, informations sur l'appareil et l'Application (traitées par Firebase Authentication pour empêcher les connexions non autorisées et les abus)</td></tr>
+      <tr><td>Sauvegarde serveur</td><td>Uniquement lorsque vous touchez « Sauvegarder maintenant » : vos données de jeu (3 emplacements) et votre progression (section 1), compressées, ainsi que la date, la taille et le nombre de joueurs</td></tr>
+      <tr><td>Réinitialisation du mot de passe</td><td>L'adresse e-mail à laquelle le message est envoyé (envoyé par Firebase)</td></tr>
+    </table></div>
+    <p class="sub">Les paramètres de l'appareil, comme la langue et le volume, ne sont pas sauvegardés.</p>
+
+    <h2>3. Informations traitées automatiquement pour la publicité</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Élément</th><th>Détail</th><th>Traité par / finalité</th></tr>
+      <tr><td>Identifiants de l'appareil</td><td>Identifiant publicitaire (AAID), identifiant de groupe d'applications</td>
+        <td rowspan="4">Collectées automatiquement par le SDK Google AdMob — diffusion des publicités, mesure (statistiques) et prévention de la fraude</td></tr>
+      <tr><td>Adresse IP</td><td>Sert à estimer une zone approximative (la localisation précise n'est pas collectée)</td></tr>
+      <tr><td>Interactions avec l'Application</td><td>Lancements de l'Application, affichages et touchers de publicités</td></tr>
+      <tr><td>Diagnostics</td><td>Temps de lancement, taux de blocage, consommation d'énergie et autres données de performance</td></tr>
+    </table></div>
+    <p class="sub">Source : Google, « Divulgation des données du SDK Google Mobile Ads ». Toutes les données sont chiffrées en transit (TLS).</p>
+    <div class="note"><p style="margin:0">L'Application utilise uniquement l'autorisation <strong>Internet</strong>, ainsi que les autorisations <strong>état du réseau</strong> et <strong>identifiant publicitaire</strong> utilisées par le SDK publicitaire (et les autorisations associées des services publicitaires Android). Elle n'accède ni à votre position, ni à l'appareil photo, ni aux photos, aux contacts ou au micro. Le bouton « Politique de confidentialité » des paramètres ouvre simplement cette page dans votre navigateur.</p></div>
+
+    <h2>4. Finalités</h2>
+    <ul>
+      <li>Identifier votre compte, maintenir votre connexion, envoyer les e-mails de réinitialisation du mot de passe</li>
+      <li>Stocker et restaurer les sauvegardes serveur (continuer sur un nouveau téléphone)</li>
+      <li>Empêcher les connexions non autorisées et les abus</li>
+      <li>Afficher des publicités dans l'Application (bannière, interstitielle, avec récompense), accorder les récompenses (XP d'entraînement doublée, récupération de forme, etc.), mesurer les publicités et prévenir la fraude</li>
+    </ul>
+
+    <h2>5. Durée de conservation</h2>
+    <ul>
+      <li><strong>Informations du compte et sauvegarde serveur</strong> — conservées jusqu'à la suppression de votre compte. La suppression depuis l'Application efface immédiatement la sauvegarde serveur et le compte ; les demandes par e-mail sont traitées dans les 30 jours suivant la vérification. L'effacement complet des sauvegardes système de Google peut prendre un certain temps selon les règles de Google.</li>
+      <li><strong>Données sur l'appareil</strong> — jusqu'à la désinstallation de l'Application ou l'effacement de ses données.</li>
+      <li><strong>Informations traitées par Google AdMob</strong> — selon la politique de confidentialité et de conservation de Google.</li>
+    </ul>
+
+    <h2>6. Sous-traitants et tiers</h2>
+    <p>Nous ne vendons pas vos données personnelles et ne les partageons pas avec des tiers. Les services suivants travaillent pour notre compte :</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Sous-traitant</th><th>Service</th><th>Informations</th></tr>
+      <tr><td>Google LLC<br><span class="sub">(Firebase Authentication)</span></td><td>Connexion et gestion des comptes, e-mails de réinitialisation, prévention des connexions non autorisées</td><td>E-mail, (avec Google) nom et URL de la photo de profil, identifiant de compte, adresse IP, informations sur l'appareil et l'Application</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(Cloud Firestore)</span></td><td>Stockage des sauvegardes serveur (région de Séoul)</td><td>Identifiant de compte, sauvegarde des données de jeu, date et taille</td></tr>
+      <tr><td>Google LLC<br><span class="sub">(AdMob)</span></td><td>Diffusion et mesure des publicités dans l'Application</td><td>Identifiant publicitaire / de groupe d'applications, adresse IP, interactions, diagnostics</td></tr>
+    </table></div>
+
+    <h2>7. Transferts internationaux</h2>
+    <p>Les sauvegardes serveur sont stockées dans la région de Séoul de Google Cloud (asia-northeast3). Comme les services sont exploités par Google LLC, société américaine, et que la connexion et la publicité sont traitées dans les centres de données de Google dans le monde, des transferts ont lieu comme suit :</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Destinataire</th><td>Google LLC<br>1600 Amphitheatre Parkway, Mountain View, CA 94043, USA<br>Contact confidentialité : <a href="https://support.google.com/policies/contact/general_privacy_form" target="_blank" rel="noopener">formulaire de contact de Google</a></td></tr>
+      <tr><th class="nowrap">Pays</th><td>États-Unis et autres pays où Google exploite des centres de données (sauvegardes serveur : Séoul, République de Corée)</td></tr>
+      <tr><th class="nowrap">Données</th><td>En cas de connexion : e-mail, (avec Google) nom et URL de la photo de profil, identifiant de compte, adresse IP, informations sur l'appareil et l'Application, sauvegarde serveur / Publicité : identifiant publicitaire / de groupe d'applications, adresse IP, interactions, diagnostics</td></tr>
+      <tr><th class="nowrap">Quand et comment</th><td>Lors de l'inscription, de la connexion ou d'une sauvegarde, et lors du chargement ou de l'affichage des publicités, via une connexion chiffrée (TLS)</td></tr>
+      <tr><th class="nowrap">Finalité et conservation</th><td>Gestion du compte et sauvegarde — jusqu'à la suppression du compte / Publicité, mesure et prévention de la fraude — selon les règles de Google</td></tr>
+      <tr><th class="nowrap">Comment refuser</th><td>Si vous ne vous connectez pas, aucune donnée de compte ni de sauvegarde n'est transférée (la sauvegarde serveur est alors indisponible). Vous pouvez supprimer votre identifiant publicitaire dans les paramètres de l'appareil (section 8) ou jouer hors ligne pour qu'aucune donnée publicitaire ne soit envoyée ; les publicités avec récompense sont alors indisponibles.</td></tr>
+    </table></div>
+
+    <h2 id="delete-fr">8. Vos droits et comment les exercer (suppression du compte)</h2>
+    <ul>
+      <li><strong>Supprimer votre compte dans l'Application</strong> — <code>Paramètres (⚙) → Connexion (Compte) → Supprimer le compte</code>, puis confirmez avec votre mot de passe. Le compte et la sauvegarde serveur sont supprimés ensemble, sans retour possible. Les données de jeu sur votre appareil restent : vous pouvez continuer à jouer en invité.</li>
+      <li><strong>Demander la suppression sans l'Application</strong> — si vous avez désinstallé l'Application ou ne pouvez pas l'utiliser, écrivez-nous depuis l'adresse e-mail de votre compte à l'adresse de la section 13, avec l'objet « Suppression de compte Bench to Legend ». Après vérification, nous supprimons votre compte et votre sauvegarde serveur sous 30 jours et vous en informons. Si vous souhaitez garder votre compte et supprimer uniquement la sauvegarde, précisez-le.</li>
+      <li><strong>Se déconnecter</strong> — <code>Paramètres (⚙) → Connexion (Compte) → Se déconnecter</code>. La déconnexion ne supprime pas votre sauvegarde serveur.</li>
+      <li><strong>Effacer les données de l'appareil</strong> — désinstallez l'Application ou allez dans Android <code>Paramètres → Applications → Bench to Legend → Stockage → Effacer les données</code>.</li>
+      <li><strong>Supprimer ou réinitialiser l'identifiant publicitaire</strong> — Android <code>Paramètres → Confidentialité (ou Google) → Annonces</code> (les noms varient selon l'appareil).</li>
+      <li>Pour toute autre demande (accès, rectification, effacement, limitation), écrivez-nous à l'adresse de la section 13 : nous répondrons sans délai.</li>
+    </ul>
+
+    <h2>9. Suppression</h2>
+    <p>Lorsque vous supprimez votre compte, les informations du compte et les données de sauvegarde sur le serveur sont supprimées de façon irrécupérable. Les données de l'appareil sont effacées lors de la désinstallation de l'Application ou de l'effacement de ses données. Nous ne conservons aucune donnée personnelle sur papier.</p>
+
+    <h2>10. Cookies et technologies similaires</h2>
+    <p>L'Application n'utilise pas de cookies web. Pour maintenir votre connexion, Firebase stocke un jeton d'authentification sur votre appareil, supprimé à la déconnexion. Pour diffuser des publicités, le SDK Google AdMob utilise l'identifiant publicitaire, que vous pouvez supprimer ou réinitialiser comme indiqué à la section 8.</p>
+
+    <h2>11. Enfants</h2>
+    <p>L'Application ne s'adresse pas principalement aux enfants de moins de 14 ans (ou de l'âge minimal du consentement numérique dans votre pays), et nous ne collectons pas sciemment leurs données. Les personnes n'ayant pas cet âge doivent jouer sans se connecter. Si nous apprenons qu'un tel enfant a créé un compte, nous le supprimerons sans délai.</p>
+
+    <h2>12. Sécurité</h2>
+    <ul>
+      <li>Toutes les communications sont chiffrées (TLS).</li>
+      <li>Les mots de passe sont stockés chiffrés (hachés) par Firebase ; personne, pas même nous, ne peut voir le mot de passe d'origine.</li>
+      <li>Les règles d'accès du serveur ne permettent qu'au titulaire connecté de lire et d'écrire sa propre sauvegarde.</li>
+      <li>L'accès aux données personnelles est limité à un développeur.</li>
+    </ul>
+
+    <h2>13. Contact</h2>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Développeur</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">Responsable de la protection des données</th><td>C&amp;C F.</td></tr>
+      <tr><th class="nowrap">E-mail</th><td><a href="mailto:meansccf@gmail.com">meansccf@gmail.com</a></td></tr>
+    </table></div>
+    <p>Pour toute question, réclamation ou demande de recours liée à vos données personnelles, écrivez-nous : nous vous répondrons rapidement.</p>
+    
+
+    <h2>14. Modifications</h2>
+    <p>Si cette politique change, nous publierons la mise à jour sur cette page avec sa date d'entrée en vigueur.</p>
+    <div class="tbl"><table>
+      <tr><th class="nowrap">Publication</th><td>5 décembre 2026</td></tr>
+      <tr><th class="nowrap">Entrée en vigueur</th><td>5 décembre 2026</td></tr>
+    </table></div>
+  </div>
+  <footer>© 2026 Bench to Legend (벤치 투 레전드) · C&amp;C F.</footer>
+  </section>
+
+</div>
+
+<script>
+// 언어 고르기(Bench to Legend 2026-12-05, 오늘도버거와 같은 방식): 주소의 #ko|#en|#es|#ja|#zh-TW|#th|#fr 가 있으면
+// 그것을, 없으면 브라우저 언어를 따른다(중국어는 간체도 번체, 모르는 말은 English — 앱과 같은 규칙).
+// 앱은 이 주소를 그대로 연다(app/lib/ui/screens/settings_sheet.dart kPrivacyUrl). 자바스크립트가 꺼져 있으면 한국어.
+(function () {
+  var T = {"ko": "개인정보 처리방침 · Bench to Legend", "en": "Privacy Policy · Bench to Legend", "es": "Política de privacidad · Bench to Legend", "ja": "プライバシーポリシー · Bench to Legend", "zh-TW": "隱私權政策 · Bench to Legend", "th": "นโยบายความเป็นส่วนตัว · Bench to Legend", "fr": "Politique de confidentialité · Bench to Legend"};
+  var LANGS = ['ko','en','es','ja','zh-TW','th','fr'];
+  function norm(x) {
+    x = (x || '').replace('#','').toLowerCase().replace('_','-');
+    if (x.indexOf('delete-') === 0) x = x.slice(7);
+    if (x.indexOf('zh') === 0) return 'zh-TW';
+    var b = x.split('-')[0];
+    return LANGS.indexOf(b) >= 0 ? b : '';
+  }
+  function wanted() {
+    var h = norm(location.hash);
+    if (h) return h;
+    var n = norm(navigator.language || 'en');
+    return n || 'en';
+  }
+  function apply(lang) {
+    document.documentElement.lang = lang;
+    document.title = T[lang];
+    var i, s = document.querySelectorAll('section[data-lang]');
+    for (i = 0; i < s.length; i++) s[i].className = (s[i].getAttribute('data-lang') === lang) ? 'on' : '';
+    var b = document.querySelectorAll('.langbar button');
+    for (i = 0; i < b.length; i++) b[i].className = (b[i].getAttribute('data-set') === lang) ? 'on' : '';
+    if ((location.hash || '').indexOf('#delete-') === 0) {
+      var t = document.getElementById('delete-' + lang); if (t) t.scrollIntoView();
+    }
+  }
+  var bar = document.querySelectorAll('.langbar button');
+  for (var i = 0; i < bar.length; i++) {
+    bar[i].onclick = function () {
+      var l = this.getAttribute('data-set');
+      if (location.hash !== '#' + l) history.replaceState(null, '', '#' + l);
+      apply(l);
+    };
+  }
+  window.addEventListener('hashchange', function () { apply(wanted()); });
+  apply(wanted());
+})();
+</script>
+</body>
+</html>
